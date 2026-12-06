@@ -465,9 +465,10 @@ const faqs = [
   .hero-trust { display: flex; flex-wrap: wrap; gap: 10px 24px; list-style: none; padding: 0; margin: 28px 0 0; font-size: 14.5px; color: var(--plum-2); }
   .hero-trust b { color: var(--deep); font-weight: 800; }
 
-  .hero-phones { position: relative; height: 640px; }
-  .hero-phones :global(.ph-main) { position: absolute; left: 4%; top: 0; z-index: 2; animation: floaty 7s ease-in-out infinite; }
-  .hero-phones :global(.ph-side) { position: absolute; right: 0; top: 70px; --w: 250px; animation: floaty 8s ease-in-out infinite reverse; }
+  /* Telefon boyu sütun genişliğine göre ölçeklenir; kartlar ekran yazılarının üstüne binmez */
+  .hero-phones { --mw: clamp(230px, 21vw, 290px); position: relative; height: calc(var(--mw) * 2.17); margin-bottom: 40px; }
+  .hero-phones :global(.ph-main) { --w: var(--mw); position: absolute; left: 6%; top: 0; z-index: 2; animation: floaty 7s ease-in-out infinite; }
+  .hero-phones :global(.ph-side) { --w: calc(var(--mw) * 0.86); position: absolute; right: 2%; top: 11%; animation: floaty 8s ease-in-out infinite reverse; }
   @keyframes floaty { 50% { translate: 0 -14px; } }
 
   .float {
@@ -478,9 +479,9 @@ const faqs = [
     font-size: 13.5px; font-weight: 700; color: var(--plum); white-space: nowrap;
     animation: floaty 6s ease-in-out infinite;
   }
-  .f1 { left: -6%; top: 90px; }
-  .f2 { right: -2%; top: 8px; animation-delay: -2s; }
-  .f3 { left: 18%; bottom: 10px; animation-delay: -4s; }
+  .f1 { left: -8%; top: 59%; }
+  .f2 { right: 0; top: 0; animation-delay: -2s; }
+  .f3 { left: 22%; bottom: -34px; animation-delay: -4s; }
 
   /* Ada ekranı */
   .scr-islands { position: absolute; inset: 0; display: flex; flex-direction: column; }
@@ -679,7 +680,7 @@ const faqs = [
     .hero-copy { display: flex; flex-direction: column; align-items: center; }
     .hero-lead { margin-inline: auto; }
     .hero-trust { justify-content: center; }
-    .hero-phones { height: 600px; width: min(520px, 100%); margin: 20px auto 0; }
+    .hero-phones { --mw: 270px; width: min(520px, 100%); margin: 20px auto 40px; }
     .sun { right: 50%; transform: translateX(50%); bottom: 220px; width: 90vw; }
     @keyframes rise { to { transform: translateX(50%) translateY(-18px); } }
     .bento { grid-template-columns: 1fr 1fr; }
@@ -691,11 +692,11 @@ const faqs = [
   }
   @media (max-width: 620px) {
     .bento { grid-template-columns: 1fr; }
-    .hero-phones { height: 520px; }
-    .hero-phones :global(.ph-main) { --w: 240px; left: 0; }
-    .hero-phones :global(.ph-side) { --w: 200px; top: 90px; }
+    .hero-phones { --mw: 230px; }
+    .hero-phones :global(.ph-main) { left: 0; }
+    .hero-phones :global(.ph-side) { right: 0; }
     .float { font-size: 12px; padding: 8px 12px; }
-    .f1 { left: 0; top: 40px; } .f2 { right: 0; top: 0; } .f3 { left: 6%; bottom: 0; }
+    .f1 { left: -2%; top: 27%; } .f2 { right: 0; top: 0; } .f3 { left: 8%; bottom: -34px; }
     .rv { width: 290px; }
     .card { padding: 24px; }
   }
