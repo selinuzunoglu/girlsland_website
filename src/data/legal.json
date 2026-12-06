@@ -1,0 +1,280 @@
+{
+  "lastUpdated": "4 Aralık 2026",
+  "contactEmail": "admin@girlsland.com.tr",
+  "documents": [
+    {
+      "slug": "gizlilik",
+      "title": "Gizlilik Politikası ve KVKK Aydınlatma Metni",
+      "sections": [
+        {
+          "title": "1. Veri sorumlusu",
+          "body": "Girlsland mobil uygulaması (\"Girlsland\", \"Platform\", \"biz\") kapsamında kişisel verilerin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") uyarınca veri sorumlusu sıfatıyla Selin UZUNOĞLU tarafından işlenir.\nE-posta: admin@girlsland.com.tr\n\nBu metin, KVKK m.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ kapsamındaki aydınlatma metnidir."
+        },
+        {
+          "title": "2. Hangi kişisel verilerini işliyoruz?",
+          "body": "• Kimlik ve hesap bilgileri: ad / görünen ad, doğum tarihi, e-posta adresi, telefon numarası (telefonla girişte), şifren (geri çözülemeyecek biçimde saklanır; biz göremeyiz). Apple veya Google ile girişte bu hizmetlerin ilettiği hesap kimliği ve e-posta adresi (Apple \"e-postamı gizle\" adresi dahil).\n• Profil bilgileri: profil ve kapak fotoğrafların, şehrin, biyografin, ilgi alanların, gizlilik tercihlerin.\n• Doğrulama bilgileri: hesap doğrulaması için çektiğin selfie, selfie'de vermen istenen poz, doğrulama durumun, moderasyon notları ve kayıtta verdiğin beyanlar (18 yaşından büyük ve kadın olduğun).\n• Konum: izin verirsen cihazının konumu ve buna göre belirlenen şehrin. Ham koordinatların diğer üyelere hiçbir zaman gösterilmez; Keşfet'te yalnızca şehir ve yaklaşık mesafe görünür.\n• Kullanıcı içerikleri: gönderiler, etkinlikler, etkinliklerin açık adresi ve buluşma notları, hikayeler, itiraflar, yorumlar, mesajlar ve bunlara eklediğin fotoğraflar.\n• Etkileşimler: beğeniler, Keşfet tercihlerin, bağlantıların, ada üyeliklerin, etkinlik katılımların ve katılım taleplerin, engellediğin kişiler, yaptığın ve hakkında yapılan şikayetler, destek taleplerin.\n• Hukuki işlem ve onay kayıtları: hangi yasal metni hangi sürümüyle ve ne zaman kabul ettiğin (ör. Kullanım Koşulları, Etkinlik Düzenleyici Taahhütnamesi).\n• İşlem güvenliği bilgileri: oturum bilgileri, giriş zamanları, cihaz bildirim anahtarı (push token), uygulama hata kayıtları.\n\nTC kimlik numarası, kimlik kartı görüntüsü veya ödeme kartı bilgisi istenmez. Selfie'n üzerinde otomatik yüz tanıma, yüz şablonu (biyometrik imza) çıkarma veya cinsiyet tahmini yapılmaz; her başvuruyu bir moderatör gözle inceler."
+        },
+        {
+          "title": "3. Hangi amaçlarla ve hangi hukuki sebeplerle işliyoruz?",
+          "body": "• Üyeliğini oluşturmak, giriş yapmanı sağlamak ve Platform'un özelliklerini (Keşfet, adalar, etkinlikler, sohbet, hikayeler, itiraflar) sunmak — sözleşmenin kurulması ve ifası (KVKK m.5/2-c).\n• Platform'un yalnızca 18 yaşını doldurmuş kadınlara açık kalması için yaş ve üye doğrulaması, sahte ve çoklu hesapların engellenmesi — meşru menfaat (m.5/2-f) ve sözleşmenin ifası (m.5/2-c).\n• Doğrulama selfie'sinin işlenmesi — açık rızan (m.5/1). Rıza vermezsen doğrulama tamamlanamaz ve Platform'u kullanamazsın.\n• Konumunun işlenmesi — açık rızan (cihaz konum izni). İzni dilediğin an cihaz ayarlarından kapatabilirsin; Keşfet o zaman şehir bilgisine göre çalışır.\n• Bildirim gönderilmesi — açık rızan (cihaz bildirim izni).\n• Hesap durumunla ilgili bilgilendirme e-postaları — sözleşmenin ifası.\n• Şikayetlerin incelenmesi, kurallara aykırı içerik ve hesaplara müdahale, üyelerin güvenliğinin korunması — meşru menfaat (m.5/2-f) ve hukuki yükümlülük (m.5/2-ç).\n• Yasal metinleri kabul ettiğine ilişkin kayıtların tutulması ve olası uyuşmazlıklarda bir hakkın tesisi, kullanılması veya korunması — m.5/2-e.\n• Yetkili kamu kurum ve kuruluşlarının ve yargı mercilerinin taleplerinin karşılanması — hukuki yükümlülük (m.5/2-ç).\n• Hataların tespiti ve bilgi güvenliğinin sağlanması — meşru menfaat (m.5/2-f).\n\nKişisel verilerin satılmaz, üçüncü kişilerin reklamları için kullanılmaz ve uygulamalar arası takip (tracking) yapılmaz."
+        },
+        {
+          "title": "4. Verilerini nasıl topluyoruz?",
+          "body": "Verilerin; kayıt ve profil ekranlarına girdiğin bilgiler, cihazının kamera, konum ve bildirim izinleri, Platform'u kullanırken oluşan kayıtlar ve Apple / Google ile giriş hizmetleri üzerinden, elektronik ortamda, otomatik ya da kısmen otomatik yollarla toplanır."
+        },
+        {
+          "title": "5. Verilerini kimler görebilir, kimlere aktarıyoruz?",
+          "body": "• Diğer üyeler: gizlilik ayarlarına göre gösterilen profil bilgilerin ve paylaştığın içerikler. Doğrulaması onaylanmamış hesaplar hiçbir üyenin bilgisini göremez. Anonim itiraf ve yorumlarında adın, fotoğrafın ve hesap kimliğin diğer üyelere gösterilmez. Bir etkinliğin açık adresini yalnızca düzenleyen ve katılımı onaylanan üyeler, katılımcı listesini yalnızca etkinliğin içindekiler görür.\n• Moderasyon ekibi: doğrulama selfie'leri, şikayet edilen içerik ve hesaplar; güvenlik veya yasal zorunluluk halinde anonim içeriklerin sahibi.\n• Hizmet sağlayıcılarımız (veri işleyenler), yalnızca hizmetin sunulması için:\n  – Supabase Inc. (veritabanı, dosya depolama, kimlik doğrulama; sunucular Avrupa Birliği / Frankfurt)\n  – Google LLC / Firebase (anlık bildirimler)\n  – Functional Software Inc. / Sentry (hata kayıtları)\n  – Resend Inc. (hesap bilgilendirme e-postaları)\n  – SMS sağlayıcısı (telefonla girişte doğrulama kodu)\n  – Apple Inc. ve Google LLC (seçersen Apple / Google ile giriş)\n• Yetkili kamu kurum ve kuruluşları ile yargı mercileri: kanunen zorunlu hallerde ve talep edilen ölçüde.\n\nVerilerin bunlar dışında hiç kimseye satılmaz veya kiralanmaz."
+        },
+        {
+          "title": "6. Yurt dışına aktarım",
+          "body": "Hizmet sağlayıcılarımızın bir kısmının sunucuları Türkiye dışındadır (Avrupa Birliği ve ABD). Bu aktarımlar KVKK m.9 uyarınca; yeterlilik kararı bulunan ülkelere, yeterlilik kararı yoksa Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler gibi uygun güvencelerle yapılır. Bunların mümkün olmadığı arızi hallerde KVKK m.9/6'daki istisnalara (ör. sözleşmenin ifası için zorunlu olması, açık rıza) dayanılır."
+        },
+        {
+          "title": "7. Ne kadar süre saklıyoruz?",
+          "body": "• Hesap, profil ve doğrulama bilgileri: hesabın açık olduğu sürece.\n• Hesap silme talebinde: hesabın hemen diğer üyelerden gizlenir; 30 gün içinde tekrar giriş yaparsan talep iptal olur. 30 gün dolunca hesabın, fotoğrafların, doğrulama selfie'n, mesaj medyan ve hesabına bağlı içeriklerin otomatik olarak kalıcı biçimde silinir.\n• Sohbet mesajları: her sohbette en yeni 300 mesaj saklanır; daha eskiler yeni mesaj geldikçe kalıcı olarak silinir.\n• Hikayeler: seçtiğin süre dolunca yayından kalkar ve dosyalarıyla birlikte otomatik silinir.\n• Hata kayıtları: en fazla 90 gün.\n• Yasal bir uyuşmazlık, soruşturma veya yetkili mercilerin talebi varsa ilgili veriler bu süreç ve kanuni zamanaşımı süreleri boyunca saklanabilir.\nSüresi dolan veriler silinir, yok edilir veya anonim hale getirilir."
+        },
+        {
+          "title": "8. KVKK m.11 kapsamındaki hakların",
+          "body": "Veri sorumlusuna başvurarak:\na) kişisel verilerinin işlenip işlenmediğini öğrenme,\nb) işlenmişse buna ilişkin bilgi talep etme,\nc) işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,\nç) yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,\nd) eksik veya yanlış işlenmişse düzeltilmesini isteme,\ne) KVKK m.7'deki şartlar çerçevesinde silinmesini veya yok edilmesini isteme,\nf) (d) ve (e) uyarınca yapılan işlemlerin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,\ng) münhasıran otomatik sistemlerle analiz edilmesi suretiyle aleyhine bir sonucun ortaya çıkmasına itiraz etme,\nğ) kanuna aykırı işleme sebebiyle zarara uğraman halinde zararın giderilmesini talep etme haklarına sahipsin."
+        },
+        {
+          "title": "9. Nasıl başvurabilirsin?",
+          "body": "Başvurunu Türkçe olarak; Platform'a kayıtlı e-posta adresinden admin@girlsland.com.tr adresine veya yazılı olarak ya da kayıtlı elektronik posta (KEP) / güvenli elektronik imza ile yapabilirsin. Başvurunda ad-soyadın, kayıtlı e-posta adresin ve talebin açıkça yer almalıdır. Başvurun en geç 30 gün içinde ücretsiz sonuçlandırılır (işlem ayrıca bir maliyet gerektirirse Kurul'un belirlediği tarife uygulanabilir). Başvurun reddedilir, cevabı yetersiz bulunur veya süresinde cevap verilmezse KVKK m.14 uyarınca Kişisel Verileri Koruma Kurulu'na şikayette bulunabilirsin.\n\nUygulama içinden profilini düzenleyebilir; Profil > Gizlilik Ayarları > Hesabı sil ile hesabını silebilirsin. Açık rızanı dilediğin an geri alabilirsin; bu durumda rızaya dayanan işleme durur. Doğrulama selfie'sine verdiğin rızayı geri alırsan Platform'u kullanmaya devam edemezsin."
+        },
+        {
+          "title": "10. Verilerini nasıl koruyoruz?",
+          "body": "KVKK m.12 kapsamında aldığımız başlıca önlemler:\n• Tüm bağlantılar şifrelidir (HTTPS/TLS); şifren geri çözülemeyecek biçimde saklanır.\n• Veritabanında satır düzeyinde yetkilendirme vardır: her üye yalnızca görmeye yetkili olduğu verilere erişebilir; doğrulaması onaylanmamış hesaplar diğer üyelerin hiçbir verisine erişemez.\n• Doğrulama selfie'leri herkese kapalı ayrı bir depoda tutulur ve yalnızca yetkili moderatör tarafından görülebilir.\n• Moderasyon yetkileri sınırlı kişilere verilir; yetki kontrolü sunucuda yapılır.\n• Güvenlik kuralları otomatik testlerle düzenli olarak denetlenir; veritabanının düzenli yedeği alınır.\nBuna rağmen internet üzerinden yapılan hiçbir aktarımın %100 güvenli olduğu garanti edilemez. Bir veri ihlali halinde Kurul'a ve etkilenen kullanıcılara mevzuatta öngörülen sürelerde bildirim yapılır."
+        },
+        {
+          "title": "11. Diğer üyelerin verileri ve senin sorumluluğun",
+          "body": "Platform'da gördüğün diğer üyelere ait bilgileri (fotoğraf, mesaj, etkinlik adresi, itiraf vb.) yalnızca Platform içinde ve amacına uygun kullanabilirsin. Bunları ekran görüntüsü alarak veya başka yollarla Platform dışına çıkarman, yayman ya da başkalarıyla paylaşman yasaktır. Bu durumda doğabilecek her türlü hukuki ve cezai sorumluluk (ör. KVKK, Türk Ceza Kanunu m.134-136) tamamen sana aittir; Girlsland bu kişisel kullanım için veri sorumlusu değildir."
+        },
+        {
+          "title": "12. 18 yaş sınırı",
+          "body": "Girlsland 18 yaşından küçükler için değildir; 18 yaşından küçük bir doğum tarihiyle kayıt yapılamaz. 18 yaşından küçük olduğu anlaşılan hesaplar kapatılır ve verileri silinir."
+        },
+        {
+          "title": "13. Değişiklikler",
+          "body": "Bu metni güncelleyebiliriz. Esaslı değişiklikleri uygulama içinden duyururuz ve gerekirse yeniden onayını isteriz. Güncel metin her zaman uygulamada ve web adresimizde yer alır."
+        }
+      ]
+    },
+    {
+      "slug": "kosullar",
+      "title": "Kullanım Koşulları",
+      "sections": [
+        {
+          "title": "1. Taraflar ve kabul",
+          "body": "Bu Kullanım Koşulları (\"Sözleşme\"), Girlsland mobil uygulamasının (\"Platform\") sahibi ve işleteni Selin UZUNOĞLU (\"Girlsland\") ile Platform'a üye olan kullanıcı (\"Üye\", \"sen\") arasındadır. Hesap oluştururken bu Sözleşme'yi, Gizlilik Politikası'nı ve Topluluk Kuralları'nı; ilgili özellikleri kullanırken Etkinlik Düzenleyici Taahhütnamesi'ni ve Etkinlik Katılımcı Bilgilendirmesi'ni elektronik ortamda okuyup kabul edersin. Bunlar bu Sözleşme'nin ayrılmaz parçasıdır. Kabullerin tarih ve sürüm bilgisiyle kayıt altına alınır. iOS'ta Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (EULA) de geçerlidir."
+        },
+        {
+          "title": "2. Platform'un niteliği — Girlsland bir aracıdır",
+          "body": "Girlsland, üyelerin birbirleriyle tanışmasına, içerik paylaşmasına ve kendi aralarında etkinlik düzenlemesine imkan veren bir sosyal ağ ve 5651 sayılı Kanun anlamında \"yer sağlayıcı\"dır. Girlsland:\n• üyelerin paylaştığı içerikleri, etkinlikleri ve mesajları oluşturmaz, önceden kontrol etmekle yükümlü değildir ve bunları sahiplenmez;\n• üyeler arasında kurulan iletişim, ilişki, anlaşma ve buluşmaların tarafı değildir;\n• etkinliklerin düzenleyicisi, organizatörü, mekan sahibi veya satıcısı değildir ve üyeler arasındaki ödemelere aracılık etmez;\n• üyelerin geçmişini, sabıka kaydını, sağlık durumunu veya beyanlarının doğruluğunu araştırmaz.\nHukuka aykırı içerik kendisine bildirildiğinde mevzuata uygun olarak inceler ve gerekirse yayından kaldırır."
+        },
+        {
+          "title": "3. Üyelik şartları",
+          "body": "• 18 yaşını doldurmuş olmalısın.\n• Platform yalnızca kadınlara açıktır; kadın olduğunu beyan eder ve selfie doğrulamasını tamamlarsın. Doğrulaman onaylanmadan Platform'un içeriğine erişemezsin.\n• Bilgilerin doğru, güncel ve sana ait olmalıdır. Başkası adına, sahte kimlikle veya gerçeğe aykırı beyanla hesap açmak yasaktır ve hukuki/cezai sorumluluk doğurur.\n• Bir kişi yalnızca bir hesap açabilir; aynı e-posta adresi veya türevleriyle birden fazla hesap açılamaz.\n• Hesabın kişiseldir; başkasına devredemez, satamaz veya kullandıramazsın. Şifrenin ve cihazının güvenliğinden sen sorumlusun.\nGirlsland, gerekçe göstermeksizin üyelik başvurusunu reddetme hakkını saklı tutar."
+        },
+        {
+          "title": "4. Doğrulama hakkında önemli uyarı",
+          "body": "Selfie doğrulaması, topluluğu korumak için yapılan makul bir kontroldür; resmi bir kimlik tespiti değildir. Girlsland her üyenin beyan ettiği kişi olduğunu, beyan ettiği yaşta olduğunu veya iyi niyetli olduğunu garanti edemez. Onaylanmış bir hesap, o kişinin güvenilir olduğu anlamına gelmez. Diğer üyelerle iletişimde ve buluşmalarda her zaman kendi dikkatini ve sağduyunu kullanmalısın."
+        },
+        {
+          "title": "5. Yasaklar",
+          "body": "Topluluk Kuralları'na ek olarak şunlar kesinlikle yasaktır:\n• Taciz, tehdit, şantaj, ısrarlı takip, zorbalık, nefret söylemi ve ayrımcılık\n• Çıplaklık, cinsel içerik, şiddet, kendine zarar vermeyi özendiren içerik\n• Başkalarının kişisel verilerini, fotoğraflarını, mesajlarını veya etkinlik adreslerini izinsiz paylaşmak, ekran görüntüsüyle yaymak\n• Sahte hesap, kimliğe bürünme, dolandırıcılık, spam, izinsiz reklam ve satış\n• Yasa dışı mal, hizmet, madde veya faaliyet; kumar, bahis, saadet zinciri\n• Anonim itirafları başkalarını hedef almak, karalamak veya ifşa etmek için kullanmak\n• Platform'un güvenliğini aşmaya, verilerini otomatik yollarla toplamaya, tersine mühendisliğe veya hizmeti aksatmaya çalışmak"
+        },
+        {
+          "title": "6. İçeriklerin ve sorumluluğun",
+          "body": "Paylaştığın her türlü içerikten (yazı, fotoğraf, etkinlik, mesaj, itiraf) ve bunların hukuka uygunluğundan yalnızca sen sorumlusun; içerikleri paylaşma hakkına sahip olmalısın. İçeriklerinin sahibi sensin; bunları Platform'da gösterebilmemiz için Girlsland'e, hizmetin sunulmasıyla sınırlı, ücretsiz ve münhasır olmayan bir kullanım izni verirsin. İçeriğini silersen veya hesabını kapatırsan bu izin sona erer. Kurallara veya hukuka aykırı içerikler bildirim beklenmeden kaldırılabilir."
+        },
+        {
+          "title": "7. Etkinlikler ve yüz yüze buluşmalar",
+          "body": "Platform'daki tüm etkinlikler, üyeler tarafından kendi adlarına ve kendi sorumluluklarında düzenlenir. Girlsland hiçbir etkinliğin düzenleyicisi veya tarafı değildir.\n• Etkinliğin içeriği, yeri, zamanı, güvenliği, mekanın uygunluğu, gerekli izinler, ücret, iade, ulaşım, yeme-içme, alkol, spor ve fiziksel aktivite riskleri ile katılımcılara verilen tüm sözler etkinliği düzenleyen üyenin sorumluluğundadır (Etkinlik Düzenleyici Taahhütnamesi).\n• Bir etkinliğe katılmak veya bir üyeyle buluşmak tamamen senin kendi iradende ve sorumluluğundadır (Etkinlik Katılımcı Bilgilendirmesi).\n• Ücretli etkinliklerde ödeme, fatura ve iade ilişkisi yalnızca düzenleyen ile katılımcı arasındadır; Girlsland ödeme almaz ve aracılık etmez.\n• Buluşmalar sırasında veya sonrasında üyeler arasında ya da üçüncü kişilerle yaşanan kaza, yaralanma, sağlık sorunu, maddi kayıp, hırsızlık, dolandırıcılık, anlaşmazlık veya suç teşkil eden herhangi bir eylemden, o eylemi gerçekleştiren veya kusuru bulunan kişi sorumludur.\nBir suç veya acil durumla karşılaşırsan önce 112'yi ara ve resmi makamlara başvur; ardından ilgili üyeyi uygulamadan şikayet et."
+        },
+        {
+          "title": "8. Sorumluluğun sınırlandırılması",
+          "body": "Platform \"olduğu gibi\" ve \"mevcut haliyle\" sunulur. Girlsland, hizmetin kesintisiz, hatasız veya belirli bir amaca uygun olacağını taahhüt etmez.\nYürürlükteki mevzuatın izin verdiği azami ölçüde Girlsland; üyelerin birbirlerine veya üçüncü kişilere karşı davranışlarından, paylaştıkları içeriklerden, üyeler arasındaki iletişim, anlaşma, buluşma ve etkinliklerden, üyelerin beyanlarının gerçeğe aykırılığından ve bunlardan doğan doğrudan veya dolaylı her türlü zarardan (kâr kaybı, itibar kaybı, veri kaybı ve manevi zarar dahil) sorumlu değildir.\nBu madde, Girlsland'in kastı veya ağır ihmalinden doğan sorumluluğunu ve tüketici mevzuatından doğan, sözleşmeyle sınırlanamayan haklarını ortadan kaldırmaz (Türk Borçlar Kanunu m.115)."
+        },
+        {
+          "title": "9. Tazminat yükümlülüğün",
+          "body": "Bu Sözleşme'yi, Topluluk Kuralları'nı, Etkinlik Düzenleyici Taahhütnamesi'ni veya mevzuatı ihlal etmen, paylaştığın bir içerik ya da düzenlediğin veya katıldığın bir etkinlik nedeniyle Girlsland'e karşı üçüncü kişilerce veya kamu kurumlarınca ileri sürülen her türlü talep, dava, idari para cezası ve masraftan (makul avukatlık ücretleri dahil) doğan zararı karşılamayı kabul edersin."
+        },
+        {
+          "title": "10. Şikayet, engelleme ve moderasyon",
+          "body": "Profillerde, gönderilerde, yorumlarda, itiraflarda ve sohbetlerde \"Şikayet et\"; profillerde, sohbetlerde ve Keşfet'te \"Engelle\" seçeneği vardır. Engellediğin kişi seni ve içeriklerini göremez, sana mesaj atamaz ve etkinliklerine katılamaz. Şikayetler moderasyon ekibince en geç 24 saat içinde incelenir. İhlal halinde içerik kaldırılır; ihlalin ağırlığına göre hesap uyarılır, askıya alınır veya kalıcı olarak kapatılır. Suç şüphesi taşıyan durumlarda ilgili kayıtlar yetkili makamlarla paylaşılabilir."
+        },
+        {
+          "title": "11. Hesabın askıya alınması ve sona erme",
+          "body": "Hesabını Profil > Gizlilik Ayarları'ndan dondurabilir veya silebilirsin; silme talebinden 30 gün sonra hesabın kalıcı olarak silinir. Girlsland; bu Sözleşme'nin ihlali, sahte veya çoklu hesap şüphesi, diğer üyelerin güvenliğini tehdit eden davranış veya yasal zorunluluk halinde hesabını önceden bildirimde bulunmaksızın askıya alabilir veya kapatabilir."
+        },
+        {
+          "title": "12. Ücretler",
+          "body": "Girlsland şu an ücretsizdir. İleride ücretli özellikler sunulursa fiyat, süre ve iptal koşulları satın almadan önce açıkça gösterilir; ödeme ve iptal App Store / Google Play üzerinden yapılır. 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve ilgili mevzuattan doğan hakların saklıdır."
+        },
+        {
+          "title": "13. Mücbir sebepler",
+          "body": "Doğal afet, salgın, savaş, siber saldırı, altyapı veya hizmet sağlayıcı kesintileri, resmi makam kararları gibi Girlsland'in makul kontrolü dışındaki hallerde yükümlülüklerin yerine getirilememesinden Girlsland sorumlu tutulamaz."
+        },
+        {
+          "title": "14. Delil",
+          "body": "Uyuşmazlıklarda Girlsland'in sunucu kayıtları, elektronik onay kayıtları ve yazışmaları, 6100 sayılı Hukuk Muhakemeleri Kanunu m.193 çerçevesinde delil olarak kullanılabilir; karşı delil sunma hakkın saklıdır."
+        },
+        {
+          "title": "15. Değişiklikler",
+          "body": "Bu Sözleşme'yi güncelleyebiliriz. Esaslı değişiklikleri yürürlüğe girmeden önce uygulama içinden duyururuz; değişiklikten sonra Platform'u kullanmaya devam etmen veya istendiğinde yeniden onay vermen, güncel metni kabul ettiğin anlamına gelir."
+        },
+        {
+          "title": "16. Uygulanacak hukuk ve uyuşmazlıklar",
+          "body": "Bu Sözleşme'ye Türkiye Cumhuriyeti hukuku uygulanır. Tüketici sıfatıyla, parasal sınırlar dahilinde yerleşim yerindeki veya işlemin yapıldığı yerdeki Tüketici Hakem Heyetlerine ve Tüketici Mahkemelerine başvurma hakkın saklıdır."
+        },
+        {
+          "title": "17. İletişim",
+          "body": "Selin UZUNOĞLU\nadmin@girlsland.com.tr"
+        }
+      ]
+    },
+    {
+      "slug": "topluluk-kurallari",
+      "title": "Topluluk Kuralları ve Güvenlik Rehberi",
+      "sections": [
+        {
+          "title": "Girlsland kadınların güvenli alanıdır",
+          "body": "Burada herkes birbirine saygıyla davranır. Kurallar herkesi korumak içindir; ağır ihlallerde hesaplar uyarı yapılmadan kapatılabilir."
+        },
+        {
+          "title": "Sıfır tolerans",
+          "body": "• Taciz, tehdit, şantaj, ısrarlı takip ve zorbalık\n• Nefret söylemi; ırk, din, engellilik, cinsel yönelim vb. temelli ayrımcılık\n• Çıplaklık ve cinsel içerik\n• Başkasının fotoğrafını, mesajını, adresini veya bilgisini izinsiz paylaşmak; ekran görüntüsüyle ifşa\n• Sahte hesap, erkek kullanıcı, kimliğe bürünme\n• Dolandırıcılık, para isteme, yatırım/kripto teklifleri, satış ve spam\n• Anonim itirafla birini hedef almak veya karalamak"
+        },
+        {
+          "title": "Buluşmadan önce",
+          "body": "• İlk buluşmayı her zaman kalabalık ve herkese açık bir yerde yap (kafe, park, AVM). Ev, otel veya ıssız yerlerde ilk buluşma yapma.\n• Bir yakınına nereye, kiminle, ne zaman gittiğini haber ver; mümkünse canlı konumunu paylaş.\n• Ulaşımını kendin ayarla; kimsenin seni almasına veya bırakmasına izin vermek zorunda değilsin.\n• Ev adresini, iş yerini, TC kimlik numaranı, banka bilgilerini ilk görüşmelerde paylaşma.\n• Kimse sana para, hediye kartı veya kripto göndermeni isteyemez — bu dolandırıcılıktır, hemen şikayet et."
+        },
+        {
+          "title": "Buluşma sırasında",
+          "body": "• İçeceğini gözünün önünden ayırma; alkolü sınırlı tut.\n• Kendini rahatsız hissedersen açıklama yapmadan ayrılma hakkın var.\n• Plan başka bir yere, eve veya araca taşınırsa katılmak zorunda değilsin; kalabalıkta kal."
+        },
+        {
+          "title": "Bir sorun olursa",
+          "body": "• Acil durumda: 112 Acil Çağrı Merkezi.\n• KADES (Kadın Destek Uygulaması) ile tek tuşla kolluğa ihbar yapabilirsin.\n• ALO 183: Aile, Kadın, Çocuk ve Engelli Sosyal Hizmet Danışma Hattı.\n• Ardından kişiyi uygulamada şikayet et ve engelle. Şikayetler 24 saat içinde incelenir; gerekirse kayıtlar yetkili makamlarla paylaşılır."
+        }
+      ]
+    },
+    {
+      "slug": "etkinlik-duzenleyici",
+      "title": "Etkinlik Düzenleyici Taahhütnamesi",
+      "sections": [
+        {
+          "title": "Etkinlik Düzenleyici Taahhütnamesi",
+          "body": "Girlsland'de etkinlik paylaşarak aşağıdakileri okuduğumu, anladığımı ve kabul ettiğimi beyan ederim. Bu taahhüt paylaşacağım tüm etkinlikler için geçerlidir ve Kullanım Koşulları'nın ayrılmaz parçasıdır."
+        },
+        {
+          "title": "1. Düzenleyen benim, Girlsland değil",
+          "body": "Etkinliği kendi adıma ve kendi sorumluluğumda düzenliyorum. Girlsland yalnızca duyurunun yayınlandığı aracı platformdur; etkinliğin düzenleyicisi, ortağı, sponsoru, mekan sahibi veya tarafı değildir."
+        },
+        {
+          "title": "2. Güvenlik ve uygunluk",
+          "body": "• Etkinliği güvenli ve yasal bir yerde düzenleyeceğim; ilk kez tanışılacak etkinliklerde herkese açık mekanları tercih edeceğim.\n• Mekan, izin, ruhsat, sigorta, hijyen, yaş ve alkol kuralları ile gereken diğer tüm yasal yükümlülükleri ben yerine getireceğim.\n• Fiziksel aktivite (spor, doğa yürüyüşü, su sporları vb.) içeren etkinliklerde riskleri katılımcılara önceden açıkça bildireceğim.\n• Etkinlik sırasında katılımcıların ve üçüncü kişilerin uğrayabileceği kaza, yaralanma, kayıp ve zararlardan Girlsland sorumlu değildir; mevzuata göre sorumluluk bende veya kusuru bulunan kişidedir."
+        },
+        {
+          "title": "3. Doğru bilgi ve dürüstlük",
+          "body": "Etkinliğin içeriği, yeri, zamanı, ücreti ve koşulları hakkında doğru ve eksiksiz bilgi vereceğim. Değişiklik veya iptal olursa katılımcıları zamanında bilgilendireceğim."
+        },
+        {
+          "title": "4. Ücret ve ödemeler",
+          "body": "Ücretli etkinliklerde ödeme, fatura, vergi ve iade yükümlülükleri tamamen bana aittir. Girlsland ödeme almaz, aracılık etmez ve katılımcılarla aramdaki parasal anlaşmazlıklardan sorumlu değildir."
+        },
+        {
+          "title": "5. Katılımcıların gizliliği",
+          "body": "Etkinliğin açık adresini yalnızca katılımını onayladığım üyeler görür; herkese açık kısma yalnızca semt veya genel konum yazacağım. Katılımcıların kişisel bilgilerini, fotoğraflarını ve iletişim bilgilerini etkinlik dışında kullanmayacağım, izinsiz paylaşmayacağım; etkinlikte çekilen fotoğrafları paylaşmadan önce görünen kişilerin iznini alacağım."
+        },
+        {
+          "title": "6. Tazminat",
+          "body": "Etkinliğim nedeniyle Girlsland'e karşı katılımcılar, üçüncü kişiler veya kamu kurumlarınca yöneltilen her türlü talep, dava ve idari yaptırımdan doğan zararı karşılamayı kabul ederim."
+        },
+        {
+          "title": "7. Kurallara aykırılık",
+          "body": "Bu taahhüde veya Kullanım Koşulları'na aykırı etkinlikler kaldırılır; hesabım askıya alınabilir veya kapatılabilir."
+        }
+      ]
+    },
+    {
+      "slug": "etkinlik-katilimci",
+      "title": "Etkinlik Katılımcı Bilgilendirmesi",
+      "sections": [
+        {
+          "title": "Etkinlik Katılımcı Bilgilendirmesi",
+          "body": "Bir etkinliğe katılım isteği göndererek bu bilgilendirmeyi okuduğunu ve kabul ettiğini beyan edersin. Kabulün tarihiyle kaydedilir, katılacağın tüm etkinlikler için geçerli olur ve Kullanım Koşulları'nın ayrılmaz parçasıdır."
+        },
+        {
+          "title": "1. Etkinliği bir üye düzenliyor",
+          "body": "Girlsland'deki etkinlikleri üyeler düzenler. Girlsland etkinliğin düzenleyicisi veya tarafı değildir; düzenleyenin kimliğini, geçmişini, beyanlarını veya etkinliğin güvenliğini garanti etmez."
+        },
+        {
+          "title": "2. Katılım kendi sorumluluğunda",
+          "body": "Bir etkinliğe katılmak veya bir üyeyle buluşmak kendi özgür iraden ve sorumluluğundadır. Etkinlik sırasında veya sonrasında yaşanabilecek kaza, yaralanma, sağlık sorunu, kayıp, hırsızlık veya anlaşmazlıklardan olayın sorumlusu olan kişi sorumludur; Girlsland sorumlu değildir."
+        },
+        {
+          "title": "3. Ücretler",
+          "body": "Ücretli etkinliklerde ödeme ve iade tamamen düzenleyen ile senin aranda kalır. Girlsland ödeme almaz, iade yapmaz. Tanımadığın birine önceden para göndermeden önce iyi düşün."
+        },
+        {
+          "title": "4. Güvenliğin için",
+          "body": "• İlk kez buluşacağın kişilerle yalnızca kalabalık ve herkese açık yerlerde buluş; bir yakınına nerede olduğunu haber ver.\n• Plan ıssız bir yere, eve veya araca taşınırsa katılmak zorunda değilsin.\n• Kendini güvende hissetmezsen hemen ayrıl; acil durumda 112'yi ara, KADES uygulamasını kullan.\n• Sorun yaşarsan düzenleyeni veya ilgili üyeyi uygulamadan şikayet et."
+        },
+        {
+          "title": "5. Diğer katılımcıların gizliliği",
+          "body": "Etkinliğin açık adresini ve katılımcı listesini yalnızca etkinliğin içindekiler görür. Bu bilgileri, diğer katılımcıların fotoğraflarını veya kişisel bilgilerini izinsiz paylaşmayacağını kabul edersin."
+        }
+      ]
+    },
+    {
+      "slug": "hesap-silme",
+      "title": "Hesabını Sil",
+      "sections": [
+        {
+          "title": "Uygulamadan silme",
+          "body": "Girlsland'i aç → Profil → Gizlilik Ayarları → Hesabı sil. Hesabın hemen gizlenir ve sana bir onay e-postası gönderilir."
+        },
+        {
+          "title": "Uygulamaya erişemiyorsan",
+          "body": "Kayıtlı e-posta adresinden admin@girlsland.com.tr adresine \"Hesap silme talebi\" konulu bir e-posta gönder. Kimliğini doğruladıktan sonra hesabını silme sürecine alırız."
+        },
+        {
+          "title": "Neler silinir, ne zaman?",
+          "body": "Silme talebinden sonra 30 gün içinde tekrar giriş yaparsan talep iptal olur. 30 gün dolunca hesabın, profil ve doğrulama fotoğrafların, mesajlarındaki medya, gönderilerin, etkinliklerin, hikayelerin, itirafların, yorumların, beğenilerin ve bağlantıların kalıcı olarak silinir. Yasal bir uyuşmazlık veya mercilerin talebi varsa ilgili veriler gereken süre boyunca saklanabilir."
+        }
+      ]
+    },
+    {
+      "slug": "destek",
+      "title": "Destek",
+      "sections": [
+        {
+          "title": "İletişim",
+          "body": "Soru, öneri ve sorunların için bize admin@girlsland.com.tr adresinden yazabilirsin. Mesajlara en geç 2 iş günü içinde dönüş yapıyoruz. Güvenliğini tehdit eden acil bir durumda önce 112'yi ara; ardından uygulama içinden \"Şikayet et\" özelliğini kullan. Şikayetler 24 saat içinde incelenir."
+        },
+        {
+          "title": "Hesap doğrulama (selfie)",
+          "body": "Girlsland yalnızca 18 yaşını doldurmuş kadınlara açık bir topluluk. Kayıtta, ekranda gösterilen pozu vererek çektiğin selfie moderasyon ekibimiz tarafından elle incelenir. Onay genellikle 24 saat içinde verilir; onaya kadar uygulamanın içeriği kapalıdır. Reddedildiysen yeniden selfie gönderebilir ya da bize yazabilirsin."
+        },
+        {
+          "title": "Etkinlikler",
+          "body": "Etkinlikleri üyelerimiz düzenler; Girlsland etkinliklerin tarafı değildir. Etkinliğin açık adresini yalnızca katılımı onaylananlar görür. Bir etkinlikte sorun yaşarsan düzenleyeni uygulamadan şikayet et."
+        },
+        {
+          "title": "Şikayet etme ve engelleme",
+          "body": "Bir profili, gönderiyi, yorumu ya da mesajı uygulamadaki bayrak simgesiyle şikayet edebilirsin. Bir kullanıcıyı engellediğinde birbirinizin profilini ve paylaşımlarını göremez, mesajlaşamazsınız. Engellediklerini Profil → Gizlilik Ayarları → Engellenen kullanıcılar bölümünden yönetebilirsin."
+        },
+        {
+          "title": "Hesabı dondurma ve silme",
+          "body": "Profil → Gizlilik Ayarları bölümünden hesabını dondurabilir ya da silebilirsin. Silme talebinden sonra hesabın hemen gizlenir ve 30 gün içinde kalıcı olarak silinir. Uygulamaya erişemiyorsan kayıtlı e-posta adresinden admin@girlsland.com.tr adresine \"Hesap silme talebi\" konulu bir e-posta gönder."
+        },
+        {
+          "title": "Gizlilik",
+          "body": "Kişisel verilerinin nasıl işlendiğini gizlilik politikamızda bulabilirsin: https://yxqcyfvtjudzuehkgpch.supabase.co/storage/v1/object/public/legal/privacy.html"
+        }
+      ]
+    }
+  ]
+}

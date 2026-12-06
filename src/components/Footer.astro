@@ -1,0 +1,61 @@
+---
+import { links } from '../config';
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container grid">
+    <div class="about">
+      <img src="/img/logo.png" alt="Girlsland" width="150" height="98" />
+      <p>Yalnızca doğrulanmış kadınların buluştuğu, kendi adanı bulduğun güvenli topluluk.</p>
+      <p class="mail">
+        <a href={`mailto:${links.email}`}>{links.email}</a>
+      </p>
+      {links.instagram && <a class="ig" href={links.instagram} target="_blank" rel="noopener">Instagram'da takip et</a>}
+    </div>
+    <div>
+      <h4>Uygulama</h4>
+      <a href="/#ozellikler">Özellikler</a>
+      <a href="/#guvenlik">Güvenlik</a>
+      <a href="/#sss">Sıkça sorulanlar</a>
+      <a href="/destek">Destek</a>
+    </div>
+    <div>
+      <h4>Yasal</h4>
+      <a href="/gizlilik">Gizlilik ve KVKK</a>
+      <a href="/kosullar">Kullanım koşulları</a>
+      <a href="/topluluk-kurallari">Topluluk kuralları</a>
+      <a href="/hesap-silme">Hesap silme</a>
+    </div>
+    <div>
+      <h4>Etkinlikler</h4>
+      <a href="/etkinlik-duzenleyici">Düzenleyici taahhütnamesi</a>
+      <a href="/etkinlik-katilimci">Katılımcı bilgilendirmesi</a>
+    </div>
+  </div>
+  <div class="container bottom">
+    <span>© {year} Girlsland. Tüm hakları saklıdır.</span>
+    <span>Türkiye'de sevgiyle yapıldı 💗</span>
+  </div>
+</footer>
+
+<style>
+  .footer { background: var(--plum); color: #f3d7e5; padding: 72px 0 28px; }
+  .grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; }
+  .about img { width: 150px; height: auto; filter: brightness(1.15); margin-bottom: 14px; }
+  .about p { margin: 0 0 10px; max-width: 320px; color: #e7bfd2; font-size: 14.5px; }
+  .mail a { color: #fff; font-weight: 700; text-decoration: none; }
+  .ig { color: #ffb3cf; font-weight: 700; font-size: 14px; }
+  h4 { margin: 4px 0 14px; color: #fff; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .grid > div:not(.about) a { display: block; padding: 5px 0; color: #e7bfd2; text-decoration: none; font-size: 14.5px; }
+  .grid > div:not(.about) a:hover { color: #fff; }
+  .bottom {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    margin-top: 52px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 13px; color: #c99bb2;
+  }
+  @media (max-width: 820px) {
+    .grid { grid-template-columns: 1fr 1fr; }
+    .about { grid-column: 1 / -1; }
+  }
+</style>

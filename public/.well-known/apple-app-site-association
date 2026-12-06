@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["386SS6G9S3.com.girlsland.app"],
+        "components": [
+          { "/": "/reset", "comment": "Şifre sıfırlama bağlantısı" },
+          { "/": "/reset/*" }
+        ]
+      }
+    ]
+  }
+}

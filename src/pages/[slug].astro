@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import legal from '../data/legal.json';
+
+export function getStaticPaths() {
+  return legal.documents.map((doc) => ({ params: { slug: doc.slug }, props: { doc } }));
+}
+
+const { doc } = Astro.props;
+const others = legal.documents.filter((d) => d.slug !== doc.slug);
+
+// Metinlerdeki e-posta adreslerini ve web adreslerini tıklanabilir yapar.
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const linkify = (s: string) =>
+  esc(s)
+    .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>')
+    .replace(/\n/g, '<br>');
+---
+
+<Base title={`${doc.title} · Girlsland`} description={`Girlsland — ${doc.title}`}>
+  <Header solid />
+  <main class="legal">
+    <div class="container wrap">
+      <header class="head">
+        <span class="kicker">Girlsland</span>
+        <h1>{doc.title}</h1>
+        <p class="date">Son güncelleme: {legal.lastUpdated}</p>
+      </header>
+      <article class="body">
+        {
+          doc.sections.map((s) => (
+            <section>
+              {s.title && <h2>{s.title}</h2>}
+              <p set:html={linkify(s.body)} />
+            </section>
+          ))
+        }
+      </article>
+      <nav class="more" aria-label="Diğer metinler">
+        <h3>Diğer metinler</h3>
+        {others.map((d) => <a href={`/${d.slug}`}>{d.title}</a>)}
+      </nav>
+    </div>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .legal { padding: 130px 0 90px; background: linear-gradient(180deg, #fde9f2, var(--cream) 340px); }
+  .wrap { width: min(800px, 100% - 40px); }
+  .head { text-align: center; margin-bottom: 40px; }
+  h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 800; letter-spacing: -0.03em; margin: 10px 0 10px; }
+  .date { color: var(--muted); margin: 0; font-size: 14px; }
+  .body { padding: clamp(24px, 4vw, 48px); border-radius: 28px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+  section + section { margin-top: 28px; }
+  h2 { font-size: 19px; font-weight: 800; color: var(--plum); margin-bottom: 8px; letter-spacing: -0.01em; }
+  .body p { margin: 0; color: var(--ink); font-size: 15.5px; line-height: 1.75; }
+  .body :global(a) { color: var(--deep); font-weight: 700; }
+  .more { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .more h3 { width: 100%; text-align: center; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .more a { padding: 9px 16px; border-radius: 99px; background: #fff; border: 1px solid var(--line); text-decoration: none; font-weight: 700; font-size: 14px; color: var(--plum-2); }
+  .more a:hover { color: var(--deep); border-color: #f4a6c6; }
+</style>

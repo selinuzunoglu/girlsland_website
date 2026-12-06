@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /reset/
+Sitemap: https://girlsland.app/sitemap.xml

@@ -1,0 +1,47 @@
+---
+interface Props {
+  solid?: boolean;
+}
+const { solid = false } = Astro.props;
+---
+
+<header class:list={['nav', { solid }]}>
+  <div class="container inner">
+    <a href="/" class="brand" aria-label="Girlsland ana sayfa">
+      <img src="/img/logo.png" alt="Girlsland" width="124" height="81" />
+    </a>
+    <nav class="links" aria-label="Ana menü">
+      <a href="/#ozellikler">Özellikler</a>
+      <a href="/#nasil">Nasıl çalışır?</a>
+      <a href="/#guvenlik">Güvenlik</a>
+      <a href="/#yorumlar">Yorumlar</a>
+      <a href="/#sss">SSS</a>
+    </nav>
+    <a href="/#indir" class="btn btn-primary cta">İndir</a>
+  </div>
+</header>
+
+<style>
+  .nav {
+    position: fixed; inset: 0 0 auto; z-index: 50;
+    padding: 14px 0;
+    transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+  }
+  .nav.scrolled, .nav.solid {
+    background: rgba(255, 247, 250, 0.78);
+    backdrop-filter: saturate(1.6) blur(16px);
+    -webkit-backdrop-filter: saturate(1.6) blur(16px);
+    box-shadow: 0 1px 0 rgba(232, 49, 122, 0.12);
+    padding: 8px 0;
+  }
+  .inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .brand img { width: 118px; height: auto; filter: drop-shadow(0 4px 10px rgba(255, 255, 255, 0.6)); }
+  .links { display: flex; gap: 30px; }
+  .links a { text-decoration: none; font-weight: 700; font-size: 15px; color: var(--plum); opacity: 0.85; }
+  .links a:hover { opacity: 1; color: var(--deep); }
+  .cta { padding: 11px 22px; font-size: 15px; }
+  @media (max-width: 860px) {
+    .links { display: none; }
+    .brand img { width: 98px; }
+  }
+</style>

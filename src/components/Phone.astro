@@ -1,0 +1,48 @@
+---
+interface Props {
+  class?: string;
+  tilt?: number;
+}
+const { class: cls, tilt = 0 } = Astro.props;
+---
+
+<div class:list={['phone', cls]} style={`--tilt:${tilt}deg`}>
+  <div class="screen">
+    <div class="island" aria-hidden="true"></div>
+    <div class="status" aria-hidden="true"><span>9:41</span><span class="sig">●●● ◗</span></div>
+    <slot />
+  </div>
+</div>
+
+<style>
+  .phone {
+    --w: 290px;
+    width: var(--w);
+    aspect-ratio: 9 / 19.5;
+    padding: 11px;
+    border-radius: calc(var(--w) * 0.17);
+    background: linear-gradient(145deg, #2c1222, #12060d);
+    box-shadow:
+      0 0 0 2px #4a2338 inset,
+      0 50px 90px -30px rgba(90, 26, 62, 0.65),
+      0 20px 40px -20px rgba(194, 24, 91, 0.45);
+    transform: rotate(var(--tilt));
+    flex-shrink: 0;
+  }
+  .screen {
+    position: relative; height: 100%; overflow: hidden;
+    border-radius: calc(var(--w) * 0.14);
+    background: #fff7fa;
+    font-size: 12px; color: var(--ink);
+  }
+  .island {
+    position: absolute; z-index: 5; top: 9px; left: 50%; transform: translateX(-50%);
+    width: 32%; height: 22px; border-radius: 999px; background: #0b0307;
+  }
+  .status {
+    position: absolute; z-index: 4; top: 10px; inset-inline: 22px;
+    display: flex; justify-content: space-between;
+    font-size: 11px; font-weight: 800; color: var(--plum);
+  }
+  .sig { letter-spacing: -1px; font-size: 9px; }
+</style>
