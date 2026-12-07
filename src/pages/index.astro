@@ -716,13 +716,19 @@ const faqs = [
 
   <!-- ═════════════ KURUCUDAN ═════════════ -->
   <section class="section founder">
+    <div class="fd-bg" aria-hidden="true"><span class="fb1"></span><span class="fb2"></span><span class="fb3"></span></div>
     <div class="container fd" data-reveal>
       <div class="fd-photo">
+        <span class="fd-orbit" aria-hidden="true">
+          <i class="o1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg></i><i class="o2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5Z"/></svg></i><i class="o3"><svg viewBox="0 0 24 24" aria-hidden="true"><g><circle cx="12" cy="6.5" r="3.6"/><circle cx="17.2" cy="10.3" r="3.6"/><circle cx="15.2" cy="16.4" r="3.6"/><circle cx="8.8" cy="16.4" r="3.6"/><circle cx="6.8" cy="10.3" r="3.6"/></g><circle cx="12" cy="11.8" r="2.6" fill="#ffd27a"/></svg></i><i class="o4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5Z"/></svg></i>
+        </span>
         <span class="fd-ring" aria-hidden="true"></span>
         <img src="/img/icon-512.png" alt="" width="512" height="512" loading="lazy" />
-        <span class="fd-badge">Kurucu 💗</span>
+        <span class="fd-badge"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg></b>Kurucu</span>
       </div>
       <div class="fd-copy">
+        <span class="fd-tape" aria-hidden="true"></span>
+        <span class="fd-quote" aria-hidden="true">“</span>
         <span class="kicker">Kurucudan</span>
         <h2>Merhaba, ben <span class="serif grad-text">Selin.</span></h2>
         <p class="lead">
@@ -730,7 +736,14 @@ const faqs = [
           yalnız hissetmeni istemedim. Girlsland'i, her kadının kendini güvende hissedeceği, sevdiği şeyler
           etrafında yeni dostluklar kuracağı sıcacık bir ada olsun diye kurdum.
         </p>
-        <p class="sign">Adada görüşmek üzere,<br /><span class="serif">Selin</span></p>
+        <div class="sign">
+          <div>
+            <span class="sign-pre">Adada görüşmek üzere,</span>
+            <span class="sign-name serif">Selin</span>
+            <svg class="sign-swash" viewBox="0 0 220 30" aria-hidden="true"><path d="M4 20c40-14 80-16 120-8s70 8 92-8"/></svg>
+          </div>
+          <span class="fd-seal" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg></span>
+        </div>
       </div>
     </div>
   </section>
@@ -1304,9 +1317,6 @@ const faqs = [
   .fp-info li::before { content: '✦'; position: absolute; left: 0; color: var(--c); }
 
   /* Kurucu bölümünde süzülen çıkartmalar */
-  .founder::before, .founder::after { position: absolute; font-size: 40px; animation: floaty 6s ease-in-out infinite; opacity: 0.85; }
-  .founder::before { content: '🌸'; right: 8%; top: 18%; }
-  .founder::after { content: '☕'; right: 30%; bottom: 8%; animation-delay: -3s; }
 
   /* ─────────── ADIMLAR ─────────── */
   .how { background: linear-gradient(180deg, var(--cream), #fde6f0 50%, #fbe3ee); overflow: hidden; }
@@ -1556,10 +1566,45 @@ const faqs = [
   .fd-photo { position: relative; padding: 26px; }
   .fd-ring { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, #8e6cf0, #ec3b83, #ff8a5c, #ffc95c, #8e6cf0); animation: spin 14s linear infinite; filter: blur(2px); opacity: 0.85; }
   .fd-photo img { position: relative; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: var(--shadow); border: 10px solid #fff; }
-  .fd-badge { position: absolute; bottom: 10%; right: 0; padding: 10px 18px; border-radius: 99px; background: #fff; font-weight: 800; color: var(--deep); box-shadow: var(--shadow-sm); animation: floaty 5s ease-in-out infinite; }
+  .fd-badge { position: absolute; z-index: 3; bottom: 10%; right: 0; display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px 8px 8px; border-radius: 99px; background: #fff; font-weight: 800; color: var(--deep); box-shadow: var(--shadow-sm); animation: floaty 5s ease-in-out infinite; }
+  .fd-badge b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--grad); }
+  .fd-badge svg { width: 16px; height: 16px; fill: #fff; }
   .fd-copy h2 { margin: 14px 0 20px; }
-  .sign { margin-top: 24px; color: var(--muted); }
-  .sign .serif { font-size: 46px; line-height: 1; color: var(--deep); }
+  /* Arka plan: yumuşak renk lekeleri */
+  .fd-bg span { position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.55; pointer-events: none; }
+  .fb1 { width: 420px; height: 420px; left: -120px; top: 10%; background: #ffc2dc; }
+  .fb2 { width: 380px; height: 380px; right: -100px; top: -60px; background: #e2d4ff; }
+  .fb3 { width: 300px; height: 300px; right: 25%; bottom: -120px; background: #ffe0b8; }
+  /* Fotoğrafın etrafında dönen çizim süsler */
+  .fd-orbit { position: absolute; inset: -8%; border-radius: 50%; border: 1.5px dashed rgba(236, 59, 131, 0.28); animation: spin 30s linear infinite; }
+  .fd-orbit i { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: #fff; box-shadow: 0 10px 22px -10px rgba(130, 20, 70, 0.55); animation: spin 30s linear infinite reverse; }
+  .fd-orbit svg { width: 22px; height: 22px; }
+  .fd-orbit .o1 { left: 50%; top: 0; } .fd-orbit .o1 svg { fill: #ec3b83; }
+  .fd-orbit .o2 { left: 100%; top: 50%; } .fd-orbit .o2 svg { fill: #ffb020; }
+  .fd-orbit .o3 { left: 50%; top: 100%; } .fd-orbit .o3 svg { fill: #ff8ab8; }
+  .fd-orbit .o4 { left: 0; top: 50%; } .fd-orbit .o4 svg { fill: #8e6cf0; }
+  /* Mektup kartı */
+  .fd-copy {
+    position: relative; padding: clamp(34px, 4vw, 52px) clamp(26px, 4vw, 52px) clamp(28px, 3vw, 40px);
+    border-radius: 32px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 247, 251, 0.85));
+    border: 1px solid #fff; box-shadow: 0 40px 80px -40px rgba(130, 20, 70, 0.45), 0 0 0 8px rgba(255, 255, 255, 0.35);
+    transform: rotate(-0.6deg);
+  }
+  .fd-tape { position: absolute; top: -16px; left: 50%; width: 140px; height: 32px; margin-left: -70px; transform: rotate(-3deg); border-radius: 4px; opacity: 0.9;
+    background: repeating-linear-gradient(135deg, #ffb3d1 0 10px, #ffd6e7 10px 20px); box-shadow: 0 6px 14px -8px rgba(130, 20, 70, 0.5); }
+  .fd-quote { position: absolute; right: 26px; top: -10px; font-family: var(--serif); font-style: italic; font-size: 180px; line-height: 1; background: var(--grad-rainbow); -webkit-background-clip: text; background-clip: text; color: transparent; opacity: 0.35; pointer-events: none; }
+  .sign { margin-top: 26px; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; color: var(--muted); }
+  .sign > div { position: relative; display: grid; }
+  .sign-pre { font-size: 15px; }
+  .sign-swash { width: 200px; height: 26px; margin-top: -8px; }
+  .sign-swash path { fill: none; stroke: #ff74ab; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 260; stroke-dashoffset: 260; animation: swash 3.5s ease-in-out infinite; }
+  @keyframes swash { 0% { stroke-dashoffset: 260; } 40%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -260; } }
+  .fd-seal { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; transform: rotate(12deg);
+    background: radial-gradient(circle at 35% 30%, #ff74ab, #c2185b 70%); box-shadow: 0 0 0 5px rgba(194, 24, 91, 0.15), 0 14px 26px -10px rgba(194, 24, 91, 0.8), inset 0 -4px 8px rgba(0, 0, 0, 0.2);
+    animation: seal 3s ease-in-out infinite; }
+  .fd-seal svg { width: 28px; height: 28px; fill: #fff; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.25)); }
+  @keyframes seal { 50% { transform: rotate(12deg) scale(1.08); } }
+  .sign .serif { font-size: 52px; line-height: 1.05; color: var(--deep); }
 
   /* ─────────── SSS ─────────── */
   .narrow { width: min(840px, 100% - 40px); }
