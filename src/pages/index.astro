@@ -684,7 +684,8 @@ const faqs = [
     font-size: clamp(54px, 7.4vw, 108px); font-weight: 800; letter-spacing: -0.055em; line-height: 0.95;
     color: var(--plum);
   }
-  .rot { display: inline-grid; vertical-align: bottom; margin-left: 0.16em; }
+  .rot { display: grid; justify-items: start; }
+  .hero h1 br { display: none; }
   .rot > span {
     grid-area: 1 / 1; padding: 0 0.08em 0.08em 0.02em;
     background: linear-gradient(110deg, #b8125a, #ec3b83 40%, #ff7a8a 70%, #ff9f5c);
@@ -1133,6 +1134,7 @@ const faqs = [
     .hero-copy { display: flex; flex-direction: column; align-items: center; }
     .hero-lead { margin-inline: auto; }
     .hero-trust { justify-content: center; }
+    .rot { justify-items: center; }
     .hero-phones { --mw: 250px; width: min(580px, 100%); margin: 20px auto 30px; }
     .sun { right: 50%; transform: translateX(50%); bottom: 220px; width: 90vw; }
     .bento { grid-template-columns: 1fr 1fr; }
@@ -1147,8 +1149,6 @@ const faqs = [
   }
   @media (max-width: 620px) {
     .hero h1 { font-size: clamp(42px, 13vw, 60px); }
-    .rot { display: grid; margin: 0; justify-items: center; }
-    .hero h1 br { display: none; }
     .eyebrow { font-size: 12.5px; }
     .bento { grid-template-columns: 1fr; }
     .hero-phones { --mw: 200px; height: auto; }
