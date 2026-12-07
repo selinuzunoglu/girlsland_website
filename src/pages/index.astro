@@ -627,6 +627,30 @@ const faqs = [
         <h2>Burası <span class="serif rainbow-text">senin</span> güvenli alanın.</h2>
         <p class="lead">Girlsland'in kalbinde güven var. Her özelliği, kendini rahat hissetmen için tasarladık.</p>
       </div>
+
+      <div class="verify" data-reveal>
+        <div class="vf-phone">
+          <div class="vf-halo" aria-hidden="true"></div>
+          <Phone class="ph-vf" tilt={-3}>
+            <div class="scr-cover"><img src="/img/screens/selfie.jpg" alt="Girlsland selfie doğrulama ekranı: başparmak yukarı ve kaşlar kalkık pozu" width="924" height="2000" loading="lazy" /></div>
+            <div class="vf-scan" aria-hidden="true"></div>
+          </Phone>
+          <span class="vf-stamp" aria-hidden="true"><b>✓</b> Onaylandı</span>
+          <span class="vf-chip vc1" aria-hidden="true">👍 Canlı poz</span>
+          <span class="vf-chip vc2" aria-hidden="true">👀 İnsan kontrolü</span>
+        </div>
+        <div class="vf-copy">
+          <span class="vf-kick">Selfie doğrulama</span>
+          <h3>İçeri giren herkes <span class="serif rainbow-text">gerçekten</span> bir kadın.</h3>
+          <p>Sahte profil, bot ya da "kız gibi görünen" hesaplar Girlsland'e giremez. Her yeni üye, ekranda istediğimiz pozu vererek bir selfie çeker; ekibimiz bu fotoğrafı tek tek kontrol eder ve ancak onayladıktan sonra adalar açılır.</p>
+          <ol class="vf-steps">
+            <li><i>1</i><div><b>Pozu ver</b><span>Rastgele bir el ve yüz hareketi istenir; internetten bulunmuş bir fotoğrafla geçilemez.</span></div></li>
+            <li><i>2</i><div><b>Ekibimiz kontrol eder</b><span>Fotoğrafa bir yapay zekâ değil, gerçek bir insan bakar.</span></div></li>
+            <li><i>3</i><div><b>Onaylanınca hoş geldin</b><span>Rozetin profilinde parlar; konuştuğun herkes de doğrulanmıştır.</span></div></li>
+          </ol>
+        </div>
+      </div>
+
       <div class="safety-grid">
         {
           safety.map((s, i) => (
@@ -1455,6 +1479,38 @@ const faqs = [
   .g2 { width: 420px; height: 420px; background: #8e5bd8; right: -140px; bottom: 0; animation-delay: -8s; }
   .g3 { width: 300px; height: 300px; background: #ff8a5c; left: 45%; bottom: -160px; opacity: 0.3; animation-delay: -14s; }
   .safety .container { position: relative; }
+  /* Selfie doğrulama vitrini */
+  .verify { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(40px, 6vw, 90px); align-items: center; max-width: 1060px; margin: 0 auto clamp(60px, 7vw, 90px); }
+  .vf-phone { position: relative; display: grid; place-items: center; padding: 20px 0; }
+  .vf-phone :global(.ph-vf) { --w: clamp(240px, 22vw, 290px); animation: floaty 7s ease-in-out infinite; }
+  .vf-halo { position: absolute; width: 120%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 116, 171, 0.45), rgba(142, 108, 240, 0.18) 60%, transparent); filter: blur(10px); animation: pulse-halo 5s ease-in-out infinite; }
+  @keyframes pulse-halo { 50% { transform: scale(1.08); opacity: 0.75; } }
+  .vf-scan { position: absolute; z-index: 3; left: 6%; right: 6%; top: 50%; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, #ff74ab, #fff, #ff74ab, transparent); box-shadow: 0 0 18px 4px rgba(255, 116, 171, 0.6); animation: vf-scan 3.2s ease-in-out infinite; }
+  @keyframes vf-scan { 0%, 100% { top: 52%; } 50% { top: 84%; } }
+  .vf-stamp {
+    position: absolute; z-index: 5; right: 4%; top: 18%; display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px 10px 10px; border-radius: 999px; font-weight: 800; color: #fff; font-size: 16px;
+    background: linear-gradient(135deg, #5ee0b0, #1fa37a); box-shadow: 0 16px 30px -12px rgba(31, 163, 122, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    animation: vf-stamp 4s ease-in-out infinite;
+  }
+  .vf-stamp b { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: #1fa37a; }
+  @keyframes vf-stamp { 0%, 18% { opacity: 0; transform: scale(1.6) rotate(-14deg); } 26%, 88% { opacity: 1; transform: scale(1) rotate(-8deg); } 100% { opacity: 0; transform: scale(0.9) rotate(-8deg); } }
+  .vf-chip { position: absolute; z-index: 5; padding: 8px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 800; color: #fff; background: linear-gradient(135deg, #b98cf0, #8e6cf0); border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: 0 12px 24px -12px rgba(142, 108, 240, 0.9); animation: floaty 6s ease-in-out infinite; }
+  .vf-chip.vc1 { left: 0; top: 40%; }
+  .vf-chip.vc2 { right: 2%; bottom: 16%; animation-delay: -3s; }
+  .vf-kick { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #ffb3d1; background: rgba(255, 116, 171, 0.14); border: 1px solid rgba(255, 116, 171, 0.3); }
+  .vf-copy h3 { color: #fff; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; margin: 16px 0 14px; letter-spacing: -0.035em; font-weight: 700; }
+  .vf-copy > p { margin: 0; color: #e2b3c9; font-size: 16.5px; }
+  .vf-steps { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+  .vf-steps li { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border-radius: 18px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); }
+  .vf-steps i { flex-shrink: 0; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 12px; font-style: normal; font-weight: 800; color: #fff; background: var(--grad); box-shadow: 0 8px 16px -8px rgba(236, 59, 131, 0.8); }
+  .vf-steps b { display: block; color: #fff; font-size: 16px; }
+  .vf-steps span { color: #d9a7bf; font-size: 14.5px; }
+  @media (max-width: 860px) {
+    .verify { grid-template-columns: minmax(0, 1fr); }
+    .vf-phone :global(.ph-vf) { --w: 250px; }
+    .vf-chip.vc1 { left: 2%; }
+  }
   .safety-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .sf {
     padding: 30px; border-radius: 26px;
