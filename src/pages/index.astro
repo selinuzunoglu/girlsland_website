@@ -287,15 +287,15 @@ const faqs = [
           </Phone>
 
           <div class="floats">
-            <div class="float f1" style="--d:0.6s">
+            <div class="float f1" style="--d:0.5s">
               <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
               <div class="nt-body"><div><b>Profil doğrulandı</b><small>Hoş geldin! Adalar seni bekliyor 🏝️</small></div><span class="nt-thumb ok">✓</span></div>
             </div>
-            <div class="float f2" style="--d:1.3s">
+            <div class="float f2" style="--d:1.05s">
               <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
               <div class="nt-body"><div><b>Elif</b><small>Arkadaşlık isteğini kabul etti 💞</small></div><span class="nt-thumb av">E</span></div>
             </div>
-            <div class="float f3" style="--d:2.0s">
+            <div class="float f3" style="--d:1.6s">
               <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
               <div class="nt-body"><div><b>Pazar kahvaltısı</b><small>+3 kişi katıldı, son 2 yer! 🥂</small></div><span class="nt-thumb ev">🥂</span></div>
             </div>
@@ -726,6 +726,24 @@ const faqs = [
 </Base>
 
 <script>
+  // Hero bildirimleri: düşer, bir süre durur, yukarı kaybolur ve yeniden düşer
+  {
+    const floats = document.querySelector<HTMLElement>('.hero .floats');
+    if (floats && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setInterval(() => {
+        if (document.hidden) return;
+        floats.classList.add('out');
+        setTimeout(() => {
+          floats.classList.remove('out');
+          floats.querySelectorAll<HTMLElement>('.float').forEach((f) => {
+            f.style.animation = 'none';
+            void f.offsetWidth;
+            f.style.animation = '';
+          });
+        }, 900);
+      }, 11000);
+    }
+  }
 
   // Adalar ekran görüntüsü: kaydırma mesafesini görünür alana göre ayarla
   const setPan = () => document.querySelectorAll<HTMLElement>('.map-scroll').forEach((m) => m.style.setProperty('--vh', `${m.clientHeight}px`));
@@ -870,9 +888,18 @@ const faqs = [
     backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8);
     box-shadow: 0 1px 0 #fff inset, 0 8px 0 -4px rgba(255, 255, 255, 0.55), 0 15px 0 -8px rgba(255, 255, 255, 0.3), 0 30px 44px -22px rgba(110, 20, 60, 0.55);
     color: var(--plum); text-align: left;
-    animation: notif-in 0.9s var(--ease) var(--d, 0s) both, floaty 6s ease-in-out calc(var(--d, 0s) + 1s) infinite;
+    animation: notif-in 0.75s cubic-bezier(0.3, 1.3, 0.5, 1) var(--d, 0s) both, floaty 6s ease-in-out calc(var(--d, 0s) + 0.8s) infinite;
   }
-  @keyframes notif-in { from { opacity: 0; transform: translateY(-16px) scale(0.92); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+  /* Bildirimler yukarıdan tek tek düşer: tak, tak, tak */
+  @keyframes notif-in {
+    0% { opacity: 0; transform: translateY(-160px) scale(0.9); filter: blur(6px); }
+    55% { opacity: 1; filter: none; }
+    72% { transform: translateY(6px) scale(1.02); }
+    86% { transform: translateY(-2px) scale(0.995); }
+    100% { opacity: 1; transform: none; filter: none; }
+  }
+  @keyframes notif-out { to { opacity: 0; transform: translateY(-120px) scale(0.92); filter: blur(6px); } }
+  .floats.out .float { animation: notif-out 0.45s cubic-bezier(0.5, 0, 0.8, 0.4) calc(var(--d, 0s) * 0.25) both; }
   .nt-head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: rgba(70, 30, 50, 0.55); }
   .nt-head img { width: 20px; height: 20px; border-radius: 6px; box-shadow: 0 2px 6px -2px rgba(110, 20, 60, 0.5); }
   .nt-head time { margin-left: auto; font-weight: 600; letter-spacing: 0; }
