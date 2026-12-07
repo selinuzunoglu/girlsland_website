@@ -493,6 +493,19 @@ const faqs = [
       </div>
 
       <div class="inside-grid">
+        <figure class="shot" data-reveal>
+          <div class="shot-phone">
+            <Phone class="ph-shot" tilt={-3} dark={false}>
+              <div class="scr-cover"><img src="/img/screens/kapak.jpg" alt="Girlsland açılış ekranı: ada manzarası, Kayıt ol ve Giriş yap düğmeleri" width="924" height="2000" loading="lazy" /></div>
+            </Phone>
+            <span class="glit gl-l" style="--t:36%;--dl:-0.4s" aria-hidden="true">kendi<br />adanı<br />keşfet</span>
+          </div>
+          <figcaption>
+            <b>🌴 Açılış</b>
+            <span>Uygulamayı açtığın an ada seni karşılar. Kayıt ol, doğrulan, içeri gir.</span>
+          </figcaption>
+        </figure>
+
         <figure class="shot" data-reveal data-delay="1">
           <div class="shot-phone">
             <Phone class="ph-shot" tilt={-2}>
@@ -513,8 +526,8 @@ const faqs = [
                 <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Kahve Adası</b><time>şimdi</time></p><small>12 yeni mesaj ☕</small></div><span class="nt-thumb ev">☕</span></div>
               </div>
             </Phone>
-            <span class="glit gl-l" style="--t:30%" aria-hidden="true">herkesin<br />meydanı</span>
-            <span class="glit gl-r" style="--t:62%;--dl:-1.5s" aria-hidden="true">toplu<br />sohbetler</span>
+            <span class="glit gl-l" style="--t:66%" aria-hidden="true">herkesin<br />meydanı</span>
+            <span class="glit gl-r" style="--t:70%;--dl:-1.5s" aria-hidden="true">toplu<br />sohbetler</span>
           </div>
           <figcaption>
             <b>🏝️ Adalar haritası</b>
@@ -579,8 +592,8 @@ const faqs = [
                 <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>3 ortak ilgi</b><time>şimdi</time></p><small>Yakınında seninle benzer 2 kişi var ✨</small></div><span class="nt-thumb ok">✓</span></div>
               </div>
             </Phone>
-            <span class="glit gl-l" style="--t:58%;--dl:-0.8s" aria-hidden="true">kart kart<br />keşfet</span>
-            <span class="glit gl-r" style="--t:28%;--dl:-2.2s" aria-hidden="true">3 ortak<br />ilgi</span>
+            <span class="glit gl-l" style="--t:16%;--dl:-0.8s" aria-hidden="true">kart kart<br />keşfet</span>
+            <span class="glit gl-r" style="--t:46%;--dl:-2.2s" aria-hidden="true">3 ortak<br />ilgi</span>
           </div>
           <figcaption>
             <b>💞 Keşfet</b>
@@ -1286,18 +1299,19 @@ const faqs = [
   .ib1 { width: 520px; height: 520px; left: -160px; top: 25%; background: #9be6df; }
   .ib2 { width: 480px; height: 480px; right: -140px; top: 10%; background: #ffc6dc; animation-delay: -9s; }
   .inside .container { position: relative; }
-  .inside-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(30px, 6vw, 90px); max-width: 1160px; margin: 0 auto; }
+  .inside-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(30px, 5vw, 80px); max-width: 1200px; margin: 0 auto; }
   .shot { margin: 0; display: grid; justify-items: center; gap: 30px; }
   .shot-phone { position: relative; }
-  .shot :global(.ph-shot) { --w: clamp(250px, 26vw, 320px); animation: floaty 8s ease-in-out infinite; }
+  .shot :global(.ph-shot) { --w: clamp(220px, 19vw, 280px); animation: floaty 8s ease-in-out infinite; }
   .shot:nth-child(2) :global(.ph-shot) { animation-delay: -4s; }
+  .shot:nth-child(3) :global(.ph-shot) { animation-delay: -2s; }
   .shot figcaption { text-align: center; max-width: 380px; }
   .shot figcaption b { display: block; font-family: var(--display); font-size: 26px; letter-spacing: -0.03em; color: var(--plum); margin-bottom: 6px; }
   .shot figcaption span { color: var(--muted); }
   /* Telefonların yanındaki simli el yazıları */
   .glit {
     position: absolute; z-index: 4; top: var(--t); white-space: nowrap;
-    font-family: var(--display); font-weight: 800; font-size: clamp(28px, 2.4vw, 36px); line-height: 0.98; letter-spacing: -0.04em;
+    font-family: var(--display); font-weight: 800; font-size: clamp(22px, 1.9vw, 30px); line-height: 0.98; letter-spacing: -0.04em;
     background: linear-gradient(110deg, #e8317a 0%, #ff6a3d 14%, #ffb020 20%, #ec3b83 32%, #7b4fe6 48%, #ff74ab 54%, #c2185b 68%, #ff8a3d 82%, #e8317a 100%);
     background-size: 300% 100%;
     -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -1333,6 +1347,10 @@ const faqs = [
   .app-tabs b { font-size: 0.6em; font-weight: 700; color: #c2185b; }
 
   /* Adalar ekranı (gerçek ekran görüntüsü, yavaşça kayar) */
+  @media (max-width: 860px) { .inside-grid { grid-template-columns: minmax(0, 1fr); max-width: 420px; gap: 60px; } .shot :global(.ph-shot) { --w: 260px; } }
+  .scr-cover { position: absolute; inset: 0; overflow: hidden; background: #6aa9e6; }
+  /* Ekran görüntüsünün kendi durum çubuğu telefonun durum çubuğunun altında kalsın */
+  .scr-cover img { position: absolute; left: 0; top: -5.2%; width: 100%; height: 105.2%; object-fit: cover; object-position: center bottom; }
   .scr-map { position: absolute; inset: 0; display: flex; flex-direction: column; background: #fdeef5; }
   .map-scroll { position: relative; flex: 1; overflow: hidden; margin-top: 2.9em; background: #2aa3c7; }
   .map-scroll img { width: 100%; height: auto; animation: pan 18s ease-in-out infinite alternate; }
