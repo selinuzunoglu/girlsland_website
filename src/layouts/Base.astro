@@ -1,6 +1,8 @@
 ---
 import '@fontsource-variable/plus-jakarta-sans';
 import '@fontsource-variable/fraunces/wght-italic.css';
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
+import '@fontsource/instrument-serif/400-italic.css';
 import '../styles/global.css';
 
 interface Props {
@@ -37,6 +39,7 @@ const ogImage = new URL('/img/icon-512.png', Astro.site);
     <meta name="twitter:card" content="summary" />
   </head>
   <body>
+    <div class="progress" aria-hidden="true"></div>
     <slot />
     <script>
       // Kaydırınca beliren öğeler (hareket azaltma tercihine saygılı)
@@ -57,11 +60,39 @@ const ogImage = new URL('/img/icon-512.png', Astro.site);
         );
         els.forEach((e) => io.observe(e));
       }
-      // Üst menü: kaydırınca cam efekti
+      // Üst menü cam efekti + kaydırma ilerlemesi + hafif paralaks
       const nav = document.querySelector('.nav');
-      const onScroll = () => nav?.classList.toggle('scrolled', scrollY > 24);
+      const bar = document.querySelector<HTMLElement>('.progress');
+      const root = document.documentElement;
+      const onScroll = () => {
+        nav?.classList.toggle('scrolled', scrollY > 24);
+        const max = root.scrollHeight - innerHeight;
+        bar?.style.setProperty('--p', String(max > 0 ? scrollY / max : 0));
+        root.style.setProperty('--sy', String(Math.min(scrollY, 1200)));
+      };
       addEventListener('scroll', onScroll, { passive: true });
       onScroll();
+
+      // Kartlarda imleci izleyen ışık
+      if (matchMedia('(hover: hover)').matches) {
+        document.querySelectorAll<HTMLElement>('[data-glow]').forEach((el) => {
+          el.addEventListener('pointermove', (e) => {
+            const r = el.getBoundingClientRect();
+            el.style.setProperty('--mx', `${e.clientX - r.left}px`);
+            el.style.setProperty('--my', `${e.clientY - r.top}px`);
+          });
+        });
+        // Giriş telefonları fareyle hafifçe döner
+        const stage = document.querySelector<HTMLElement>('[data-tilt]');
+        if (stage && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          addEventListener('pointermove', (e) => {
+            const x = e.clientX / innerWidth - 0.5;
+            const y = e.clientY / innerHeight - 0.5;
+            stage.style.setProperty('--rx', `${(-y * 8).toFixed(2)}deg`);
+            stage.style.setProperty('--ry', `${(x * 12).toFixed(2)}deg`);
+          });
+        }
+      }
     </script>
   </body>
 </html>

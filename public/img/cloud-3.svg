@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff6f4"/><stop offset="1" stop-color="#f7c3dc"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#b98ab8" stop-opacity=".55"/></linearGradient>
+<filter id="f" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="23" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="95" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3.2"/>
+</filter>
+<filter id="h" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="30" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="60" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="6"/>
+</filter>
+</defs>
+<g filter="url(#f)" fill="url(#g)"><circle cx="130" cy="130" r="50"/><circle cx="220" cy="105" r="72"/><circle cx="320" cy="90" r="88"/><circle cx="420" cy="110" r="70"/><circle cx="510" cy="135" r="52"/><circle cx="590" cy="150" r="36"/><circle cx="330" cy="150" r="85"/><circle cx="470" cy="160" r="50"/></g>
+<g filter="url(#f)" fill="url(#s)" opacity=".7"><circle cx="130" cy="130" r="50"/><circle cx="220" cy="105" r="72"/><circle cx="320" cy="90" r="88"/><circle cx="420" cy="110" r="70"/><circle cx="510" cy="135" r="52"/><circle cx="590" cy="150" r="36"/><circle cx="330" cy="150" r="85"/><circle cx="470" cy="160" r="50"/></g>
+<g filter="url(#h)" fill="#fff" opacity=".85"><circle cx="122.5" cy="115.0" r="27.500000000000004"/><circle cx="209.2" cy="83.4" r="39.6"/><circle cx="306.8" cy="63.6" r="48.400000000000006"/><circle cx="409.5" cy="89.0" r="38.5"/><circle cx="502.2" cy="119.4" r="28.6"/><circle cx="584.6" cy="139.2" r="19.8"/><circle cx="317.25" cy="124.5" r="46.75000000000001"/><circle cx="462.5" cy="145.0" r="27.500000000000004"/></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff6f4"/><stop offset="1" stop-color="#ffc9d9"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#b98ab8" stop-opacity=".55"/></linearGradient>
+<filter id="f" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="4" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="95" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3.2"/>
+</filter>
+<filter id="h" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="60" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="6"/>
+</filter>
+</defs>
+<g filter="url(#f)" fill="url(#g)"><circle cx="150" cy="150" r="60"/><circle cx="230" cy="120" r="80"/><circle cx="330" cy="105" r="95"/><circle cx="430" cy="135" r="70"/><circle cx="500" cy="160" r="45"/><circle cx="300" cy="170" r="90"/><circle cx="200" cy="175" r="55"/></g>
+<g filter="url(#f)" fill="url(#s)" opacity=".7"><circle cx="150" cy="150" r="60"/><circle cx="230" cy="120" r="80"/><circle cx="330" cy="105" r="95"/><circle cx="430" cy="135" r="70"/><circle cx="500" cy="160" r="45"/><circle cx="300" cy="170" r="90"/><circle cx="200" cy="175" r="55"/></g>
+<g filter="url(#h)" fill="#fff" opacity=".85"><circle cx="141.0" cy="132.0" r="33.0"/><circle cx="218.0" cy="96.0" r="44.0"/><circle cx="315.75" cy="76.5" r="52.25000000000001"/><circle cx="419.5" cy="114.0" r="38.5"/><circle cx="493.25" cy="146.5" r="24.750000000000004"/><circle cx="286.5" cy="143.0" r="49.50000000000001"/><circle cx="191.75" cy="158.5" r="30.250000000000004"/></g>
+</svg>

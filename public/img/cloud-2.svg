@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff6f4"/><stop offset="1" stop-color="#ffd2c4"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#b98ab8" stop-opacity=".55"/></linearGradient>
+<filter id="f" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="95" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3.2"/>
+</filter>
+<filter id="h" x="-25%" y="-50%" width="150%" height="200%">
+<feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="18" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="60" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="6"/>
+</filter>
+</defs>
+<g filter="url(#f)" fill="url(#g)"><circle cx="120" cy="120" r="45"/><circle cx="190" cy="95" r="62"/><circle cx="270" cy="105" r="55"/><circle cx="340" cy="130" r="40"/><circle cx="230" cy="140" r="60"/></g>
+<g filter="url(#f)" fill="url(#s)" opacity=".7"><circle cx="120" cy="120" r="45"/><circle cx="190" cy="95" r="62"/><circle cx="270" cy="105" r="55"/><circle cx="340" cy="130" r="40"/><circle cx="230" cy="140" r="60"/></g>
+<g filter="url(#h)" fill="#fff" opacity=".85"><circle cx="113.25" cy="106.5" r="24.750000000000004"/><circle cx="180.7" cy="76.4" r="34.1"/><circle cx="261.75" cy="88.5" r="30.250000000000004"/><circle cx="334.0" cy="118.0" r="22.0"/><circle cx="221.0" cy="122.0" r="33.0"/></g>
+</svg>
