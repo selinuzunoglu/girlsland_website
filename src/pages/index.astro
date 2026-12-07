@@ -284,22 +284,12 @@ const faqs = [
                 <span>🏠</span><span class="on">🏝️<b>Adalar</b></span><span>💞</span><span>💬</span><span>👤</span>
               </div>
             </div>
+            <div class="pnotifs">
+              <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Profil doğrulandı</b><time>şimdi</time></p><small>Hoş geldin! Adalar seni bekliyor 🏝️</small></div><span class="nt-thumb ok">✓</span></div>
+              <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Elif</b><time>şimdi</time></p><small>Arkadaşlık isteğini kabul etti 💞</small></div><span class="nt-thumb av">E</span></div>
+              <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Pazar kahvaltısı</b><time>şimdi</time></p><small>+3 kişi katıldı, son 2 yer! 🥂</small></div><span class="nt-thumb ev">🥂</span></div>
+            </div>
           </Phone>
-
-          <div class="floats">
-            <div class="float f1" style="--d:0.5s">
-              <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
-              <div class="nt-body"><div><b>Profil doğrulandı</b><small>Hoş geldin! Adalar seni bekliyor 🏝️</small></div><span class="nt-thumb ok">✓</span></div>
-            </div>
-            <div class="float f2" style="--d:1.05s">
-              <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
-              <div class="nt-body"><div><b>Elif</b><small>Arkadaşlık isteğini kabul etti 💞</small></div><span class="nt-thumb av">E</span></div>
-            </div>
-            <div class="float f3" style="--d:1.6s">
-              <div class="nt-head"><img src="/img/icon-512.png" alt="" width="20" height="20" /><span>GIRLSLAND</span><time>şimdi</time></div>
-              <div class="nt-body"><div><b>Pazar kahvaltısı</b><small>+3 kişi katıldı, son 2 yer! 🥂</small></div><span class="nt-thumb ev">🥂</span></div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -472,6 +462,7 @@ const faqs = [
 
   <!-- ═════════════ NASIL ÇALIŞIR ═════════════ -->
   <section class="section how" id="nasil">
+    <div class="how-ring" aria-hidden="true">{Array.from({ length: 16 }, (_, i) => <span style={`--i:${i}`}>♥</span>)}</div>
     <div class="container">
       <div class="section-head" data-reveal>
         <span class="kicker">Nasıl çalışır?</span>
@@ -726,22 +717,29 @@ const faqs = [
 </Base>
 
 <script>
-  // Hero bildirimleri: düşer, bir süre durur, yukarı kaybolur ve yeniden düşer
+  // Hero bildirimleri: telefonun üstünden sırayla düşer, eskiler aşağı kayar, sonra hepsi kalkar
   {
-    const floats = document.querySelector<HTMLElement>('.hero .floats');
-    if (floats && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setInterval(() => {
-        if (document.hidden) return;
-        floats.classList.add('out');
-        setTimeout(() => {
-          floats.classList.remove('out');
-          floats.querySelectorAll<HTMLElement>('.float').forEach((f) => {
-            f.style.animation = 'none';
-            void f.offsetWidth;
-            f.style.animation = '';
-          });
-        }, 900);
-      }, 11000);
+    const items = [...document.querySelectorAll<HTMLElement>('.pnotifs .pn')];
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    const show = (n: number) => items.forEach((el, i) => {
+      el.classList.toggle('on', i < n);
+      el.style.setProperty('--k', String(n - 1 - i));
+    });
+    if (items.length && reduce) show(items.length);
+    else if (items.length) {
+      (async () => {
+        await wait(700);
+        for (;;) {
+          for (let n = 1; n <= items.length; n++) { show(n); await wait(850); }
+          await wait(4500);
+          items.forEach((el) => el.classList.add('gone'));
+          await wait(600);
+          items.forEach((el) => { el.classList.remove('gone', 'on'); el.style.setProperty('--k', '-1'); });
+          await wait(900);
+          while (document.hidden) await wait(1000);
+        }
+      })();
     }
   }
 
@@ -867,53 +865,43 @@ const faqs = [
   .hero-trust span { font-size: 15px; }
   .hero-trust b { color: var(--deep); font-weight: 800; }
 
-  /* Telefonlar sağda; bildirim kartları solda, telefonlardan ayrı boş alanda durur */
+  /* Telefonlar: öndeki ada ekranı, arkadaki sohbet */
   .hero-phones { --mw: clamp(210px, 18.5vw, 270px); position: relative; height: calc(var(--mw) * 2.28); perspective: 1400px; }
   .stage {
     position: absolute; inset: 0; transform-style: preserve-3d;
     transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
     transition: transform 0.6s var(--ease);
   }
-  .halo { position: absolute; left: 30%; right: -6%; top: 6%; bottom: 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.7), transparent); filter: blur(20px); }
-  .hero-phones :global(.ph-main) { --w: var(--mw); position: absolute; left: 38%; top: 1%; z-index: 2; animation: floaty 7s ease-in-out infinite; }
-  .hero-phones :global(.ph-side) { --w: calc(var(--mw) * 0.86); position: absolute; right: -3%; top: 10%; opacity: 0.97; animation: floaty 8s ease-in-out infinite reverse; }
+  .halo { position: absolute; left: 8%; right: 0; top: 6%; bottom: 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.7), transparent); filter: blur(20px); }
+  .hero-phones :global(.ph-main) { --w: var(--mw); position: absolute; left: 16%; top: 1%; z-index: 2; animation: floaty 7s ease-in-out infinite; }
+  .hero-phones :global(.ph-side) { --w: calc(var(--mw) * 0.86); position: absolute; right: 4%; top: 10%; opacity: 0.97; animation: floaty 8s ease-in-out infinite reverse; }
   @keyframes floaty { 50% { translate: 0 -14px; } }
 
-  .floats { position: absolute; inset: 0; transform: translateZ(70px); pointer-events: none; }
-  .float {
-    position: absolute; z-index: 3; width: clamp(170px, 14vw, 204px);
-    padding: 10px 12px 12px; border-radius: 22px;
-    background: linear-gradient(160deg, rgba(255, 255, 255, 0.82), rgba(255, 245, 250, 0.6));
-    border: 1px solid rgba(255, 255, 255, 0.9);
-    backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8);
-    box-shadow: 0 1px 0 #fff inset, 0 8px 0 -4px rgba(255, 255, 255, 0.55), 0 15px 0 -8px rgba(255, 255, 255, 0.3), 0 30px 44px -22px rgba(110, 20, 60, 0.55);
-    color: var(--plum); text-align: left;
-    animation: notif-in 0.75s cubic-bezier(0.3, 1.3, 0.5, 1) var(--d, 0s) both, floaty 6s ease-in-out calc(var(--d, 0s) + 0.8s) infinite;
+  /* Bildirimler telefonun içinde, çentiğin altından tek tek düşer: tak, tak, tak */
+  .pnotifs { position: absolute; z-index: 4; left: 4.5%; right: 4.5%; top: 8.4%; pointer-events: none; }
+  .pn {
+    --k: -1;
+    position: absolute; left: 0; right: 0; top: 0;
+    display: flex; align-items: center; gap: 0.7em;
+    padding: 0.75em 0.8em; border-radius: 1.5em;
+    background: rgba(255, 250, 252, 0.82);
+    backdrop-filter: blur(14px) saturate(1.8); -webkit-backdrop-filter: blur(14px) saturate(1.8);
+    box-shadow: 0 0.1em 0 rgba(255, 255, 255, 0.9) inset, 0 1em 1.8em -0.9em rgba(80, 10, 45, 0.55);
+    opacity: 0; transform: translateY(-260%) scale(0.92);
+    transition: transform 0.6s cubic-bezier(0.3, 1.35, 0.5, 1), opacity 0.3s ease;
   }
-  /* Bildirimler yukarıdan tek tek düşer: tak, tak, tak */
-  @keyframes notif-in {
-    0% { opacity: 0; transform: translateY(-160px) scale(0.9); filter: blur(6px); }
-    55% { opacity: 1; filter: none; }
-    72% { transform: translateY(6px) scale(1.02); }
-    86% { transform: translateY(-2px) scale(0.995); }
-    100% { opacity: 1; transform: none; filter: none; }
-  }
-  @keyframes notif-out { to { opacity: 0; transform: translateY(-120px) scale(0.92); filter: blur(6px); } }
-  .floats.out .float { animation: notif-out 0.45s cubic-bezier(0.5, 0, 0.8, 0.4) calc(var(--d, 0s) * 0.25) both; }
-  .nt-head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: rgba(70, 30, 50, 0.55); }
-  .nt-head img { width: 20px; height: 20px; border-radius: 6px; box-shadow: 0 2px 6px -2px rgba(110, 20, 60, 0.5); }
-  .nt-head time { margin-left: auto; font-weight: 600; letter-spacing: 0; }
-  .nt-body { display: flex; align-items: center; gap: 8px; }
-  .nt-body > div { min-width: 0; flex: 1; }
-  .float b { display: block; font-size: 13.5px; font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; }
-  .float small { display: block; margin-top: 2px; font-size: 11.5px; color: var(--muted); line-height: 1.3; }
-  .nt-thumb { flex-shrink: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; font-size: 15px; font-weight: 900; color: #fff; box-shadow: 0 0 0 2px #fff, 0 6px 12px -6px rgba(110, 20, 60, 0.6); }
+  .pn.on { opacity: 1; transform: translateY(calc(var(--k) * 108%)) scale(calc(1 - var(--k) * 0.03)); }
+  .pn.gone { opacity: 0; transform: translateY(-200%) scale(0.94); transition: transform 0.45s cubic-bezier(0.5, 0, 0.8, 0.4), opacity 0.4s ease; }
+  .pn > img { width: 2.3em; height: 2.3em; border-radius: 0.6em; flex-shrink: 0; box-shadow: 0 0.2em 0.5em -0.2em rgba(110, 20, 60, 0.5); }
+  .pn > div { flex: 1; min-width: 0; }
+  .pn p { display: flex; align-items: baseline; gap: 0.4em; margin: 0; }
+  .pn b { flex: 1; font-size: 1em; font-weight: 800; color: var(--plum); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pn time { font-size: 0.72em; color: rgba(70, 30, 50, 0.5); }
+  .pn small { display: block; font-size: 0.86em; line-height: 1.25; color: var(--muted); }
+  .nt-thumb { flex-shrink: 0; display: grid; place-items: center; width: 2.2em; height: 2.2em; border-radius: 50%; font-size: 0.95em; font-weight: 900; color: #fff; box-shadow: 0 0 0 0.15em #fff; }
   .nt-thumb.ok { background: linear-gradient(135deg, #5ee0b0, #1fa37a); }
   .nt-thumb.av { background: linear-gradient(135deg, #ff9ac2, #b98cf0); }
-  .nt-thumb.ev { background: linear-gradient(135deg, #ffe7a0, #ffab5c); border-radius: 10px; }
-  .f1 { left: 0; top: 3%; }
-  .f2 { left: 3%; top: 36%; }
-  .f3 { left: 0; top: 69%; }
+  .nt-thumb.ev { background: linear-gradient(135deg, #ffe7a0, #ffab5c); border-radius: 0.6em; }
 
   /* Ada ekranı (tüm ölçüler telefon genişliğine göre em) */
   .scr-islands { position: absolute; inset: 0; display: flex; flex-direction: column; }
@@ -1228,7 +1216,14 @@ const faqs = [
 
   /* ─────────── ADIMLAR ─────────── */
   .how { background: linear-gradient(180deg, var(--cream), #fde6f0 50%, #fbe3ee); overflow: hidden; }
-  .how::before { content: ''; position: absolute; left: 50%; top: 52%; width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%; border: 1.5px dashed rgba(236, 59, 131, 0.18); pointer-events: none; animation: spin 80s linear infinite; }
+  .how { padding-bottom: clamp(40px, 4.5vw, 60px); }
+  .how + .inside { padding-top: clamp(40px, 4.5vw, 60px); }
+  /* Dönen kalpli halka */
+  .how-ring { --r: min(450px, 62vw); position: absolute; left: 50%; top: 54%; width: calc(var(--r) * 2); height: calc(var(--r) * 2); margin: calc(var(--r) * -1) 0 0 calc(var(--r) * -1); border-radius: 50%; border: 1.5px dashed rgba(236, 59, 131, 0.2); pointer-events: none; animation: spin 80s linear infinite; }
+  .how-ring span { position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; display: grid; place-items: center; font-size: 30px; line-height: 1; color: #ff74ab; transform: rotate(calc(var(--i) * 22.5deg)) translateY(calc(var(--r) * -1)); text-shadow: 0 4px 10px rgba(236, 59, 131, 0.35); }
+  .how-ring span:nth-child(3n + 1) { color: #b98cf0; font-size: 22px; }
+  .how-ring span:nth-child(4n + 2) { color: #ec3b83; font-size: 38px; animation: beat 1.6s ease-in-out infinite; }
+  @keyframes beat { 50% { scale: 1.25; } }
   @keyframes spin { to { transform: rotate(360deg); } }
   .steps { position: relative; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
   .steps li {
@@ -1499,12 +1494,7 @@ const faqs = [
     .halo { left: 0; right: 0; }
     .hero-phones :global(.ph-main) { left: 6%; }
     .hero-phones :global(.ph-side) { right: 2%; }
-    /* Mobilde bildirimler telefonların altında, yan yana */
-    .floats { position: absolute; inset: auto 0 calc(-1 * var(--mw) * 0.56); transform: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .hero-phones { margin-bottom: calc(var(--mw) * 0.55); }
-    .hero { padding-bottom: 110px; min-height: 0; }
-    .float { position: static; width: auto; text-align: left; }
-    .f3 { display: none; }
+    .hero { padding-bottom: 70px; min-height: 0; }
     .rv { width: 290px; }
     .ftabs { grid-template-columns: 1fr; gap: 8px; }
     .inside-grid { grid-template-columns: minmax(0, 1fr); gap: 60px; }
