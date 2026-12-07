@@ -631,13 +631,15 @@ const faqs = [
       <div class="verify" data-reveal>
         <div class="vf-phone">
           <div class="vf-halo" aria-hidden="true"></div>
-          <Phone class="ph-vf" tilt={-3}>
-            <div class="scr-cover"><img src="/img/screens/selfie.jpg" alt="Girlsland selfie doğrulama ekranı: başparmak yukarı ve kaşlar kalkık pozu" width="924" height="2000" loading="lazy" /></div>
-            <div class="vf-scan" aria-hidden="true"></div>
-          </Phone>
+          <div class="vf-wrap">
+            <Phone class="ph-vf" tilt={-3}>
+              <div class="scr-cover"><img src="/img/screens/selfie.jpg" alt="Girlsland selfie doğrulama ekranı: başparmak yukarı ve kaşlar kalkık pozu" width="924" height="2000" loading="lazy" /></div>
+              <div class="vf-scan" aria-hidden="true"></div>
+            </Phone>
+            <span class="glit gl-l" style="--t:34%;--dl:-1s" aria-hidden="true">canlı<br />poz</span>
+            <span class="glit gl-r" style="--t:60%;--dl:-2.6s" aria-hidden="true">insan<br />kontrolü</span>
+          </div>
           <span class="vf-stamp" aria-hidden="true"><b>✓</b> Onaylandı</span>
-          <span class="vf-chip vc1" aria-hidden="true">👍 Canlı poz</span>
-          <span class="vf-chip vc2" aria-hidden="true">👀 İnsan kontrolü</span>
         </div>
         <div class="vf-copy">
           <span class="vf-kick">Selfie doğrulama</span>
@@ -1495,9 +1497,7 @@ const faqs = [
   }
   .vf-stamp b { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: #1fa37a; }
   @keyframes vf-stamp { 0%, 18% { opacity: 0; transform: scale(1.6) rotate(-14deg); } 26%, 88% { opacity: 1; transform: scale(1) rotate(-8deg); } 100% { opacity: 0; transform: scale(0.9) rotate(-8deg); } }
-  .vf-chip { position: absolute; z-index: 5; padding: 8px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 800; color: #fff; background: linear-gradient(135deg, #b98cf0, #8e6cf0); border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: 0 12px 24px -12px rgba(142, 108, 240, 0.9); animation: floaty 6s ease-in-out infinite; }
-  .vf-chip.vc1 { left: 0; top: 40%; }
-  .vf-chip.vc2 { right: 2%; bottom: 16%; animation-delay: -3s; }
+  .vf-wrap { position: relative; }
   .vf-kick { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #ffb3d1; background: rgba(255, 116, 171, 0.14); border: 1px solid rgba(255, 116, 171, 0.3); }
   .vf-copy h3 { color: #fff; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; margin: 16px 0 14px; letter-spacing: -0.035em; font-weight: 700; }
   .vf-copy > p { margin: 0; color: #e2b3c9; font-size: 16.5px; }
@@ -1509,7 +1509,6 @@ const faqs = [
   @media (max-width: 860px) {
     .verify { grid-template-columns: minmax(0, 1fr); }
     .vf-phone :global(.ph-vf) { --w: 250px; }
-    .vf-chip.vc1 { left: 2%; }
   }
   .safety-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .sf {

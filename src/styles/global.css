@@ -59,7 +59,9 @@ a { color: inherit; }
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-right: 0.06em;
+  /* İtalik harflerin kuyrukları (g, ş, ç) ve eğik uçları kesilmesin */
+  padding: 0 0.08em 0.14em 0.02em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 .rainbow-text {
   background: var(--grad-rainbow);
@@ -67,7 +69,8 @@ a { color: inherit; }
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-right: 0.06em;
+  padding: 0 0.08em 0.14em 0.02em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
   animation: hue 8s ease-in-out infinite alternate;
 }
 @keyframes hue { to { background-position: 100% 0; } }
