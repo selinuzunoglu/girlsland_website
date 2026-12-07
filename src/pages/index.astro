@@ -208,8 +208,8 @@ const faqs = [
           Kendi
           <span class="rot" aria-label="adanı">
             <span class="serif">adanı</span>
-            <span class="serif" aria-hidden="true">tayfanı</span>
             <span class="serif" aria-hidden="true">dostlarını</span>
+            <span class="serif" aria-hidden="true">çevreni</span>
           </span>
           <br />keşfet.
         </h1>
@@ -230,26 +230,35 @@ const faqs = [
           <Phone class="ph-side" tilt={6}>
             <div class="scr-chat">
               <div class="sc-top">
+                <span class="sc-back">‹</span>
                 <span class="sc-av">📚</span>
-                <div><b>Kitap Adası</b><small>128 üye · 12 çevrimiçi</small></div>
+                <div class="sc-title"><b>Kitap Adası</b><small><i class="online"></i>12 çevrimiçi</small></div>
+                <span class="sc-more">⋯</span>
               </div>
               <div class="sc-body">
-                <div class="msg in"><i>Elif</i>Bu ayın kitabı ne olsun kızlar? 📖</div>
-                <div class="msg in"><i>Defne</i>Sabahattin Ali'ye ne dersiniz? 💗</div>
-                <div class="msg out">Bayılırım! Pazar Moda'da buluşalım mı? ☕</div>
-                <div class="msg in"><i>Elif</i>Etkinliği açtım, gelin 🥳</div>
+                <span class="sc-day">Bugün</span>
+                <div class="row in"><span class="mav" style="background:#ff9ac2">E</span><div class="msg"><i>Elif</i>Bu ayın kitabı ne olsun kızlar? 📖</div></div>
+                <div class="row in"><span class="mav" style="background:#b9a3e8">D</span><div class="msg"><i>Defne</i>Sabahattin Ali'ye ne dersiniz? 💗</div></div>
+                <div class="row out"><div class="msg">Bayılırım! Pazar Moda'da buluşalım mı? ☕</div></div>
                 <div class="evt">
-                  <span>🥂</span>
+                  <span class="evt-ico">🥂</span>
                   <div><b>Kitap kulübü kahvaltısı</b><small>Pazar 10:00 · Moda · 5/8</small></div>
+                  <span class="evt-go">Katıl</span>
                 </div>
+                <div class="row in"><span class="mav" style="background:#b9a3e8">D</span><div class="msg"><i>Defne</i>Yerimi ayırdım 🥳</div></div>
+                <div class="row out"><div class="msg">Ben de katıldım, görüşürüz 💗</div></div>
+                <div class="reacts"><span>💗 4</span><span>🥳 3</span></div>
+                <div class="row out"><div class="photo"><span>🌅</span><small>Geçen haftaki buluşmamız 💗</small></div></div>
+                <div class="row in typing"><span class="mav" style="background:#5cc6c9">Z</span><div class="msg"><span></span><span></span><span></span></div></div>
               </div>
-              <div class="sc-input">Mesaj yaz… <span>➤</span></div>
+              <div class="sc-input"><span class="plus">+</span><span class="ph">Mesaj yaz…</span><span class="send">➤</span></div>
             </div>
           </Phone>
 
           <Phone class="ph-main" tilt={-3}>
             <div class="scr-islands">
               <div class="si-sky">
+                <span class="si-cloud k1"></span><span class="si-cloud k2"></span>
                 <div class="si-head">
                   <b>Adalar</b>
                   <span>Bir adaya dokun, keşfet ✨</span>
@@ -257,14 +266,16 @@ const faqs = [
                 <div class="si-sun"></div>
               </div>
               <div class="si-sea">
-                <div class="isle i1"><span class="palm">🌴</span><em>📚 Kitap Adası</em></div>
+                <div class="isle i1"><span class="palm">🌴</span><em>📚 Kitap</em></div>
                 <div class="isle i2"><span class="palm">🌴</span><em>🧘‍♀️ Yoga</em></div>
-                <div class="isle i3"><span class="palm">🌴</span><em>☕ Kahve</em></div>
-                <div class="isle i4"><span class="palm">🌺</span><em>✈️ Seyahat</em></div>
-                <div class="isle i5 mystery"><span class="palm">🎁</span><em>Sürpriz Ada</em></div>
+                <div class="isle i3"><span class="palm">🌺</span><em>☕ Kahve</em></div>
+                <div class="isle i4"><span class="palm">🌴</span><em>✈️ Seyahat</em></div>
+                <div class="isle i5 mystery"><span class="palm">🎁</span><em>✨ Sürpriz</em></div>
                 <div class="boat">⛵</div>
               </div>
-              <div class="tabbar"><span>🏠</span><span class="on">🏝️</span><span>💞</span><span>💬</span><span>👤</span></div>
+              <div class="tabbar">
+                <span>🏠</span><span class="on">🏝️<b>Adalar</b></span><span>💞</span><span>💬</span><span>👤</span>
+              </div>
             </div>
           </Phone>
 
@@ -699,7 +710,7 @@ const faqs = [
   .hero-trust b { color: var(--deep); font-weight: 800; }
 
   /* Telefonlar sağda; bildirim kartları solda, telefonlardan ayrı boş alanda durur */
-  .hero-phones { --mw: clamp(210px, 18.5vw, 270px); position: relative; height: calc(var(--mw) * 2.25); perspective: 1400px; }
+  .hero-phones { --mw: clamp(210px, 18.5vw, 270px); position: relative; height: calc(var(--mw) * 2.28); perspective: 1400px; }
   .stage {
     position: absolute; inset: 0; transform-style: preserve-3d;
     transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
@@ -732,53 +743,95 @@ const faqs = [
   .f2 { left: 2%; top: 37%; animation-delay: -2s; }
   .f3 { left: 1%; top: 70%; animation-delay: -4s; }
 
-  /* Ada ekranı */
+  /* Ada ekranı (tüm ölçüler telefon genişliğine göre em) */
   .scr-islands { position: absolute; inset: 0; display: flex; flex-direction: column; }
-  .si-sky { position: relative; height: 34%; background: linear-gradient(180deg, #c8b4ef, #f6b6d3 70%, #ffc9a8); padding: 44px 18px 0; }
-  .si-head b { display: block; font-family: var(--display); font-size: 22px; font-weight: 800; color: var(--plum); letter-spacing: -0.03em; }
-  .si-head span { font-size: 11px; color: var(--plum-2); }
-  .si-sun { position: absolute; right: 22px; bottom: -26px; width: 84px; height: 84px; border-radius: 50%; background: radial-gradient(#fff1b8, #ffc56e); box-shadow: 0 0 40px 10px rgba(255, 210, 122, 0.6); }
-  .si-sea { position: relative; flex: 1; background: linear-gradient(180deg, #8fe0dc, #5cc6c9 40%, #3fa9b5); overflow: hidden; }
+  .si-sky { position: relative; height: 33%; background: linear-gradient(180deg, #b9a3ee 0%, #e9a9d8 45%, #ffb9b9 75%, #ffd3a6 100%); padding: 3.9em 1.4em 0; overflow: hidden; }
+  .si-head { position: relative; z-index: 2; }
+  .si-head b { display: block; font-family: var(--display); font-size: 2em; font-weight: 800; color: var(--plum); letter-spacing: -0.04em; line-height: 1; }
+  .si-head span { display: block; margin-top: 0.35em; font-size: 0.85em; font-weight: 600; color: var(--plum-2); opacity: 0.85; }
+  .si-cloud { position: absolute; height: 0.9em; border-radius: 99px; background: rgba(255, 255, 255, 0.75); filter: blur(0.5px); }
+  .si-cloud::before { content: ''; position: absolute; width: 1.3em; height: 1.3em; left: 25%; top: -0.6em; border-radius: 50%; background: inherit; }
+  .k1 { width: 3.6em; right: 34%; top: 38%; animation: bob 5s ease-in-out infinite; }
+  .k2 { width: 2.6em; right: 8%; top: 22%; opacity: 0.7; animation: bob 6s ease-in-out infinite reverse; }
+  .si-sun { position: absolute; right: 1.6em; bottom: -2.6em; width: 6.4em; height: 6.4em; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #fffbe0, #ffd27a 55%, #ffab7a); box-shadow: 0 0 3em 1em rgba(255, 210, 122, 0.55); }
+  .si-sea { position: relative; flex: 1; background: linear-gradient(180deg, #a6ece6 0%, #6fd2d0 30%, #4bb8c2 70%, #3a9fb2); overflow: hidden; }
   .si-sea::before {
     content: ''; position: absolute; inset: 0;
-    background: repeating-linear-gradient(170deg, transparent 0 22px, rgba(255, 255, 255, 0.18) 22px 24px);
+    background: repeating-linear-gradient(172deg, transparent 0 1.6em, rgba(255, 255, 255, 0.16) 1.6em 1.72em);
     animation: shimmer 6s linear infinite;
   }
-  @keyframes shimmer { to { background-position: 0 120px; } }
+  .si-sea::after { content: ''; position: absolute; right: 2.4em; top: 0; width: 4.4em; height: 40%; background: repeating-linear-gradient(180deg, rgba(255, 236, 170, 0.55) 0 0.25em, transparent 0.25em 0.75em); filter: blur(0.5px); mask-image: linear-gradient(180deg, #000, transparent); }
+  @keyframes shimmer { to { background-position: 0 10em; } }
   .isle {
-    position: absolute; width: 74px; height: 30px; border-radius: 50%;
-    background: radial-gradient(ellipse at 50% 30%, #ffe9b8, #f2cf8c);
-    box-shadow: 0 6px 0 -2px rgba(0, 80, 90, 0.18);
+    position: absolute; z-index: 1; width: 5.6em; height: 2.1em; border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 30%, #fff1c9, #f2d08e 70%, #e2b56d);
+    box-shadow: 0 0 0 0.35em rgba(255, 255, 255, 0.28), 0 0.5em 0.6em -0.3em rgba(0, 70, 80, 0.35);
     display: flex; justify-content: center;
+    animation: bob 4s ease-in-out infinite;
   }
-  .isle .palm { position: absolute; bottom: 12px; font-size: 30px; }
-  .isle em { position: absolute; top: 32px; white-space: nowrap; font-style: normal; font-size: 10px; font-weight: 800; color: #fff; background: rgba(58, 16, 39, 0.55); padding: 2px 7px; border-radius: 99px; }
-  .i1 { left: 12%; top: 18%; } .i2 { right: 10%; top: 12%; }
-  .i3 { left: 38%; top: 40%; } .i4 { left: 8%; top: 64%; }
-  .i5 { right: 12%; top: 60%; }
-  .mystery { background: radial-gradient(ellipse at 50% 30%, #f5e1ff, #d9b8f5); }
-  .boat { position: absolute; top: 34%; left: -10%; font-size: 22px; animation: sail 14s linear infinite; }
-  @keyframes sail { to { left: 105%; } }
-  .tabbar { display: flex; justify-content: space-around; padding: 10px 6px 18px; background: #fff; font-size: 17px; border-top: 1px solid var(--line); }
-  .tabbar span { opacity: 0.5; } .tabbar .on { opacity: 1; filter: drop-shadow(0 2px 6px rgba(232, 49, 122, 0.5)); }
+  .isle .palm { position: absolute; bottom: 0.9em; font-size: 2.3em; line-height: 1; filter: drop-shadow(0 0.1em 0.08em rgba(0, 60, 40, 0.25)); }
+  .isle em {
+    position: absolute; top: 2.55em; white-space: nowrap; font-style: normal;
+    font-size: 0.78em; font-weight: 800; color: var(--plum);
+    background: rgba(255, 255, 255, 0.92); padding: 0.25em 0.7em; border-radius: 99px;
+    box-shadow: 0 0.3em 0.6em -0.3em rgba(0, 60, 70, 0.5);
+  }
+  .i1 { left: 9%; top: 11%; } .i2 { right: 9%; top: 15%; animation-delay: -1s; }
+  .i3 { left: 34%; top: 41%; animation-delay: -2s; }
+  .i4 { left: 6%; top: 70%; animation-delay: -1.5s; } .i5 { right: 7%; top: 69%; animation-delay: -3s; }
+  .mystery { background: radial-gradient(ellipse at 50% 30%, #f7e8ff, #d9b8f5 70%, #c39ae8); }
+  .boat { position: absolute; z-index: 2; top: 31%; left: -12%; font-size: 1.6em; animation: sail 16s linear infinite; }
+  @keyframes sail { to { left: 108%; } }
+  .tabbar {
+    position: absolute; left: 5%; right: 5%; bottom: 3.6%; z-index: 3;
+    display: flex; justify-content: space-around; align-items: center;
+    padding: 0.5em 0.4em; border-radius: 99px;
+    background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 0.8em 1.6em -0.8em rgba(40, 10, 30, 0.45);
+    font-size: 1.15em;
+  }
+  .tabbar span { display: inline-flex; align-items: center; gap: 0.3em; padding: 0.3em 0.45em; opacity: 0.55; }
+  .tabbar .on { opacity: 1; padding: 0.3em 0.7em; border-radius: 99px; background: linear-gradient(135deg, #ffe0ec, #ffd0e3); }
+  .tabbar .on b { font-size: 0.62em; color: var(--deep); font-weight: 800; }
 
   /* Sohbet ekranı */
-  .scr-chat { position: absolute; inset: 0; display: flex; flex-direction: column; background: linear-gradient(180deg, #fff, #fdeaf3); }
-  .sc-top { display: flex; gap: 10px; align-items: center; padding: 40px 14px 10px; border-bottom: 1px solid var(--line); background: #fff; }
-  .sc-av { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #b9a3e8, #ff9ac2); }
-  .sc-top b { display: block; font-size: 13px; color: var(--plum); }
-  .sc-top small { font-size: 10px; color: var(--muted); }
-  .sc-body { flex: 1; padding: 12px 10px; display: flex; flex-direction: column; gap: 8px; }
-  .msg { max-width: 82%; padding: 8px 11px; border-radius: 16px; font-size: 11.5px; line-height: 1.35; }
-  .msg i { display: block; font-style: normal; font-size: 9.5px; font-weight: 800; color: var(--pink); margin-bottom: 1px; }
-  .msg.in { background: #fff; box-shadow: 0 3px 10px -6px rgba(194, 24, 91, 0.4); border-bottom-left-radius: 5px; }
-  .msg.out { align-self: flex-end; background: var(--grad); color: #fff; border-bottom-right-radius: 5px; }
-  .evt { display: flex; gap: 8px; align-items: center; padding: 9px 10px; border-radius: 14px; background: #fff6d9; border: 1px solid #ffe2a1; font-size: 18px; }
-  .evt b { display: block; font-size: 11px; color: var(--plum); }
-  .evt small { font-size: 9.5px; color: var(--muted); }
-  .sc-input { margin: 8px 10px 16px; padding: 9px 12px; border-radius: 99px; background: #fff; border: 1px solid var(--line); color: #c49ab0; font-size: 11px; display: flex; justify-content: space-between; }
-  .sc-input span { color: var(--pink); }
-
+  .scr-chat { position: absolute; inset: 0; display: flex; flex-direction: column; background: linear-gradient(180deg, #fff 0%, #fff4f8 50%, #fde6f0); }
+  .sc-top { display: flex; gap: 0.55em; align-items: center; padding: 3.5em 0.9em 0.7em; border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, 0.92); }
+  .sc-back { font-size: 1.8em; line-height: 0.6; color: var(--pink); font-weight: 300; }
+  .sc-av { flex-shrink: 0; width: 2.4em; height: 2.4em; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #b9a3e8, #ff9ac2); font-size: 1em; box-shadow: 0 0 0 0.15em #fff, 0 0 0 0.28em #ffc7dc; }
+  .sc-title { min-width: 0; flex: 1; }
+  .sc-title b { display: block; font-size: 1em; color: var(--plum); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sc-title small { display: flex; align-items: center; gap: 0.3em; font-size: 0.72em; color: var(--muted); white-space: nowrap; }
+  .online { width: 0.55em; height: 0.55em; border-radius: 50%; background: #2fbf71; box-shadow: 0 0 0 0.15em rgba(47, 191, 113, 0.25); }
+  .sc-more { color: var(--muted); font-size: 1.2em; }
+  .sc-body { flex: 1; padding: 0.8em 0.75em; display: flex; flex-direction: column; gap: 0.55em; overflow: hidden; }
+  .sc-day { align-self: center; font-size: 0.66em; font-weight: 700; color: var(--muted); background: rgba(255, 255, 255, 0.8); padding: 0.2em 0.8em; border-radius: 99px; }
+  .row { display: flex; align-items: flex-end; gap: 0.4em; }
+  .row.out { justify-content: flex-end; }
+  .mav { flex-shrink: 0; width: 1.6em; height: 1.6em; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 0.7em; font-weight: 800; }
+  .msg { max-width: 80%; padding: 0.55em 0.8em; border-radius: 1.2em; font-size: 0.86em; line-height: 1.35; }
+  .msg i { display: block; font-style: normal; font-size: 0.82em; font-weight: 800; color: var(--pink); margin-bottom: 0.1em; }
+  .in .msg { background: #fff; box-shadow: 0 0.3em 0.8em -0.5em rgba(194, 24, 91, 0.45); border-bottom-left-radius: 0.35em; }
+  .out .msg { background: var(--grad); color: #fff; border-bottom-right-radius: 0.35em; box-shadow: 0 0.4em 0.9em -0.5em rgba(236, 59, 131, 0.8); }
+  .evt { display: flex; gap: 0.6em; align-items: center; padding: 0.65em 0.7em; border-radius: 1em; background: linear-gradient(135deg, #fff8e3, #fff); border: 1px solid #ffe2a1; box-shadow: 0 0.4em 1em -0.6em rgba(200, 140, 20, 0.6); }
+  .evt-ico { display: grid; place-items: center; width: 2.2em; height: 2.2em; border-radius: 0.7em; background: #ffe9b0; font-size: 1em; flex-shrink: 0; }
+  .evt div { min-width: 0; flex: 1; }
+  .evt b { display: block; font-size: 0.78em; color: var(--plum); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .evt small { font-size: 0.66em; color: var(--muted); white-space: nowrap; }
+  .evt-go { font-size: 0.68em; font-weight: 800; color: #fff; background: var(--grad); padding: 0.35em 0.8em; border-radius: 99px; }
+  .photo { position: relative; width: 62%; aspect-ratio: 4 / 3; border-radius: 1em; border-bottom-right-radius: 0.35em; overflow: hidden; background: linear-gradient(180deg, #b9a3ee, #ffa9c4 45%, #ffd27a 62%, #4bb8c2 63%, #2f8fa6); box-shadow: 0 0.5em 1em -0.6em rgba(90, 20, 60, 0.6); }
+  .photo span { position: absolute; left: 50%; top: 36%; transform: translate(-50%, -50%); font-size: 1.8em; }
+  .photo small { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.5em 0.6em; font-size: 0.62em; font-weight: 700; color: #fff; background: linear-gradient(transparent, rgba(30, 10, 30, 0.55)); }
+  .reacts { align-self: flex-end; display: flex; gap: 0.3em; margin-top: -0.3em; }
+  .reacts span { font-size: 0.66em; font-weight: 800; color: var(--plum-2); background: #fff; padding: 0.15em 0.55em; border-radius: 99px; box-shadow: 0 0.2em 0.5em -0.3em rgba(194, 24, 91, 0.6); }
+  .typing .msg { display: flex; gap: 0.25em; padding: 0.75em 0.9em; }
+  .typing .msg span { width: 0.42em; height: 0.42em; border-radius: 50%; background: #d7a3bd; animation: dot 1.2s ease-in-out infinite; }
+  .typing .msg span:nth-child(2) { animation-delay: 0.15s; } .typing .msg span:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes dot { 30% { transform: translateY(-0.3em); background: var(--pink); } 60% { transform: none; } }
+  .sc-input { display: flex; align-items: center; gap: 0.5em; margin: 0.5em 0.75em 2.2em; padding: 0.35em 0.35em 0.35em 0.45em; border-radius: 99px; background: #fff; border: 1px solid var(--line); box-shadow: 0 0.5em 1em -0.8em rgba(194, 24, 91, 0.6); }
+  .sc-input .plus { display: grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: #ffe0ec; color: var(--deep); font-weight: 800; }
+  .sc-input .ph { flex: 1; color: #c49ab0; font-size: 0.8em; }
+  .sc-input .send { display: grid; place-items: center; width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--grad); color: #fff; font-size: 0.8em; }
   .waves { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 160px; z-index: 3; }
   .w1 { fill: #9be6df; opacity: 0.55; animation: wave 9s ease-in-out infinite alternate; }
   .w2 { fill: #5cc6c9; opacity: 0.6; animation: wave 7s ease-in-out infinite alternate-reverse; }
