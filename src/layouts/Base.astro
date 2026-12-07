@@ -26,7 +26,7 @@ const ogImage = new URL('/img/icon-512.png', Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/png" href="/img/favicon.png" />
+    <link rel="icon" type="image/png" href="/img/favicon.png" id="fav" />
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
     <meta name="theme-color" content="#f7a1c4" />
     <meta property="og:type" content="website" />
@@ -93,6 +93,74 @@ const ogImage = new URL('/img/icon-512.png', Astro.site);
           });
         }
       }
+      // Sekme simgesi: ada dalgaların üstünde sallanır (Chrome, Firefox, Edge)
+      (() => {
+        const link = document.getElementById('fav') as HTMLLinkElement | null;
+        if (!link || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const S = 64;
+        const cv = document.createElement('canvas');
+        cv.width = cv.height = S;
+        const ctx = cv.getContext('2d');
+        const img = new Image();
+        img.src = '/img/icon-512.png';
+        img.onload = () => {
+          if (!ctx) return;
+          let t = 0;
+          const frame = () => {
+            t += 0.16;
+            ctx.clearRect(0, 0, S, S);
+            ctx.save();
+            ctx.beginPath();
+            ctx.roundRect(0, 0, S, S, 15);
+            ctx.clip();
+            const sky = ctx.createLinearGradient(0, 0, 0, S);
+            sky.addColorStop(0, '#b9a3e8');
+            sky.addColorStop(0.6, '#ffc2c4');
+            sky.addColorStop(1, '#8fe0dc');
+            ctx.fillStyle = sky;
+            ctx.fillRect(0, 0, S, S);
+            // ada hafifçe sallanır ve yükselip alçalır
+            ctx.save();
+            ctx.translate(S / 2, S * 0.7 + Math.sin(t * 0.9) * 1.6);
+            ctx.rotate(Math.sin(t) * 0.09);
+            ctx.drawImage(img, -S / 2, -S * 0.7, S, S);
+            ctx.restore();
+            // akan dalgalar
+            const wave = (base: number, amp: number, speed: number, color: string) => {
+              ctx.beginPath();
+              ctx.moveTo(0, S);
+              for (let x = 0; x <= S; x += 2) ctx.lineTo(x, base + Math.sin(x * 0.16 + t * speed) * amp);
+              ctx.lineTo(S, S);
+              ctx.closePath();
+              ctx.fillStyle = color;
+              ctx.fill();
+            };
+            wave(S * 0.74, 2.2, 1.6, 'rgba(143, 224, 220, 0.85)');
+            wave(S * 0.82, 2, -1.3, '#4bb8c2');
+            ctx.restore();
+            link.href = cv.toDataURL('image/png');
+          };
+          setInterval(frame, 90);
+        };
+      })();
+
+      // Sekmeden ayrılınca başlık seslenir (Safari dahil her tarayıcıda)
+      (() => {
+        const original = document.title;
+        const calls = ['🌴 Adan seni bekliyor…', '💗 Hey, geri gel!', '🏝️ Girlsland'];
+        let i = 0;
+        let timer: number | undefined;
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) {
+            i = 0;
+            document.title = calls[0];
+            timer = window.setInterval(() => { i = (i + 1) % calls.length; document.title = calls[i]; }, 1600);
+          } else {
+            clearInterval(timer);
+            document.title = original;
+          }
+        });
+      })();
     </script>
   </body>
 </html>
