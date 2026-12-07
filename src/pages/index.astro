@@ -10,6 +10,14 @@ const interests = [
   '🎧 Müzik', '🌿 Doğa', '💼 Kariyer', '🐾 Hayvanlar', '📸 Fotoğraf', '🧶 El işi', '💃 Dans', '🌊 Deniz',
 ];
 
+// İkinci kayan şerit: adalarda olan buluşmalar (ters yönde, renkli)
+const plans = [
+  ['🥂', 'Pazar kahvaltısı', '#ec3b83'], ['🎤', 'Karaoke gecesi', '#8e6cf0'], ['🧺', 'Parkta piknik', '#1fa37a'],
+  ['📖', 'Kitap kulübü', '#ff7a2e'], ['🏐', 'Plaj voleybolu', '#1f7fe0'], ['🎨', 'Seramik atölyesi', '#c2185b'],
+  ['🚲', 'Sahilde bisiklet', '#159a72'], ['🍷', 'Şarap tadımı', '#9b2c5e'], ['🧘‍♀️', 'Gün doğumu yogası', '#8e6cf0'],
+  ['🎬', 'Açık hava sineması', '#ff7a2e'], ['💅', 'Manikür günü', '#ec3b83'], ['☕', 'Kahve & sohbet', '#a0522d'],
+];
+
 const features = [
   {
     icon: '🏝️',
@@ -305,6 +313,9 @@ const faqs = [
   <div class="marquee" aria-label="İlgi alanları">
     <div class="track">
       {[...interests, ...interests].map((t) => <span>{t}</span>)}
+    </div>
+    <div class="track rev" aria-hidden="true">
+      {[...plans, ...plans].map(([e, t, c]) => <span class="plan" style={`--c:${c}`}><i>{e}</i>{t}</span>)}
     </div>
   </div>
 
@@ -1048,9 +1059,17 @@ const faqs = [
   @keyframes wave { to { transform: translateX(-40px); } }
 
   /* ─────────── MARQUEE ─────────── */
-  .marquee { overflow: hidden; padding: 20px 0; background: var(--cream); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+  .marquee { overflow: hidden; padding: 22px 0 6px; background: var(--cream); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
   .track { display: flex; gap: 14px; width: max-content; animation: scroll 50s linear infinite; }
   .track span { padding: 11px 20px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 18px -14px rgba(130, 20, 70, 0.5); font-weight: 700; color: var(--plum-2); white-space: nowrap; }
+  .track.rev { margin-top: 14px; animation-direction: reverse; animation-duration: 60s; }
+  .track .plan {
+    display: inline-flex; align-items: center; gap: 9px; padding: 8px 20px 8px 8px; color: #fff; border: 0;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--c) 70%, #fff), var(--c));
+    box-shadow: 0 10px 22px -12px var(--c), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  }
+  .plan i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-style: normal; background: rgba(255, 255, 255, 0.92); }
+  .marquee:hover .track { animation-play-state: paused; }
   @keyframes scroll { to { transform: translateX(-50%); } }
 
   /* ─────────── ORTAK: imleci izleyen ışık ─────────── */
@@ -1064,7 +1083,7 @@ const faqs = [
 
   /* ─────────── BENTO ─────────── */
   .features {
-    overflow: hidden;
+    overflow: hidden; padding-top: clamp(40px, 5vw, 70px);
     background:
       radial-gradient(rgba(236, 59, 131, 0.13) 1.2px, transparent 1.3px) 0 0 / 26px 26px,
       var(--cream);
