@@ -18,9 +18,27 @@ const { solid = false } = Astro.props;
       <a href="/#yorumlar" style="--c:#1976d2"><i>💬</i>Yorumlar</a>
       <a href="/#sss" style="--c:#c2185b"><i>💗</i>SSS</a>
     </nav>
-    <a href="/#indir" class="btn btn-primary cta">İndir <span aria-hidden="true">→</span></a>
+    <div class="right">
+      <button class="menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="/#indir" class="btn btn-primary cta">İndir <span aria-hidden="true">→</span></a>
+    </div>
   </div>
 </header>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('.nav');
+  const btn = nav?.querySelector<HTMLButtonElement>('.menu-btn');
+  const set = (open: boolean) => {
+    nav?.classList.toggle('open', open);
+    btn?.setAttribute('aria-expanded', String(open));
+    btn?.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+  };
+  btn?.addEventListener('click', () => set(!nav?.classList.contains('open')));
+  nav?.querySelectorAll('.links a').forEach((a) => a.addEventListener('click', () => set(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+</script>
 
 <style>
   .nav {
@@ -74,9 +92,40 @@ const { solid = false } = Astro.props;
   .links a:hover i { background: rgba(255, 255, 255, 0.3); box-shadow: none; transform: rotate(-12deg) scale(1.1); }
   .cta { padding: 12px 22px; font-size: 15px; }
   @media (max-width: 1100px) { .links a { padding: 9px 11px 9px 8px; font-size: 14px; } }
+  .right { display: flex; align-items: center; gap: 10px; }
+  .menu-btn { display: none; }
   @media (max-width: 900px) {
-    .links { display: none; }
+    .inner { position: relative; padding-left: 14px; }
     .brand img { width: 96px; }
-    .inner { padding-left: 14px; }
+    /* Telefonda ve tablette menü: renkli düğme + açılır panel */
+    .menu-btn {
+      display: grid; place-content: center; gap: 4px;
+      width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer;
+      background: linear-gradient(135deg, #fff, #ffe6f0);
+      box-shadow: 0 8px 20px -10px rgba(130, 20, 70, 0.55), inset 0 0 0 1px rgba(236, 59, 131, 0.18);
+    }
+    .menu-btn span { display: block; width: 18px; height: 2.4px; border-radius: 2px; background: var(--deep); transition: transform 0.35s var(--ease), opacity 0.25s ease; }
+    .nav.open .menu-btn span:nth-child(1) { transform: translateY(6.4px) rotate(45deg); }
+    .nav.open .menu-btn span:nth-child(2) { opacity: 0; }
+    .nav.open .menu-btn span:nth-child(3) { transform: translateY(-6.4px) rotate(-45deg); }
+    .links, .nav.scrolled .links, .nav.solid .links {
+      position: absolute; left: 0; right: 0; top: calc(100% + 10px);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px;
+      border-radius: 28px;
+      background: rgba(255, 248, 251, 0.98);
+      border: 1px solid #fff;
+      backdrop-filter: blur(18px) saturate(1.6); -webkit-backdrop-filter: blur(18px) saturate(1.6);
+      box-shadow: 0 30px 60px -24px rgba(130, 20, 70, 0.5);
+      opacity: 0; visibility: hidden; transform: translateY(-10px) scale(0.98); transform-origin: top center;
+      transition: opacity 0.3s var(--ease), transform 0.35s var(--ease), visibility 0.3s;
+    }
+    .nav.open .links { opacity: 1; visibility: visible; transform: none; }
+    .links a { padding: 12px 14px; font-size: 15.5px; background: color-mix(in srgb, var(--c) 8%, #fff); }
+    .links i { width: 30px; height: 30px; font-size: 15px; }
+    .nav.open .inner { background: rgba(255, 250, 251, 0.85); border-color: #fff; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+  }
+  @media (max-width: 400px) {
+    .links { grid-template-columns: 1fr; }
+    .cta { padding: 11px 16px; }
   }
 </style>
