@@ -140,3 +140,5 @@ h1 .serif, h2 .serif { font-weight: 400; letter-spacing: -0.02em; font-size: 1.0
   [data-reveal] { opacity: 1; transform: none; filter: none; }
   html { scroll-behavior: auto; }
 }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
