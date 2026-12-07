@@ -121,6 +121,13 @@ const feedKinds = [
   },
 ];
 
+// "Uygulamanın içinden" bölümündeki Keşfet ekranında dönen örnek profiller
+const people = [
+  { name: 'Elif', age: 27, where: 'Kadıköy · ~2 km', emoji: '👩🏻‍🦰', bg: 'linear-gradient(160deg,#ffb3cf,#e8317a)', active: 'Şimdi aktif', shared: ['📚 Kitap', '☕ Kahve', '🧘‍♀️ Yoga'], hobbies: ['🎨 Resim', '🌿 Doğa', '🎬 Film'], looking: 'Hafta sonu buluşmaları' },
+  { name: 'Zeynep', age: 24, where: 'Beşiktaş · ~4 km', emoji: '👩🏽', bg: 'linear-gradient(160deg,#c9b6f5,#8e6cf0)', active: '12 dk önce aktifti', shared: ['✈️ Seyahat', '📸 Fotoğraf'], hobbies: ['🏃‍♀️ Koşu', '🎧 Müzik', '🍳 Yemek'], looking: 'Gezi arkadaşı' },
+  { name: 'Defne', age: 29, where: 'Moda · ~1 km', emoji: '👩🏼‍🦱', bg: 'linear-gradient(160deg,#ffd9a0,#ff8a5c)', active: 'Şimdi aktif', shared: ['☕ Kahve', '💼 Kariyer', '📚 Kitap'], hobbies: ['🧶 El işi', '🐾 Hayvanlar', '💃 Dans'], looking: 'Kahve sohbeti' },
+];
+
 const steps = [
   { n: '01', title: 'İndir ve kaydol', text: 'E-postanla birkaç saniyede hesabını aç. 18 yaşını doldurmuş olman yeterli.' },
   { n: '02', title: 'Doğrulan', text: 'Kısa bir selfie çek. Ekibimiz her başvuruyu inceler; yalnızca gerçek kadınlar içeri girer.' },
@@ -324,11 +331,31 @@ const faqs = [
             </ul>
           </div>
           <div class="mini-map" aria-hidden="true">
-            <div class="mm-sun"></div>
-            <div class="mm-isle a">🌴<em>Kitap</em></div>
-            <div class="mm-isle b">🌴<em>Yoga</em></div>
-            <div class="mm-isle c">🌺<em>Kahve</em></div>
-            <div class="mm-boat">⛵</div>
+            <div class="mm-sky">
+              <div class="mm-sun"><i></i><i></i><i></i></div>
+              <img class="mm-cloud cl1" src="/img/cloud-1.svg" alt="" />
+              <img class="mm-cloud cl2" src="/img/cloud-2.svg" alt="" />
+              <div class="mm-plane"><span class="banner">♥ GIRLSLAND ♥</span><span class="rope"></span><span class="pl">🛩️</span></div>
+              <span class="mm-balloon">🎈</span>
+              <div class="mm-birds"><span class="mb mb1"><svg viewBox="0 0 40 16"><path d="M1 12 Q 10 1 20 10 Q 30 1 39 12 Q 30 5 20 13 Q 10 5 1 12Z" /></svg></span><span class="mb mb2"><svg viewBox="0 0 40 16"><path d="M1 12 Q 10 1 20 10 Q 30 1 39 12 Q 30 5 20 13 Q 10 5 1 12Z" /></svg></span><span class="mb mb3"><svg viewBox="0 0 40 16"><path d="M1 12 Q 10 1 20 10 Q 30 1 39 12 Q 30 5 20 13 Q 10 5 1 12Z" /></svg></span><span class="mb mb4"><svg viewBox="0 0 40 16"><path d="M1 12 Q 10 1 20 10 Q 30 1 39 12 Q 30 5 20 13 Q 10 5 1 12Z" /></svg></span></div>
+              <span class="mm-spark sp1">✦</span><span class="mm-spark sp2">✧</span><span class="mm-spark sp3">✦</span>
+            </div>
+            <div class="mm-sea">
+              <span class="mm-glint"></span>
+              <svg class="mm-bridges" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M50 66 C 38 62 26 60 16 56" /><path d="M50 66 C 62 62 74 58 84 54" />
+                <path d="M50 66 C 42 76 30 82 22 86" /><path d="M50 66 C 60 76 70 82 80 86" />
+              </svg>
+              <span class="mm-boat">⛵<i></i></span>
+              <span class="mm-dolphin">🐬</span>
+              <span class="mm-fish f1">🐠</span><span class="mm-fish f2">🐟</span>
+              <span class="mm-turtle">🐢</span>
+            </div>
+            <div class="mi main" style="--x:50%;--y:66%;--s:1.35"><span class="mi-deco">🌴<b>🏰</b>🌴</span><span class="mi-sand"></span><span class="mi-fl">🦩</span><em class="mi-lbl hot">🏰 Ana Ada <i>⭐</i></em></div>
+            <div class="mi" style="--x:16%;--y:55%"><span class="mi-deco">🌴<b>📚</b></span><span class="mi-sand"></span><em class="mi-lbl">📚 Kitap <i>128</i></em></div>
+            <div class="mi" style="--x:84%;--y:53%"><span class="mi-deco"><b>🧘‍♀️</b>🌴</span><span class="mi-sand"></span><em class="mi-lbl">🧘‍♀️ Yoga <i>94</i></em></div>
+            <div class="mi" style="--x:22%;--y:86%"><span class="mi-deco">🌺<b>☕</b>🌴</span><span class="mi-sand"></span><em class="mi-lbl">☕ Kahve <i>211</i></em></div>
+            <div class="mi myst" style="--x:80%;--y:86%"><span class="mi-deco"><b>🎁</b></span><span class="mi-sand"></span><em class="mi-lbl">✨ Sürpriz Ada</em></div>
           </div>
         </article>
 
@@ -452,6 +479,105 @@ const faqs = [
           ))
         }
       </ol>
+    </div>
+  </section>
+
+  <!-- ═════════════ UYGULAMANIN İÇİNDEN ═════════════ -->
+  <section class="section inside" id="ekranlar">
+    <div class="inside-bg" aria-hidden="true"><span class="ib1"></span><span class="ib2"></span></div>
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="kicker">Uygulamanın içinden</span>
+        <h2>Adalarda gez, <span class="serif grad-text">kızlarla tanış.</span></h2>
+        <p class="lead">Girlsland'den gerçek ekranlar: ilgi alanı adalarının haritası ve yakınındaki kadınları keşfettiğin kartlar.</p>
+      </div>
+
+      <div class="inside-grid">
+        <figure class="shot" data-reveal data-delay="1">
+          <div class="shot-phone">
+            <Phone class="ph-shot" tilt={-2}>
+              <div class="scr-map">
+                <div class="map-scroll"><img src="/img/screens/adalar.jpg" alt="Girlsland Adalar ekranı: Ana Ada, Tırnak, Oyun, Kariyer, Fotoğraf ve Sohbet adaları" width="924" height="1633" loading="lazy" /></div>
+                <div class="app-tabs">
+                  <span class:list={[{ on: false }]}><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z"/></svg></span>
+                  <span class:list={[{ on: true }]}><svg viewBox="0 0 24 24"><path d="m3 18 6-8 4 5 3-3 5 6z"/></svg><b>Adalar</b></span>
+                  <span class:list={[{ on: false }]}><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span>
+                  <span><svg viewBox="0 0 24 24"><path d="M4 7c3 2 13 2 16 0v4c0 4-3.5 7-8 7s-8-3-8-7z"/></svg></span>
+                  <span><svg viewBox="0 0 24 24"><path d="M5 5h14v10H9l-4 4z"/></svg></span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4.5-6 8-6s7 2 8 6"/></svg></span>
+                </div>
+              </div>
+            </Phone>
+            <span class="tag tg1">🏰 Ana Ada: herkesin meydanı</span>
+            <span class="tag tg2">✅ 4 adaya üyesin</span>
+          </div>
+          <figcaption>
+            <b>🏝️ Adalar haritası</b>
+            <span>Tırnak, oyun, kariyer, fotoğraf, sohbet… Her ilgi alanının kendi adası ve toplu sohbeti var. Dokun, katıl, sohbete dal.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-reveal data-delay="2">
+          <div class="shot-phone">
+            <Phone class="ph-shot" tilt={2}>
+              <div class="scr-disc">
+                <div class="dc-head">
+                  <span class="dc-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3.5 19c.6-3.4 3-5 5.5-5s4.9 1.6 5.5 5zM14 14.4c.8-.3 1.6-.4 2.5-.4 2.2 0 4 1.4 4.5 5h-5"/></svg></span>
+                  <div><b>Keşfet</b><small>Yeni kız arkadaşlar edin 💗</small></div>
+                </div>
+                <div class="dc-row">
+                  <span class="dc-req">✉️ Arkadaşlık istekleri <i>2</i><em>›</em></span>
+                  <span class="dc-filter">⚙︎ Filtrele</span>
+                </div>
+                <div class="dc-seg">
+                  <span class="on">📍 Bana yakın<small>mesafeye göre</small></span>
+                  <span>✨ Bana benzeyen<small>ortak noktaya göre</small></span>
+                </div>
+                <div class="dc-deck">
+                  {
+                    people.map((p, i) => (
+                      <article class="fc" style={`--i:${i}`}>
+                        <div class="fc-photo" style={`background:${p.bg}`}>
+                          <span class="fc-emoji">{p.emoji}</span>
+                          <span class="fc-active"><i></i>{p.active}</span>
+                          <div class="fc-name"><b>{p.name}, {p.age} <i class="tick">✓</i></b><small>📍 {p.where}</small></div>
+                        </div>
+                        <div class="fc-body">
+                          <small class="fc-lbl">Ortak noktanız</small>
+                          <div class="fc-tags"><span class="hot">✨ {p.shared.length} ortak ilgi</span>{p.shared.map((t) => <span>{t}</span>)}</div>
+                          <small class="fc-lbl">Aradığı arkadaşlık</small>
+                          <div class="fc-tags"><span>🤝 {p.looking}</span></div>
+                          <small class="fc-lbl">Hobileri</small>
+                          <div class="fc-tags">{p.hobbies.map((t) => <span>{t}</span>)}</div>
+                        </div>
+                        <div class="fc-actions">
+                          <span class="rb">→</span><span class="rb">💬</span>
+                          <span class="fc-cta"><em>Arkadaş olalım</em><em class="sent">✓ İstek gönderildi</em></span>
+                        </div>
+                      </article>
+                    ))
+                  }
+                </div>
+                <small class="dc-hint">← kaydırarak gez →</small>
+                <div class="app-tabs">
+                  <span class:list={[{ on: false }]}><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z"/></svg></span>
+                  <span class:list={[{ on: false }]}><svg viewBox="0 0 24 24"><path d="m3 18 6-8 4 5 3-3 5 6z"/></svg></span>
+                  <span class:list={[{ on: true }]}><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><b>Keşfet</b></span>
+                  <span><svg viewBox="0 0 24 24"><path d="M4 7c3 2 13 2 16 0v4c0 4-3.5 7-8 7s-8-3-8-7z"/></svg></span>
+                  <span><svg viewBox="0 0 24 24"><path d="M5 5h14v10H9l-4 4z"/></svg></span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4.5-6 8-6s7 2 8 6"/></svg></span>
+                </div>
+              </div>
+            </Phone>
+            <span class="tag tg3">💞 3 ortak ilgi alanı</span>
+            <span class="tag tg4">📍 Konumun asla paylaşılmaz</span>
+          </div>
+          <figcaption>
+            <b>💞 Keşfet</b>
+            <span>Yakınındaki ya da seninle aynı şeyleri seven kadınları kart kart gez. Ortak noktalarınızı gör, arkadaşlık isteği gönder.</span>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -592,6 +718,11 @@ const faqs = [
 </Base>
 
 <script>
+
+  // Adalar ekran görüntüsü: kaydırma mesafesini görünür alana göre ayarla
+  const setPan = () => document.querySelectorAll<HTMLElement>('.map-scroll').forEach((m) => m.style.setProperty('--vh', `${m.clientHeight}px`));
+  setPan();
+  addEventListener('resize', setPan);
   // Akış sekmeleri: 6 sn'de bir kendiliğinden döner; tıklayınca o sekmeye geçer
   const feed = document.querySelector<HTMLElement>('.feed');
   if (feed) {
@@ -887,23 +1018,83 @@ const faqs = [
   .tone-sun { background: linear-gradient(160deg, #fff 30%, #fff4da); }
   .tone-lav { background: linear-gradient(160deg, #fff 30%, #f1eafd); }
 
-  .card.big { grid-column: span 2; grid-row: span 2; display: grid; grid-template-rows: auto 1fr; }
+  .card.big { container-type: inline-size; grid-column: span 2; grid-row: span 2; display: grid; grid-template-rows: auto 1fr; }
   .card.big h3 { font-size: 40px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 18px 0 0; }
   .chips li { padding: 7px 13px; border-radius: 99px; background: #fff; border: 1px solid #c9ece9; font-size: 13.5px; font-weight: 700; color: #2b7f86; }
-  .mini-map {
-    position: relative; margin-top: 26px; min-height: 240px; border-radius: 24px; overflow: hidden;
-    background: linear-gradient(180deg, #c8b4ef 0%, #f6b6d3 28%, #ffc9a8 40%, #8fe0dc 41%, #5cc6c9 70%, #3fa9b5);
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
-  }
-  .mini-map::after { content: ''; position: absolute; inset: 41% 0 0; background: repeating-linear-gradient(175deg, transparent 0 18px, rgba(255, 255, 255, 0.16) 18px 20px); animation: shimmer 6s linear infinite; }
-  .mm-sun { position: absolute; left: 50%; top: 14%; width: 110px; height: 110px; margin-left: -55px; border-radius: 50%; background: radial-gradient(#fff1b8, #ffc56e); clip-path: inset(0 0 42% 0); }
-  .mm-isle { position: absolute; z-index: 1; width: 96px; height: 34px; border-radius: 50%; background: radial-gradient(ellipse at 50% 30%, #ffe9b8, #f2cf8c); font-size: 34px; display: flex; justify-content: center; line-height: 0; transition: transform 0.5s var(--ease); }
-  .card.big:hover .mm-isle { transform: translateY(-6px); }
-  .mm-isle em { position: absolute; top: 40px; font-style: normal; font-size: 12px; font-weight: 800; color: #fff; background: rgba(58, 16, 39, 0.5); padding: 3px 9px; border-radius: 99px; line-height: 1.3; }
-  .mm-isle.a { left: 10%; top: 54%; } .mm-isle.b { left: 42%; top: 70%; } .mm-isle.c { right: 9%; top: 52%; }
-  .mm-boat { position: absolute; z-index: 1; top: 46%; font-size: 26px; animation: sail 18s linear infinite; left: -10%; }
 
+  .mini-map {
+    position: relative; margin-top: 26px; aspect-ratio: 16 / 9.4; border-radius: 26px; overflow: hidden;
+    font-size: 0.92cqw;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.7), 0 20px 40px -24px rgba(40, 120, 140, 0.7);
+  }
+  .mm-sky { position: absolute; inset: 0 0 58%; background: linear-gradient(180deg, #a58cf0 0%, #dc9be0 40%, #ffa9c4 72%, #ffd0a0 100%); overflow: hidden; }
+  .mm-sun { position: absolute; left: 50%; bottom: -9em; width: 22em; height: 22em; margin-left: -11em; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 38%, #fffbe0, #ffe08a 45%, #ffab7a 85%); box-shadow: 0 0 6em 2em rgba(255, 210, 140, 0.7); animation: pulse 5s ease-in-out infinite; }
+  .mm-sun i { position: absolute; left: 0; right: 0; height: 3.5%; background: #ff9db4; opacity: 0.8; }
+  .mm-sun i:nth-child(1) { top: 28%; } .mm-sun i:nth-child(2) { top: 35%; height: 5%; } .mm-sun i:nth-child(3) { top: 44%; height: 7%; }
+  @keyframes pulse { 50% { box-shadow: 0 0 8em 3em rgba(255, 210, 140, 0.85); } }
+  .mm-cloud { position: absolute; height: auto; animation: mmdrift linear infinite; filter: drop-shadow(0 1em 1.4em rgba(160, 80, 140, 0.2)); }
+  .cl1 { width: 22em; top: 4%; animation-duration: 60s; animation-delay: -20s; }
+  .cl2 { width: 13em; top: 34%; animation-duration: 75s; animation-delay: -50s; opacity: 0.85; }
+  @keyframes mmdrift { from { transform: translateX(-25em); } to { transform: translateX(105em); } }
+  .mm-plane { position: absolute; top: 9%; display: flex; align-items: center; animation: fly-r 26s linear infinite; animation-delay: -8s; }
+  @keyframes fly-r { from { transform: translateX(-40em); } to { transform: translateX(110em); } }
+  .mm-plane .banner { padding: 0.5em 1.4em; font-family: var(--display); font-weight: 800; font-size: 1.55em; letter-spacing: 0.18em; color: #fff; background: linear-gradient(90deg, #ff74ab, #e8317a); border-radius: 0.2em; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 4% 50%); animation: flutter 0.8s ease-in-out infinite alternate; transform-origin: right center; }
+  @keyframes flutter { to { transform: skewY(-3deg) scaleY(0.94); } }
+  .mm-plane .rope { width: 3em; height: 0.15em; background: rgba(90, 30, 60, 0.6); }
+  .mm-plane .pl { font-size: 3.6em; transform: scaleX(-1); display: inline-block; }
+  .mm-balloon { position: absolute; right: 9%; top: 12%; font-size: 4em; animation: balloon 7s ease-in-out infinite; filter: drop-shadow(0 0.2em 0.3em rgba(120, 30, 80, 0.3)); }
+  @keyframes balloon { 50% { transform: translate(-1em, -0.8em) rotate(-6deg); } }
+  .mm-birds { position: absolute; left: 0; top: 22%; width: 14em; height: 6em; animation: flyby2 30s linear infinite; }
+  @keyframes flyby2 { from { transform: translate(-20em, 2em); } 50% { transform: translate(50em, -1em); } to { transform: translate(110em, 1em); } }
+  .mb { position: absolute; width: 2.4em; animation: bob 3s ease-in-out infinite; }
+  .mb svg { width: 100%; fill: rgba(60, 16, 44, 0.65); transform-origin: 50% 60%; animation: flap 0.8s ease-in-out infinite; }
+  .mb1 { left: 60%; top: 30%; width: 2.8em; } .mb2 { left: 35%; top: 0; } .mb2 svg { animation-delay: -0.3s; }
+  .mb3 { left: 30%; top: 60%; width: 2em; } .mb3 svg { animation-delay: -0.5s; } .mb4 { left: 6%; top: 25%; width: 1.7em; } .mb4 svg { animation-delay: -0.2s; }
+  .mm-spark { position: absolute; color: #fff; font-size: 1.8em; text-shadow: 0 0 0.6em #fff; animation: twinkle 3s ease-in-out infinite; }
+  .sp1 { left: 22%; top: 18%; } .sp2 { left: 70%; top: 40%; animation-delay: 1s; } .sp3 { left: 38%; top: 55%; animation-delay: 2s; font-size: 1.2em; }
+
+  .mm-sea { position: absolute; inset: 42% 0 0; overflow: hidden; background: linear-gradient(180deg, #b8f0ea 0%, #7fd8d4 18%, #4fbcc6 60%, #3398ad); }
+  .mm-sea::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(176deg, transparent 0 2.4em, rgba(255, 255, 255, 0.17) 2.4em 2.6em); animation: shimmer 7s linear infinite; }
+  .mm-sea::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(255, 240, 200, 0.55), transparent 70%); }
+  .mm-glint { position: absolute; left: 50%; top: 0; width: 14em; height: 45%; margin-left: -7em; z-index: 1; background: repeating-linear-gradient(180deg, rgba(255, 236, 170, 0.75) 0 0.35em, transparent 0.35em 1.2em); mask-image: linear-gradient(180deg, #000, transparent); animation: glint 3s ease-in-out infinite alternate; }
+  @keyframes glint { to { opacity: 0.5; transform: scaleX(0.85); } }
+  .mm-bridges { position: absolute; left: 0; top: -72.4%; width: 100%; height: 172.4%; z-index: 1; overflow: visible; }
+  .mm-bridges path { fill: none; stroke: #b98552; stroke-width: 1.2; stroke-dasharray: 0.8 0.7; vector-effect: non-scaling-stroke; stroke-width: 0.55em; filter: drop-shadow(0 0.15em 0 rgba(0, 60, 70, 0.25)); }
+  .mm-boat { position: absolute; z-index: 2; top: 8%; font-size: 3.2em; animation: boatsail 22s linear infinite; }
+  .mm-boat i { position: absolute; right: 90%; top: 70%; width: 2.5em; height: 0.25em; border-radius: 99px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8)); }
+  @keyframes boatsail { from { left: -8%; } to { left: 104%; } }
+  .mm-dolphin { position: absolute; z-index: 2; left: 34%; top: 30%; font-size: 3em; animation: jump 5s ease-in-out infinite; opacity: 0; }
+  @keyframes jump {
+    0%, 55% { opacity: 0; transform: translate(0, 1.2em) rotate(40deg); }
+    62% { opacity: 1; transform: translate(0.4em, -0.4em) rotate(10deg); }
+    70% { opacity: 1; transform: translate(1em, -1em) rotate(-15deg); }
+    80% { opacity: 1; transform: translate(1.6em, 0.2em) rotate(-50deg); }
+    86%, 100% { opacity: 0; transform: translate(1.8em, 1em) rotate(-60deg); }
+  }
+  .mm-fish { position: absolute; z-index: 2; font-size: 2.2em; opacity: 0.85; animation: swim 16s linear infinite; }
+  .mm-fish.f1 { top: 78%; } .mm-fish.f2 { top: 62%; animation-duration: 21s; animation-delay: -9s; font-size: 1.8em; }
+  @keyframes swim { from { left: 104%; } to { left: -8%; } }
+  .mm-turtle { position: absolute; z-index: 2; left: 62%; top: 90%; font-size: 2em; animation: bob 4s ease-in-out infinite; }
+
+  .mi { position: absolute; z-index: 3; left: var(--x); top: var(--y); transform: translate(-50%, -50%); font-size: calc(var(--s, 1) * 1em); display: grid; justify-items: center; animation: bob 5s ease-in-out infinite; }
+  .mi:nth-of-type(2n) { animation-delay: -2s; }
+  .mi-deco { position: relative; z-index: 2; display: flex; align-items: flex-end; font-size: 3.6em; line-height: 1; margin-bottom: -0.5em; filter: drop-shadow(0 0.08em 0.06em rgba(0, 60, 40, 0.3)); }
+  .mi-deco b { font-size: 1.15em; font-weight: 400; margin: 0 -0.08em; transition: transform 0.5s var(--ease); }
+  .card.big:hover .mi-deco b { transform: translateY(-0.15em) scale(1.08); }
+  .mi-sand { position: relative; width: 15em; height: 4.6em; border-radius: 50%; background: radial-gradient(ellipse at 50% 30%, #fff1c9, #f2d08e 62%, #3f9e5c 63%, #4fb46a 72%, #e7c27a 73%); box-shadow: 0 0 0 0.7em rgba(255, 255, 255, 0.3), 0 0 0 1.5em rgba(255, 255, 255, 0.12), 0 1em 1.2em -0.6em rgba(0, 60, 70, 0.45); }
+  .myst .mi-sand { background: radial-gradient(ellipse at 50% 30%, #f7e8ff, #d9b8f5 65%, #b98ce6); }
+  .mi-fl { position: absolute; z-index: 2; right: -1.5em; top: 1.2em; font-size: 2.6em; animation: bob 3s ease-in-out infinite; }
+  .mi-lbl {
+    position: relative; z-index: 3; margin-top: 0.8em; display: inline-flex; align-items: center; gap: 0.4em;
+    padding: 0.45em 1.1em; border-radius: 99px; white-space: nowrap; font-style: normal;
+    font-size: 1.55em; font-weight: 800; color: var(--plum);
+    background: rgba(255, 255, 255, 0.95); box-shadow: 0 0.5em 1em -0.5em rgba(0, 60, 70, 0.6);
+  }
+  .mi-lbl i { font-style: normal; font-size: 0.8em; color: #fff; background: #3fa9b5; padding: 0.05em 0.55em; border-radius: 99px; }
+  .mi-lbl.hot { color: #fff; background: linear-gradient(135deg, #ff74ab, #c2185b); box-shadow: 0 0.6em 1.2em -0.5em rgba(194, 24, 91, 0.8); }
+  .mi-lbl.hot i { background: #fff; color: #e8a400; }
+  @media (max-width: 620px) { .mini-map { aspect-ratio: 1 / 0.9; } }
   .profile-card, .event-card {
     margin-top: 22px; display: flex; align-items: center; gap: 12px;
     padding: 12px 14px; border-radius: 20px; background: #fff; border: 1px solid var(--line);
@@ -1016,6 +1207,108 @@ const faqs = [
     width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; z-index: 2;
     background: var(--grad); color: #fff; font-weight: 900; box-shadow: 0 10px 20px -8px rgba(236, 59, 131, 0.7);
   }
+
+
+  /* ─────────── UYGULAMANIN İÇİNDEN ─────────── */
+  .inside { overflow: hidden; background: linear-gradient(180deg, #fbe3ee, #fff6f9 40%, var(--cream)); }
+  .inside-bg span { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.55; animation: roam 22s ease-in-out infinite alternate; }
+  .ib1 { width: 520px; height: 520px; left: -160px; top: 25%; background: #9be6df; }
+  .ib2 { width: 480px; height: 480px; right: -140px; top: 10%; background: #ffc6dc; animation-delay: -9s; }
+  .inside .container { position: relative; }
+  .inside-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(30px, 6vw, 90px); max-width: 980px; margin: 0 auto; }
+  .shot { margin: 0; display: grid; justify-items: center; gap: 30px; }
+  .shot-phone { position: relative; }
+  .shot :global(.ph-shot) { --w: clamp(250px, 26vw, 320px); animation: floaty 8s ease-in-out infinite; }
+  .shot:nth-child(2) :global(.ph-shot) { animation-delay: -4s; }
+  .shot figcaption { text-align: center; max-width: 380px; }
+  .shot figcaption b { display: block; font-family: var(--display); font-size: 26px; letter-spacing: -0.03em; color: var(--plum); margin-bottom: 6px; }
+  .shot figcaption span { color: var(--muted); }
+  .tag {
+    position: absolute; z-index: 4; padding: 9px 15px; border-radius: 16px; white-space: nowrap;
+    background: rgba(255, 255, 255, 0.86); border: 1px solid #fff;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 18px 34px -18px rgba(110, 20, 60, 0.6);
+    font-size: 13.5px; font-weight: 800; color: var(--plum);
+    animation: floaty 6s ease-in-out infinite;
+  }
+  .tg1 { left: -22%; top: 34%; } .tg2 { right: -16%; top: 8%; animation-delay: -2s; }
+  .tg3 { right: -20%; top: 52%; animation-delay: -1s; } .tg4 { left: -26%; top: 22%; animation-delay: -3s; }
+
+  /* Uygulamanın alt menüsü */
+  .app-tabs {
+    position: relative; z-index: 3; flex-shrink: 0;
+    display: flex; justify-content: space-around; align-items: center;
+    padding: 0.55em 0.3em 1.9em; background: linear-gradient(180deg, #fde3ee, #f9c9dc);
+    border-top: 1px solid rgba(232, 49, 122, 0.2);
+  }
+  .app-tabs span { display: grid; justify-items: center; gap: 0.1em; padding: 0.35em 0.4em; color: #c2185b; opacity: 0.75; }
+  .app-tabs svg { width: 1.45em; height: 1.45em; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; stroke-linecap: round; }
+  .app-tabs .on { opacity: 1; padding: 0.4em 0.75em; border-radius: 0.9em; border: 0.14em solid #e8317a; background: #fff; box-shadow: 0 0.4em 0.9em -0.5em rgba(194, 24, 91, 0.7); }
+  .app-tabs .on svg { fill: rgba(232, 49, 122, 0.22); stroke: #e8317a; }
+  .app-tabs b { font-size: 0.6em; font-weight: 700; color: #c2185b; }
+
+  /* Adalar ekranı (gerçek ekran görüntüsü, yavaşça kayar) */
+  .scr-map { position: absolute; inset: 0; display: flex; flex-direction: column; background: #fdeef5; }
+  .map-scroll { position: relative; flex: 1; overflow: hidden; margin-top: 2.9em; background: #2aa3c7; }
+  .map-scroll img { width: 100%; height: auto; animation: pan 18s ease-in-out infinite alternate; }
+  @keyframes pan { 0%, 12% { transform: translateY(0); } 88%, 100% { transform: translateY(calc(-100% + var(--vh, 0px))); } }
+
+  /* Keşfet ekranı */
+  .scr-disc { position: absolute; inset: 0; display: flex; flex-direction: column; background: linear-gradient(180deg, #fff6f9, #fdeaf2); }
+  .dc-head { display: flex; align-items: center; gap: 0.65em; padding: 3.4em 1em 0.6em; }
+  .dc-ico { display: grid; place-items: center; width: 2.6em; height: 2.6em; border-radius: 50%; background: linear-gradient(135deg, #f05a98, #c2185b); }
+  .dc-ico svg { width: 1.45em; height: 1.45em; fill: #fff; stroke: #fff; stroke-width: 0.6; }
+  .dc-head b { display: block; font-family: var(--display); font-size: 1.45em; letter-spacing: -0.03em; color: #2a0f1d; line-height: 1.05; }
+  .dc-head small { font-size: 0.74em; color: #7a5a6a; }
+  .dc-row { display: flex; gap: 0.45em; padding: 0 0.85em; }
+  .dc-req { flex: 1; display: flex; align-items: center; gap: 0.35em; padding: 0.6em 0.7em; border-radius: 0.9em; background: #f3eef1; font-size: 0.72em; font-weight: 600; color: #3a2430; white-space: nowrap; }
+  .dc-req i { font-style: normal; font-size: 0.85em; font-weight: 800; color: #fff; background: #e8317a; border-radius: 99px; padding: 0 0.45em; }
+  .dc-req em { margin-left: auto; font-style: normal; color: #a08896; }
+  .dc-filter { padding: 0.6em 0.75em; border-radius: 0.9em; background: #ffdbe9; color: #d81b6a; font-size: 0.72em; font-weight: 700; white-space: nowrap; }
+  .dc-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3em; margin: 0.55em 0.85em 0; padding: 0.25em; border-radius: 1.1em; border: 1px solid #f6cfe0; background: #fff; }
+  .dc-seg span { display: grid; justify-items: center; padding: 0.4em 0.2em; border-radius: 0.9em; font-size: 0.74em; font-weight: 700; color: #2a0f1d; line-height: 1.2; }
+  .dc-seg small { font-size: 0.82em; font-weight: 500; color: #8a6a7a; }
+  .dc-seg .on { background: linear-gradient(135deg, #f0558f, #c2185b); color: #fff; }
+  .dc-seg .on small { color: #ffe0ec; }
+  .dc-deck { position: relative; flex: 1; margin: 0.6em 0.85em 0; }
+  .fc {
+    position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden;
+    border-radius: 1.3em; background: #fff; box-shadow: 0 0.8em 1.6em -1em rgba(130, 20, 70, 0.6);
+    animation: deck 12s var(--ease) infinite; animation-delay: calc(var(--i) * 4s - 0.01s);
+    opacity: 0;
+  }
+  /* Her kart 4 sn önde durur, sonra sağa kayarak çıkar; arkadaki kart öne gelir */
+  @keyframes deck {
+    0% { opacity: 1; transform: translateY(0.9em) scale(0.92); z-index: 1; }
+    6% { opacity: 1; transform: none; z-index: 2; }
+    30% { opacity: 1; transform: none; z-index: 2; }
+    36% { opacity: 0; transform: translateX(115%) rotate(14deg); z-index: 3; }
+    37%, 92% { opacity: 0; transform: translateY(0.9em) scale(0.92); z-index: 0; }
+    100% { opacity: 1; transform: translateY(0.9em) scale(0.92); z-index: 1; }
+  }
+  .fc-photo { position: relative; flex: 1.05; min-height: 0; display: grid; place-items: center; }
+  .fc-emoji { font-size: 4.6em; line-height: 1; filter: drop-shadow(0 0.1em 0.2em rgba(0, 0, 0, 0.2)); }
+  .fc-active { position: absolute; top: 0.6em; left: 0.6em; display: flex; align-items: center; gap: 0.3em; padding: 0.2em 0.6em; border-radius: 99px; background: rgba(0, 0, 0, 0.32); color: #fff; font-size: 0.62em; font-weight: 700; }
+  .fc-active i { width: 0.55em; height: 0.55em; border-radius: 50%; background: #3ddc84; }
+  .fc-name { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6em 0.8em 0.6em; background: linear-gradient(transparent, rgba(30, 5, 20, 0.55)); color: #fff; }
+  .fc-name b { display: block; font-family: var(--display); font-size: 1.2em; letter-spacing: -0.02em; }
+  .fc-name small { font-size: 0.68em; opacity: 0.95; }
+  .fc-name .tick { width: 1em; height: 1em; font-size: 0.6em; vertical-align: 0.25em; }
+  .fc-body { padding: 0.55em 0.75em 0.2em; display: grid; gap: 0.2em; }
+  .fc-lbl { font-size: 0.6em; font-weight: 800; color: #9a7a8a; text-transform: uppercase; letter-spacing: 0.06em; }
+  .fc-tags { display: flex; flex-wrap: wrap; gap: 0.25em; margin-bottom: 0.15em; }
+  .fc-tags span { font-size: 0.62em; font-weight: 700; padding: 0.2em 0.55em; border-radius: 99px; background: #fbeef4; color: #5a2a42; }
+  .fc-tags .hot { background: #ffe0ec; color: #e8317a; }
+  .fc-actions { display: flex; align-items: center; gap: 0.4em; padding: 0.4em 0.75em 0.7em; }
+  .rb { display: grid; place-items: center; width: 2.1em; height: 2.1em; border-radius: 50%; background: #f6eef2; color: #c2185b; font-size: 0.8em; font-weight: 900; }
+  .fc-cta { flex: 1; display: grid; }
+  .fc-cta em { grid-area: 1 / 1; font-style: normal; text-align: center; padding: 0.55em 0.4em; border-radius: 99px; background: linear-gradient(135deg, #f0558f, #c2185b); color: #fff; font-size: 0.74em; font-weight: 800; white-space: nowrap; }
+  .fc-cta .sent { background: #1fa37a; opacity: 0; }
+  .fc .fc-cta em:first-child { animation: cta-out 12s infinite; animation-delay: calc(var(--i) * 4s); }
+  .fc .fc-cta .sent { animation: cta-in 12s infinite; animation-delay: calc(var(--i) * 4s); }
+  @keyframes cta-out { 0%, 17% { opacity: 1; } 21%, 100% { opacity: 0; } }
+  @keyframes cta-in { 0%, 18% { opacity: 0; transform: scale(0.85); } 22%, 34% { opacity: 1; transform: none; } 37%, 100% { opacity: 0; } }
+  .dc-hint { text-align: center; font-size: 0.62em; font-weight: 600; color: #9a7a8a; padding: 0.4em 0 0.3em; }
 
   /* ─────────── GÜVENLİK ─────────── */
   .safety { background: radial-gradient(ellipse 80% 60% at 50% 0%, #6a1d48, #2e0b20 55%, #1d0614); color: #f3d7e5; overflow: hidden; }
@@ -1141,6 +1434,8 @@ const faqs = [
     .card.big { grid-column: 1 / -1; grid-row: auto; }
     .steps, .safety-grid { grid-template-columns: 1fr; }
     .feed-grid { grid-template-columns: minmax(0, 1fr); }
+    .inside-grid { gap: 70px 30px; }
+    .tg1, .tg4 { left: -12%; } .tg2, .tg3 { right: -10%; }
     .ftabs { grid-template-columns: 1fr 1fr; }
     .ftab.on, .ftab:hover { transform: none; }
     .steps li:not(:last-child)::after { content: '↓'; right: 50%; top: auto; bottom: -24px; transform: translateX(50%); }
@@ -1164,6 +1459,11 @@ const faqs = [
     .f3 { display: none; }
     .rv { width: 290px; }
     .ftabs { grid-template-columns: 1fr; gap: 8px; }
+    .inside-grid { grid-template-columns: minmax(0, 1fr); gap: 60px; }
+    .shot :global(.ph-shot) { --w: 260px; }
+    .tag { font-size: 12px; padding: 7px 11px; }
+    .tg1, .tg4 { left: -14%; } .tg2, .tg3 { right: -12%; }
+    .tg4 { top: -3%; left: -6%; }
     .ftab { padding: 10px 14px; }
     .ft-ico { width: 38px; height: 38px; font-size: 18px; }
     .fp-tag { display: none; }
