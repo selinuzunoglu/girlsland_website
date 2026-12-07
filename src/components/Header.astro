@@ -12,9 +12,10 @@ const { solid = false } = Astro.props;
     </a>
     <nav class="links" aria-label="Ana menü">
       <a href="/#ozellikler" style="--c:#ec3b83"><i>🏝️</i>Özellikler</a>
+      <a href="/#akis" style="--c:#ff8a3d"><i>🥂</i>Akış</a>
       <a href="/#nasil" style="--c:#8e6cf0"><i>✨</i>Nasıl çalışır?</a>
       <a href="/#guvenlik" style="--c:#1fa37a"><i>🛡️</i>Güvenlik</a>
-      <a href="/#yorumlar" style="--c:#ff8a3d"><i>💬</i>Yorumlar</a>
+      <a href="/#yorumlar" style="--c:#1976d2"><i>💬</i>Yorumlar</a>
       <a href="/#sss" style="--c:#c2185b"><i>💗</i>SSS</a>
     </nav>
     <a href="/#indir" class="btn btn-primary cta">İndir <span aria-hidden="true">→</span></a>
@@ -72,6 +73,7 @@ const { solid = false } = Astro.props;
   }
   .links a:hover i { background: rgba(255, 255, 255, 0.3); box-shadow: none; transform: rotate(-12deg) scale(1.1); }
   .cta { padding: 12px 22px; font-size: 15px; }
+  @media (max-width: 1100px) { .links a { padding: 9px 11px 9px 8px; font-size: 14px; } }
   @media (max-width: 900px) {
     .links { display: none; }
     .brand img { width: 96px; }

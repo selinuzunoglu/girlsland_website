@@ -14,7 +14,7 @@ const features = [
   {
     icon: '🏝️',
     title: 'Adalar',
-    text: 'Kitap, yoga, kahve, seyahat… Her ilgi alanının bir adası var. Adana katıl, toplu sohbete dal, kendi kabileni bul.',
+    text: 'Kitap, yoga, kahve, seyahat… Her ilgi alanının bir adası var. Adana katıl, toplu sohbete dal, kendi tayfanı bul.',
     tone: 'sea',
   },
   {
@@ -49,14 +49,86 @@ const features = [
   },
 ];
 
+const feedKinds = [
+  {
+    name: 'Etkinlik', icon: '🥂', color: '#e8317a', avatar: 'linear-gradient(135deg,#ff9ac2,#e8317a)',
+    short: 'Buluşma düzenle, katıl',
+    title: 'Etkinlik ayarla',
+    points: [
+      'Başlık, kategori, tarih-saat, semt, kontenjan ve varsa ücreti gir; etkinliğin akışa düşsün.',
+      'Kahve & sohbet, spor, kültür-sanat, gezi, kitap-film, kariyer… 10 kategoriden birini seç.',
+      'Katılmak isteyenler istek gönderir; kimin geleceğine sen karar verirsin.',
+      'Açık adres yalnızca onayladığın kişilere görünür. Kontenjan dolunca istekler kapanır.',
+    ],
+    mock: {
+      who: 'Defne', meta: 'Kahve & Sohbet · 2 sa önce',
+      title: 'Pazar kahvaltısı + kitap sohbeti ☕📚',
+      body: 'Moda sahilde tanışma kahvaltısı. Bu ayın kitabını konuşuyoruz, yeni gelenler çok hoş geldi!',
+      chips: ['📅 Pazar · 10:00', '📍 Kadıköy', '👥 5/8', '💸 Ücretsiz'],
+      likes: 24, comments: 9, cta: 'Katılma isteği gönder', done: '✓ İsteğin onaylandı',
+    },
+  },
+  {
+    name: 'Soru', icon: '❓', color: '#1976d2', avatar: 'linear-gradient(135deg,#9cc9ff,#1976d2)',
+    short: 'Topluluğa danış',
+    title: 'Soru sor',
+    points: [
+      'Kafana takılanı yüzlerce kadına sor: semt, doktor, kuaför, yeni şehirde nereden başlamalı…',
+      'Cevaplar yorum olarak gelir; en faydalı olanlar beğenilerle öne çıkar.',
+      'Herkes doğrulanmış olduğu için cevaplar samimi ve güvenilir.',
+    ],
+    mock: {
+      who: 'Ece', meta: 'İzmir · 35 dk önce',
+      title: 'Bornova\'da iyi bir pilates stüdyosu bilen var mı? 🧘‍♀️',
+      body: 'Yeni taşındım, başlangıç seviyesine uygun bir yer arıyorum.',
+      replies: [['Zeynep:', 'Ben 1 yıldır gidiyorum, bayılıyorum! DM atıyorum 💗'], ['Melis:', 'Hafta sonu deneme dersi de var 🙌'], ['Duru:', 'Birlikte gidelim mi? 😊']],
+      likes: 12, comments: 7,
+    },
+  },
+  {
+    name: 'İlan', icon: '🏷️', color: '#9c27b0', avatar: 'linear-gradient(135deg,#e1a6ff,#9c27b0)',
+    short: 'Ev arkadaşı, eşya, ders',
+    title: 'İlan ver',
+    points: [
+      'Ev arkadaşı mı arıyorsun, eşyanı mı satıyorsun, ders ya da hizmet mi veriyorsun? İlanını paylaş.',
+      'İstersen tarih ekle; tarihi geçen ilanlar akıştan kendiliğinden kalkar.',
+      'İlgilenenler sana doğrudan mesaj atar. Yalnızca doğrulanmış kadınlar arasında, güvenle.',
+    ],
+    mock: {
+      who: 'Selin', meta: 'Ankara · dün',
+      title: 'Çankaya\'da kız ev arkadaşı arıyorum 🏡',
+      body: '2+1, metroya 5 dk. Kedim var, hayvan seven biri olursa süper olur 🐾',
+      chips: ['📅 1 Ocak\'tan itibaren', '📍 Çankaya'],
+      likes: 18, comments: 11, cta: 'Mesaj gönder', done: '💬 Sohbet başladı',
+    },
+  },
+  {
+    name: 'Öneri', icon: '💡', color: '#ff8a3d', avatar: 'linear-gradient(135deg,#ffd27a,#ff8a3d)',
+    short: 'Keşfettiğini paylaş',
+    title: 'Öneri paylaş',
+    points: [
+      'Sevdiğin kafeyi, okuduğun kitabı, bitiremediğin diziyi, gizli kalmış bir koyu öner.',
+      'Beğeni ve yorumlarla öneriler büyür; başkalarının listesinden ilham al.',
+      'Uygulamada görmek istediğin bir özellik mi var? Profildeki öneri kutusundan doğrudan bize yaz.',
+    ],
+    mock: {
+      who: 'Ada', meta: 'Eskişehir · 3 sa önce',
+      title: 'Bu hafta sonu için dizi önerim 🎬',
+      body: 'Tek oturuşta bitirdim, kızlarla izlemelik! Bitirenler spoiler vermeden yorumlasın 😂',
+      chips: ['⭐ 5/5', '🍿 Hafta sonu'],
+      likes: 41, comments: 15,
+    },
+  },
+];
+
 const steps = [
   { n: '01', title: 'İndir ve kaydol', text: 'E-postanla birkaç saniyede hesabını aç. 18 yaşını doldurmuş olman yeterli.' },
-  { n: '02', title: 'Selfie ile doğrulan', text: 'Kısa bir selfie çek. Ekibimiz her başvuruyu inceler; yalnızca gerçek kadınlar içeri girer.' },
+  { n: '02', title: 'Doğrulan', text: 'Kısa bir selfie çek. Ekibimiz her başvuruyu inceler; yalnızca gerçek kadınlar içeri girer.' },
   { n: '03', title: 'Adana yerleş', text: 'İlgi alanlarını seç, adalara katıl, yakınındaki kadınlarla tanış ve buluş.' },
 ];
 
 const safety = [
-  { icon: '🤳', title: '%100 selfie doğrulaması', text: 'Her üye canlı selfie ile doğrulanır. Sahte hesaplara geçit yok.' },
+  { icon: '🤳', title: '%100 doğrulanmış üyeler', text: 'Her üye ekibimiz tarafından tek tek doğrulanır. Sahte hesaplara geçit yok.' },
   { icon: '👀', title: 'İnsan eliyle moderasyon', text: 'Başvurular ve şikayetler gerçek bir ekip tarafından incelenir; otomatik red yok.' },
   { icon: '📍', title: 'Konumun sende', text: 'Ham konumun kimseye gösterilmez. Diğer üyeler yalnızca şehrini ve yaklaşık mesafeyi görür.' },
   { icon: '🛡️', title: 'Engelle ve bildir', text: 'Rahatsız olduğun herkesi tek dokunuşla engelle, içerikleri anında bildir.' },
@@ -79,7 +151,7 @@ const reviews = [
 const faqs = [
   {
     q: 'Girlsland nedir?',
-    a: 'Girlsland, 18 yaşını doldurmuş ve selfie ile doğrulanmış kadınların buluştuğu bir sosyal uygulama. İlgi alanı adalarına katılır, yakınındaki kadınlarla tanışır, etkinliklerde gerçek hayatta buluşursun.',
+    a: 'Girlsland, 18 yaşını doldurmuş ve doğrulanmış kadınların buluştuğu bir sosyal uygulama. İlgi alanı adalarına katılır, yakınındaki kadınlarla tanışır, etkinliklerde gerçek hayatta buluşursun.',
   },
   {
     q: 'Ücretli mi?',
@@ -136,20 +208,19 @@ const faqs = [
           Kendi
           <span class="rot" aria-label="adanı">
             <span class="serif">adanı</span>
-            <span class="serif" aria-hidden="true">kabileni</span>
-            <span class="serif" aria-hidden="true">çevreni</span>
+            <span class="serif" aria-hidden="true">tayfanı</span>
+            <span class="serif" aria-hidden="true">dostlarını</span>
           </span>
           <br />keşfet.
         </h1>
         <p class="hero-lead" data-reveal data-delay="2">
-          Girlsland, selfie ile doğrulanmış kadınların buluştuğu güvenli ada. Aynı frekanstaki kadınlarla tanış,
+          Girlsland, doğrulanmış kadınların buluştuğu güvenli ada. Aynı frekanstaki kadınlarla tanış,
           paylaş, birlikte büyü.
         </p>
         <div data-reveal data-delay="3"><StoreButtons /></div>
         <ul class="hero-trust" data-reveal data-delay="4">
-          <li><span>🤳</span><b>%100</b> selfie doğrulama</li>
+          <li><span>✅</span><b>%100</b> doğrulanmış üye</li>
           <li><span>💗</span><b>18+</b> yalnızca kadınlar</li>
-          <li><span>🏝️</span><b>Ücretsiz</b> adalar</li>
         </ul>
       </div>
 
@@ -198,7 +269,7 @@ const faqs = [
           </Phone>
 
           <div class="floats">
-            <div class="float f1"><span class="fi ok">✓</span><b>Profil doğrulandı</b><small>Selfie onaylandı · az önce</small></div>
+            <div class="float f1"><span class="fi ok">✓</span><b>Profil doğrulandı</b><small>Hoş geldin · az önce</small></div>
             <div class="float f2"><span class="fi av">E</span><b>Yeni bağlantı</b><small>Elif seni takip etti 💞</small></div>
             <div class="float f3"><span class="fi ev">🥂</span><b>+3 katılımcı</b><small>Pazar kahvaltısı dolmak üzere</small></div>
           </div>
@@ -282,6 +353,70 @@ const faqs = [
               <h3>{f.title}</h3>
               <p>{f.text}</p>
             </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════ AKIŞ: ETKİNLİK · SORU · İLAN · ÖNERİ ═════════════ -->
+  <section class="section feed" id="akis">
+    <div class="feed-bg" aria-hidden="true">
+      <span>🥂</span><span>❓</span><span>🏷️</span><span>💡</span><span>📅</span><span>☕</span><span>🎨</span><span>🌿</span>
+    </div>
+    <div class="container feed-grid">
+      <div class="feed-copy" data-reveal>
+        <span class="kicker">Akış</span>
+        <h2>Etkinlik aç, sor, <span class="serif grad-text">ilan ver, öner.</span></h2>
+        <p class="lead">Akış, adalıların ortak panosu. Her paylaşım dört türden biri; filtreleyip yalnızca istediğini görebilirsin.</p>
+        <div class="ftabs" role="tablist">
+          {
+            feedKinds.map((k, i) => (
+              <button class:list={['ftab', { on: i === 0 }]} role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-i={i} style={`--c:${k.color}`}>
+                <span class="ft-ico">{k.icon}</span>
+                <span class="ft-txt"><b>{k.name}</b><small>{k.short}</small></span>
+                <i class="ft-bar" />
+              </button>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="feed-stage" data-reveal data-delay="2">
+        {
+          feedKinds.map((k, i) => (
+            <div class:list={['fpanel', { on: i === 0 }]} data-i={i} style={`--c:${k.color}`}>
+              <div class="fp-mock" aria-hidden="true">
+                <div class="fp-filters">
+                  <span>Hepsi</span>
+                  {feedKinds.map((x) => <span class:list={{ act: x.name === k.name }} style={`--c:${x.color}`}>{x.name}</span>)}
+                </div>
+                <article class="fp-post">
+                  <header>
+                    <span class="fp-av" style={`background:${k.avatar}`}>{k.mock.who[0]}</span>
+                    <div><b>{k.mock.who} <i class="tick">✓</i></b><small>{k.mock.meta}</small></div>
+                    <span class="fp-tag">{k.icon} {k.name}</span>
+                  </header>
+                  <h4>{k.mock.title}</h4>
+                  <p>{k.mock.body}</p>
+                  {k.mock.chips && <div class="fp-chips">{k.mock.chips.map((c) => <span>{c}</span>)}</div>}
+                  {k.mock.replies && (
+                    <div class="fp-replies">
+                      {k.mock.replies.map((r, j) => <div class="fp-reply" style={`--d:${j * 0.5 + 0.6}s`}><b>{r[0]}</b> {r[1]}</div>)}
+                    </div>
+                  )}
+                  <footer>
+                    <span class="fp-like">💗 {k.mock.likes}</span>
+                    <span>💬 {k.mock.comments}</span>
+                    {k.mock.cta && <span class="fp-cta"><em>{k.mock.cta}</em><em class="done">{k.mock.done}</em></span>}
+                  </footer>
+                </article>
+              </div>
+              <div class="fp-info">
+                <h3>{k.icon} {k.title}</h3>
+                <ul>{k.points.map((pt) => <li>{pt}</li>)}</ul>
+              </div>
+            </div>
           ))
         }
       </div>
@@ -444,6 +579,27 @@ const faqs = [
 
   <Footer />
 </Base>
+
+<script>
+  // Akış sekmeleri: 6 sn'de bir kendiliğinden döner; tıklayınca o sekmeye geçer
+  const feed = document.querySelector<HTMLElement>('.feed');
+  if (feed) {
+    const tabs = [...feed.querySelectorAll<HTMLButtonElement>('.ftab')];
+    const panels = [...feed.querySelectorAll<HTMLElement>('.fpanel')];
+    let cur = 0;
+    let timer: number | undefined;
+    const show = (i: number) => {
+      cur = (i + tabs.length) % tabs.length;
+      tabs.forEach((t, j) => { t.classList.toggle('on', j === cur); t.setAttribute('aria-selected', String(j === cur)); });
+      panels.forEach((p, j) => p.classList.toggle('on', j === cur));
+    };
+    const loop = () => { clearInterval(timer); timer = window.setInterval(() => { if (!feed.classList.contains('paused')) show(cur + 1); }, 6000); };
+    tabs.forEach((t, i) => t.addEventListener('click', () => { show(i); loop(); }));
+    feed.querySelector('.feed-stage')?.addEventListener('pointerenter', () => feed.classList.add('paused'));
+    feed.querySelector('.feed-stage')?.addEventListener('pointerleave', () => feed.classList.remove('paused'));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) loop();
+  }
+</script>
 
 <style>
   /* ─────────── HERO ─────────── */
@@ -714,6 +870,77 @@ const faqs = [
   .ec-avs span { width: 26px; height: 26px; margin-left: -8px; border-radius: 50%; border: 2px solid #fff; display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #fff; background: #ff9ac2; }
   .ec-avs span:nth-child(2) { background: #b9a3e8; } .ec-avs span:nth-child(3) { background: #5cc6c9; } .ec-avs span:nth-child(4) { background: var(--plum); }
 
+
+  /* ─────────── AKIŞ ─────────── */
+  .feed { padding-top: clamp(20px, 3vw, 40px); overflow: hidden; background: linear-gradient(180deg, var(--cream), #fff0f6 40%, #f6efff); }
+  .feed-bg span { position: absolute; font-size: 34px; opacity: 0.22; animation: bubble 14s linear infinite; bottom: -60px; }
+  .feed-bg span:nth-child(1) { left: 4%; } .feed-bg span:nth-child(2) { left: 16%; animation-delay: -4s; animation-duration: 17s; }
+  .feed-bg span:nth-child(3) { left: 30%; animation-delay: -9s; } .feed-bg span:nth-child(4) { left: 47%; animation-delay: -2s; animation-duration: 19s; }
+  .feed-bg span:nth-child(5) { left: 62%; animation-delay: -11s; } .feed-bg span:nth-child(6) { left: 75%; animation-delay: -6s; animation-duration: 16s; }
+  .feed-bg span:nth-child(7) { left: 88%; animation-delay: -13s; } .feed-bg span:nth-child(8) { left: 95%; animation-delay: -1s; animation-duration: 21s; }
+  @keyframes bubble { from { transform: translateY(0) rotate(0); } to { transform: translateY(-1100px) rotate(40deg); } }
+  .feed-grid { position: relative; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(30px, 5vw, 70px); align-items: center; }
+  .feed-copy h2 { margin: 16px 0 16px; }
+  .ftabs { display: grid; gap: 10px; margin-top: 30px; }
+  .ftab {
+    position: relative; overflow: hidden; display: flex; align-items: center; gap: 14px;
+    padding: 14px 18px; border-radius: 20px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.7);
+    font: inherit; text-align: left; cursor: pointer; color: var(--plum);
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s ease, background 0.35s ease;
+  }
+  .ftab:hover { transform: translateX(4px); }
+  .ftab.on { background: #fff; border-color: color-mix(in srgb, var(--c) 45%, transparent); box-shadow: 0 16px 30px -18px var(--c); transform: translateX(8px); }
+  .ft-ico { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 15px; font-size: 22px; background: color-mix(in srgb, var(--c) 14%, #fff); transition: transform 0.4s var(--ease); }
+  .ftab.on .ft-ico { transform: rotate(-8deg) scale(1.08); }
+  .ft-txt b { display: block; font-family: var(--display); font-size: 19px; letter-spacing: -0.02em; }
+  .ft-txt small { color: var(--muted); font-size: 13.5px; }
+  .ft-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--c); transform: scaleX(0); transform-origin: 0 50%; }
+  .ftab.on .ft-bar { animation: fill 6s linear forwards; }
+  .feed.paused .ftab.on .ft-bar { animation-play-state: paused; }
+  @keyframes fill { to { transform: scaleX(1); } }
+
+  .feed-stage { position: relative; display: grid; }
+  .fpanel { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; opacity: 0; visibility: hidden; transform: translateY(20px) scale(0.98); transition: opacity 0.5s var(--ease), transform 0.6s var(--ease), visibility 0.5s; }
+  .fpanel.on { opacity: 1; visibility: visible; transform: none; }
+  .fp-mock { padding: 18px; border-radius: 30px; background: linear-gradient(160deg, #fff, color-mix(in srgb, var(--c) 8%, #fff)); border: 1px solid #fff; box-shadow: var(--shadow); }
+  .fp-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .fp-filters span { padding: 6px 12px; border-radius: 99px; font-size: 12.5px; font-weight: 700; color: var(--muted); background: #fff; border: 1px solid var(--line); }
+  .fp-filters span.act { color: #fff; background: var(--c); border-color: var(--c); box-shadow: 0 6px 14px -8px var(--c); }
+  .fp-post { padding: 18px; border-radius: 22px; background: #fff; box-shadow: 0 12px 30px -20px rgba(130, 20, 70, 0.5); }
+  .fp-post header { display: flex; align-items: center; gap: 10px; }
+  .fp-av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; flex-shrink: 0; }
+  .fp-post header b { display: block; font-size: 14.5px; color: var(--plum); }
+  .fp-post header small { font-size: 12px; color: var(--muted); }
+  .fp-tag { margin-left: auto; padding: 5px 10px; border-radius: 99px; font-size: 12px; font-weight: 800; color: var(--c); background: color-mix(in srgb, var(--c) 12%, #fff); white-space: nowrap; }
+  .fp-post h4 { margin: 14px 0 6px; font-family: var(--display); font-size: 19px; letter-spacing: -0.02em; color: var(--plum); line-height: 1.25; }
+  .fp-post p { margin: 0; font-size: 14.5px; color: var(--ink); }
+  .fp-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .fp-chips span { padding: 6px 10px; border-radius: 12px; font-size: 12.5px; font-weight: 700; color: var(--plum-2); background: color-mix(in srgb, var(--c) 9%, #fff); }
+  .fp-replies { display: grid; gap: 6px; margin-top: 12px; }
+  .fp-reply { padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: #f4f7ff; font-size: 13px; opacity: 0; transform: translateY(8px); }
+  .fpanel.on .fp-reply { animation: pop 0.5s var(--ease) var(--d) forwards; }
+  .fp-reply b { color: var(--c); }
+  @keyframes pop { to { opacity: 1; transform: none; } }
+  .fp-post footer { display: flex; align-items: center; gap: 14px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); font-weight: 700; }
+  .fpanel.on .fp-like { animation: beat 1.6s ease-in-out 1s 2; display: inline-block; }
+  .fp-cta { margin-left: auto; position: relative; display: grid; }
+  .fp-cta em { grid-area: 1 / 1; font-style: normal; padding: 8px 14px; border-radius: 99px; background: var(--c); color: #fff; font-size: 12.5px; white-space: nowrap; text-align: center; }
+  .fp-cta .done { background: #1fa37a; opacity: 0; transform: scale(0.8); }
+  .fpanel.on .fp-cta em:first-child { animation: out 0.4s ease 2.4s forwards; }
+  .fpanel.on .fp-cta .done { animation: in 0.5s var(--ease) 2.6s forwards; }
+  @keyframes out { to { opacity: 0; transform: scale(0.8); } }
+  @keyframes in { to { opacity: 1; transform: none; } }
+  .fp-info { padding: 22px 24px; border-radius: 24px; background: rgba(255, 255, 255, 0.75); border: 1px solid #fff; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .fp-info h3 { font-size: 22px; margin-bottom: 8px; }
+  .fp-info ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .fp-info li { position: relative; padding-left: 22px; font-size: 14.5px; color: var(--ink); }
+  .fp-info li::before { content: '✦'; position: absolute; left: 0; color: var(--c); }
+
+  /* Kurucu bölümünde süzülen çıkartmalar */
+  .founder::before, .founder::after { position: absolute; font-size: 40px; animation: floaty 6s ease-in-out infinite; opacity: 0.85; }
+  .founder::before { content: '🌸'; right: 8%; top: 18%; }
+  .founder::after { content: '☕'; right: 30%; bottom: 8%; animation-delay: -3s; }
+
   /* ─────────── ADIMLAR ─────────── */
   .how { background: linear-gradient(180deg, var(--cream), #fde6f0 50%, #fbe3ee); overflow: hidden; }
   .how::before { content: ''; position: absolute; left: 50%; top: 52%; width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%; border: 1.5px dashed rgba(236, 59, 131, 0.18); pointer-events: none; animation: spin 80s linear infinite; }
@@ -799,7 +1026,8 @@ const faqs = [
   .mb-set i { font-style: normal; font-size: 0.45em; color: #ffe08a; }
 
   /* ─────────── KURUCU ─────────── */
-  .founder { padding-top: clamp(110px, 13vw, 170px); }
+  .founder { padding-top: clamp(100px, 11vw, 140px); padding-bottom: clamp(40px, 5vw, 70px); overflow: hidden; }
+  .faq { padding-top: clamp(40px, 5vw, 70px); }
   .fd { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(30px, 6vw, 90px); align-items: center; }
   .fd-photo { position: relative; padding: 26px; }
   .fd-ring { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, #8e6cf0, #ec3b83, #ff8a5c, #ffc95c, #8e6cf0); animation: spin 14s linear infinite; filter: blur(2px); opacity: 0.85; }
@@ -857,6 +1085,9 @@ const faqs = [
     .bento { grid-template-columns: 1fr 1fr; }
     .card.big { grid-column: 1 / -1; grid-row: auto; }
     .steps, .safety-grid { grid-template-columns: 1fr; }
+    .feed-grid { grid-template-columns: minmax(0, 1fr); }
+    .ftabs { grid-template-columns: 1fr 1fr; }
+    .ftab.on, .ftab:hover { transform: none; }
     .steps li:not(:last-child)::after { content: '↓'; right: 50%; top: auto; bottom: -24px; transform: translateX(50%); }
     .fd { grid-template-columns: minmax(0, 1fr); text-align: center; }
     .fd-photo { width: min(360px, 100%); margin: 0 auto; }
@@ -874,10 +1105,15 @@ const faqs = [
     .hero-phones :global(.ph-side) { right: 2%; }
     /* Mobilde bildirimler telefonların altında, yan yana */
     .floats { position: absolute; inset: auto 0 calc(-1 * var(--mw) * 0.56); transform: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .hero-phones { margin-bottom: calc(var(--mw) * 0.62); }
+    .hero-phones { margin-bottom: calc(var(--mw) * 0.55); }
+    .hero { padding-bottom: 110px; min-height: 0; }
     .float { position: static; width: auto; text-align: left; }
     .f3 { display: none; }
     .rv { width: 290px; }
+    .ftabs { grid-template-columns: 1fr; gap: 8px; }
+    .ftab { padding: 10px 14px; }
+    .ft-ico { width: 38px; height: 38px; font-size: 18px; }
+    .fp-tag { display: none; }
     .card { padding: 26px; }
     .card.big h3 { font-size: 32px; }
     .cta-isle { font-size: 32px; }
