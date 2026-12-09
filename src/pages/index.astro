@@ -521,7 +521,7 @@ const faqs = [
           <div class="shot-phone">
             <Phone class="ph-shot" tilt={-2}>
               <div class="scr-map">
-                <div class="map-scroll"><img src="/img/screens/adalar.jpg" alt="Girlsland Adalar ekranı: Ana Ada, Tırnak, Oyun, Kariyer, Fotoğraf ve Sohbet adaları" width="924" height="1633" loading="lazy" /></div>
+                <div class="map-scroll"><img src="/img/screens/adalar.jpg" alt="Girlsland Adalar ekranı: Ana Ada, Tırnak, Oyun, Kariyer, Fotoğraf ve Sohbet adaları" width="924" height="1633" loading="eager" decoding="async" /></div>
                 <div class="app-tabs">
                   <span class:list={[{ on: false }]}><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z"/></svg></span>
                   <span class:list={[{ on: true }]}><svg viewBox="0 0 24 24"><path d="m3 18 6-8 4 5 3-3 5 6z"/></svg><b>Adalar</b></span>
@@ -844,7 +844,13 @@ const faqs = [
   }
 
   // Adalar ekran görüntüsü: kaydırma mesafesini görünür alana göre ayarla
-  const setPan = () => document.querySelectorAll<HTMLElement>('.map-scroll').forEach((m) => m.style.setProperty('--vh', `${m.clientHeight}px`));
+  // Harita görseli ekrandan uzunsa yukarı-aşağı kaydır; kısaysa sabit dursun (mavi boşluk kalmasın)
+  const setPan = () => document.querySelectorAll<HTMLElement>('.map-scroll').forEach((m) => {
+    const img = m.querySelector('img');
+    m.style.setProperty('--vh', `${m.clientHeight}px`);
+    m.classList.toggle('pans', !!img && img.clientHeight > m.clientHeight + 8);
+  });
+  document.querySelectorAll<HTMLImageElement>('.map-scroll img').forEach((i) => i.addEventListener('load', setPan));
   setPan();
   addEventListener('resize', setPan);
   // Akış sekmeleri: 6 sn'de bir kendiliğinden döner; tıklayınca o sekmeye geçer
@@ -1407,8 +1413,9 @@ const faqs = [
   /* Ekran görüntüsünün kendi durum çubuğu telefonun durum çubuğunun altında kalsın */
   .scr-cover img { position: absolute; left: 0; top: -5.2%; width: 100%; height: 105.2%; object-fit: cover; object-position: center bottom; }
   .scr-map { position: absolute; inset: 0; display: flex; flex-direction: column; background: #fdeef5; }
-  .map-scroll { position: relative; flex: 1; overflow: hidden; margin-top: 2.9em; background: #2aa3c7; }
-  .map-scroll img { width: 100%; height: auto; animation: pan 18s ease-in-out infinite alternate; }
+  .map-scroll { position: relative; flex: 1; overflow: hidden; margin-top: 2.9em; background: #2aa3c7 url(/img/screens/adalar.jpg) top / cover no-repeat; }
+  .map-scroll img { display: block; width: 100%; height: auto; min-height: 100%; object-fit: cover; object-position: top; }
+  .map-scroll.pans img { animation: pan 18s ease-in-out infinite alternate; }
   @keyframes pan { 0%, 12% { transform: translateY(0); } 88%, 100% { transform: translateY(calc(-100% + var(--vh, 0px))); } }
 
   /* Keşfet ekranı */
