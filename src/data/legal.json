@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "4 Aralık 2026",
+  "lastUpdated": "9 Aralık 2026",
   "contactEmail": "admin@girlsland.com.tr",
   "documents": [
     {
@@ -48,7 +48,7 @@
         },
         {
           "title": "11. Diğer üyelerin verileri ve senin sorumluluğun",
-          "body": "Platform'da gördüğün diğer üyelere ait bilgileri (fotoğraf, mesaj, etkinlik adresi, itiraf vb.) yalnızca Platform içinde ve amacına uygun kullanabilirsin. Bunları ekran görüntüsü alarak veya başka yollarla Platform dışına çıkarman, yayman ya da başkalarıyla paylaşman yasaktır. Bu durumda doğabilecek her türlü hukuki ve cezai sorumluluk (ör. KVKK, Türk Ceza Kanunu m.134-136) tamamen sana aittir; Girlsland bu kişisel kullanım için veri sorumlusu değildir."
+          "body": "Platform'da gördüğün diğer üyelere ait bilgileri (fotoğraf, mesaj, etkinlik adresi, itiraf vb.) yalnızca Platform içinde ve amacına uygun kullanabilirsin. Bunları ekran görüntüsü alarak veya başka yollarla Platform dışına çıkarman, yayman ya da başkalarıyla paylaşman yasaktır. Bu durumda doğabilecek her türlü hukuki ve cezai sorumluluk (ör. KVKK, Türk Ceza Kanunu m.134-136) tamamen sana aittir; Girlsland bu kişisel kullanım için veri sorumlusu değildir. Girlsland, diğer üyelerin ekran görüntüsü almasını veya içeriğini başka bir cihazla kaydetmesini teknik olarak engelleyemez; paylaşacağın içeriği bunu bilerek seç."
         },
         {
           "title": "12. 18 yaş sınırı",
@@ -89,47 +89,79 @@
           "body": "Paylaştığın her türlü içerikten (yazı, fotoğraf, etkinlik, mesaj, itiraf) ve bunların hukuka uygunluğundan yalnızca sen sorumlusun; içerikleri paylaşma hakkına sahip olmalısın. İçeriklerinin sahibi sensin; bunları Platform'da gösterebilmemiz için Girlsland'e, hizmetin sunulmasıyla sınırlı, ücretsiz ve münhasır olmayan bir kullanım izni verirsin. İçeriğini silersen veya hesabını kapatırsan bu izin sona erer. Kurallara veya hukuka aykırı içerikler bildirim beklenmeden kaldırılabilir."
         },
         {
-          "title": "7. Etkinlikler ve yüz yüze buluşmalar",
+          "title": "7. Fikri mülkiyet ve kullanım lisansı",
+          "body": "Platform'un yazılımı, tasarımı, arayüzü, çizimleri, ada ve karakter görselleri, logosu, \"Girlsland\" adı ve markası ile Platform'daki derlenmiş içerik ve veritabanı Girlsland'e aittir ve fikri mülkiyet mevzuatıyla korunur. Sana, bu Sözleşme'ye uyduğun sürece Platform'u kişisel ve ticari olmayan amaçla kullanman için kişiye özel, devredilemez, münhasır olmayan ve geri alınabilir bir kullanım izni verilir. Platform'un veya herhangi bir parçasının kopyalanması, çoğaltılması, taklit edilmesi, benzerinin yapılması, kaynak kodunun elde edilmeye çalışılması, botlar veya otomatik araçlarla veri toplanması ya da markanın izinsiz kullanılması yasaktır."
+        },
+        {
+          "title": "8. Öneri ve geri bildirimler",
+          "body": "Uygulama içindeki öneri formları, ada önerileri, anketler veya başka yollarla Girlsland'e ilettiğin fikir, öneri ve geri bildirimler gönüllüdür. Girlsland bunları herhangi bir ücret, izin veya atıf yükümlülüğü olmaksızın, süre ve yer sınırı olmadan Platform'u geliştirmek ve yeni özellikler oluşturmak için serbestçe kullanabilir. Bir önerinin hayata geçirilmesi sana herhangi bir hak, ortaklık veya bedel talebi doğurmaz."
+        },
+        {
+          "title": "9. Etkinlikler ve yüz yüze buluşmalar",
           "body": "Platform'daki tüm etkinlikler, üyeler tarafından kendi adlarına ve kendi sorumluluklarında düzenlenir. Girlsland hiçbir etkinliğin düzenleyicisi veya tarafı değildir.\n• Etkinliğin içeriği, yeri, zamanı, güvenliği, mekanın uygunluğu, gerekli izinler, ücret, iade, ulaşım, yeme-içme, alkol, spor ve fiziksel aktivite riskleri ile katılımcılara verilen tüm sözler etkinliği düzenleyen üyenin sorumluluğundadır (Etkinlik Düzenleyici Taahhütnamesi).\n• Bir etkinliğe katılmak veya bir üyeyle buluşmak tamamen senin kendi iradende ve sorumluluğundadır (Etkinlik Katılımcı Bilgilendirmesi).\n• Ücretli etkinliklerde ödeme, fatura ve iade ilişkisi yalnızca düzenleyen ile katılımcı arasındadır; Girlsland ödeme almaz ve aracılık etmez.\n• Buluşmalar sırasında veya sonrasında üyeler arasında ya da üçüncü kişilerle yaşanan kaza, yaralanma, sağlık sorunu, maddi kayıp, hırsızlık, dolandırıcılık, anlaşmazlık veya suç teşkil eden herhangi bir eylemden, o eylemi gerçekleştiren veya kusuru bulunan kişi sorumludur.\nBir suç veya acil durumla karşılaşırsan önce 112'yi ara ve resmi makamlara başvur; ardından ilgili üyeyi uygulamadan şikayet et."
         },
         {
-          "title": "8. Sorumluluğun sınırlandırılması",
+          "title": "10. Üyeler arası para ve dolandırıcılık",
+          "body": "Girlsland üyeler arasında para, ödeme, borç, yatırım, kripto para, hediye kartı veya mal alışverişine aracılık etmez ve bunları denetlemez. Bir üyeye para göndermen, ödünç vermen, ondan alışveriş yapman veya yatırım teklifini kabul etmen tamamen senin sorumluluğundadır; bu işlemlerden doğan kayıplardan Girlsland sorumlu tutulamaz. Senden para isteyen üyeyi hemen şikayet et."
+        },
+        {
+          "title": "11. Sorumluluğun sınırlandırılması",
           "body": "Platform \"olduğu gibi\" ve \"mevcut haliyle\" sunulur. Girlsland, hizmetin kesintisiz, hatasız veya belirli bir amaca uygun olacağını taahhüt etmez.\nYürürlükteki mevzuatın izin verdiği azami ölçüde Girlsland; üyelerin birbirlerine veya üçüncü kişilere karşı davranışlarından, paylaştıkları içeriklerden, üyeler arasındaki iletişim, anlaşma, buluşma ve etkinliklerden, üyelerin beyanlarının gerçeğe aykırılığından ve bunlardan doğan doğrudan veya dolaylı her türlü zarardan (kâr kaybı, itibar kaybı, veri kaybı ve manevi zarar dahil) sorumlu değildir.\nBu madde, Girlsland'in kastı veya ağır ihmalinden doğan sorumluluğunu ve tüketici mevzuatından doğan, sözleşmeyle sınırlanamayan haklarını ortadan kaldırmaz (Türk Borçlar Kanunu m.115)."
         },
         {
-          "title": "9. Tazminat yükümlülüğün",
+          "title": "12. Tazminat yükümlülüğün",
           "body": "Bu Sözleşme'yi, Topluluk Kuralları'nı, Etkinlik Düzenleyici Taahhütnamesi'ni veya mevzuatı ihlal etmen, paylaştığın bir içerik ya da düzenlediğin veya katıldığın bir etkinlik nedeniyle Girlsland'e karşı üçüncü kişilerce veya kamu kurumlarınca ileri sürülen her türlü talep, dava, idari para cezası ve masraftan (makul avukatlık ücretleri dahil) doğan zararı karşılamayı kabul edersin."
         },
         {
-          "title": "10. Şikayet, engelleme ve moderasyon",
+          "title": "13. Şikayet, engelleme ve moderasyon",
           "body": "Profillerde, gönderilerde, yorumlarda, itiraflarda ve sohbetlerde \"Şikayet et\"; profillerde, sohbetlerde ve Keşfet'te \"Engelle\" seçeneği vardır. Engellediğin kişi seni ve içeriklerini göremez, sana mesaj atamaz ve etkinliklerine katılamaz. Şikayetler moderasyon ekibince en geç 24 saat içinde incelenir. İhlal halinde içerik kaldırılır; ihlalin ağırlığına göre hesap uyarılır, askıya alınır veya kalıcı olarak kapatılır. Suç şüphesi taşıyan durumlarda ilgili kayıtlar yetkili makamlarla paylaşılabilir."
         },
         {
-          "title": "11. Hesabın askıya alınması ve sona erme",
+          "title": "14. Hesabın askıya alınması ve sona erme",
           "body": "Hesabını Profil > Gizlilik Ayarları'ndan dondurabilir veya silebilirsin; silme talebinden 30 gün sonra hesabın kalıcı olarak silinir. Girlsland; bu Sözleşme'nin ihlali, sahte veya çoklu hesap şüphesi, diğer üyelerin güvenliğini tehdit eden davranış veya yasal zorunluluk halinde hesabını önceden bildirimde bulunmaksızın askıya alabilir veya kapatabilir."
         },
         {
-          "title": "12. Ücretler",
+          "title": "15. Hizmette değişiklik ve hizmetin sona ermesi",
+          "body": "Girlsland, Platform'u geliştirmek, güvenliğini sağlamak veya iş gereklilikleri nedeniyle özellikleri (adalar, hikayeler, itiraflar, etkinlikler, Keşfet vb.) değiştirebilir, geçici olarak durdurabilir, deneme sürümünde sunabilir veya kaldırabilir. Bakım, güncelleme veya teknik arızalar nedeniyle hizmet geçici olarak kesintiye uğrayabilir. Platform'un tamamen kapatılması halinde bu durum makul bir süre önceden uygulama içinden duyurulur ve kişisel verilerin Gizlilik Politikası'na uygun şekilde silinir."
+        },
+        {
+          "title": "16. Ücretler",
           "body": "Girlsland şu an ücretsizdir. İleride ücretli özellikler sunulursa fiyat, süre ve iptal koşulları satın almadan önce açıkça gösterilir; ödeme ve iptal App Store / Google Play üzerinden yapılır. 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve ilgili mevzuattan doğan hakların saklıdır."
         },
         {
-          "title": "13. Mücbir sebepler",
+          "title": "17. Üçüncü taraf hizmetler ve uygulama mağazaları",
+          "body": "Platform; uygulama mağazaları, giriş sağlayıcıları (Apple, Google), harita, bildirim ve barındırma hizmetleri gibi üçüncü taraf hizmetlerle çalışır. Bu hizmetlerin kendi koşulları ve gizlilik politikaları geçerlidir; bunların kesintilerinden, içeriklerinden ve uygulamalarından Girlsland sorumlu değildir. Platform'da yer alan dış bağlantılar yalnızca kolaylık içindir.\nUygulamayı Apple App Store'dan indirdiysen: (a) bu Sözleşme yalnızca seninle Girlsland arasındadır, Apple taraf değildir; (b) uygulamanın bakımı, desteği, içeriği ve uygulamaya ilişkin her türlü talep (ürün sorumluluğu, mevzuata uygunluk, fikri mülkiyet ihlali iddiaları dahil) Apple'ın değil Girlsland'in sorumluluğundadır; (c) Apple'ın uygulamaya ilişkin herhangi bir garanti yükümlülüğü yoktur; (d) Apple ve bağlı şirketleri bu Sözleşme'nin üçüncü taraf lehtarıdır ve Sözleşme'yi sana karşı uygulayabilir; (e) ABD ambargosu altındaki bir ülkede bulunmadığını ve yasaklı kişiler listesinde yer almadığını beyan edersin. Uygulamayı kullanırken App Store / Google Play kullanım kurallarına da uymalısın."
+        },
+        {
+          "title": "18. Mücbir sebepler",
           "body": "Doğal afet, salgın, savaş, siber saldırı, altyapı veya hizmet sağlayıcı kesintileri, resmi makam kararları gibi Girlsland'in makul kontrolü dışındaki hallerde yükümlülüklerin yerine getirilememesinden Girlsland sorumlu tutulamaz."
         },
         {
-          "title": "14. Delil",
+          "title": "19. Bildirimler ve elektronik iletişim",
+          "body": "Sözleşme, hesabın ve güvenliğinle ilgili bildirimler uygulama içinden, anlık bildirimle veya kayıtlı e-posta adresine gönderilir ve gönderildiği anda sana ulaşmış sayılır. E-posta adresini güncel tutmak senin sorumluluğundadır. Ticari elektronik ileti (kampanya, tanıtım) yalnızca ayrıca onay verirsen gönderilir ve dilediğin an bu onayı geri alabilirsin."
+        },
+        {
+          "title": "20. Delil",
           "body": "Uyuşmazlıklarda Girlsland'in sunucu kayıtları, elektronik onay kayıtları ve yazışmaları, 6100 sayılı Hukuk Muhakemeleri Kanunu m.193 çerçevesinde delil olarak kullanılabilir; karşı delil sunma hakkın saklıdır."
         },
         {
-          "title": "15. Değişiklikler",
+          "title": "21. Sözleşmenin devri",
+          "body": "Girlsland bu Sözleşme'den doğan hak ve yükümlülüklerini; Platform'u işletmek üzere kurulacak bir şirkete, birleşme, devir veya satın alma halinde halefine, sana ayrıca onay gerekmeksizin devredebilir; bu durumda kişisel verilerin Gizlilik Politikası'nda belirtilen güvencelerle birlikte aktarılır ve uygulama içinden duyurulur. Sen bu Sözleşme'den doğan haklarını Girlsland'in yazılı onayı olmadan devredemezsin."
+        },
+        {
+          "title": "22. Değişiklikler",
           "body": "Bu Sözleşme'yi güncelleyebiliriz. Esaslı değişiklikleri yürürlüğe girmeden önce uygulama içinden duyururuz; değişiklikten sonra Platform'u kullanmaya devam etmen veya istendiğinde yeniden onay vermen, güncel metni kabul ettiğin anlamına gelir."
         },
         {
-          "title": "16. Uygulanacak hukuk ve uyuşmazlıklar",
+          "title": "23. Bölünebilirlik ve diğer hükümler",
+          "body": "• Bu Sözleşme'nin bir hükmünün geçersiz sayılması, diğer hükümlerin geçerliliğini etkilemez; geçersiz hüküm, amacına en yakın geçerli hükümle yer değiştirmiş sayılır.\n• Girlsland'in bir hakkını kullanmaması veya geç kullanması, o haktan feragat ettiği anlamına gelmez.\n• Bu Sözleşme ve atıf yaptığı metinler, taraflar arasındaki anlaşmanın tamamıdır.\n• Sorumluluğun sınırlandırılması, tazminat, fikri mülkiyet, delil ve uygulanacak hukuk hükümleri hesabın kapandıktan sonra da geçerliliğini korur."
+        },
+        {
+          "title": "24. Uygulanacak hukuk ve uyuşmazlıklar",
           "body": "Bu Sözleşme'ye Türkiye Cumhuriyeti hukuku uygulanır. Tüketici sıfatıyla, parasal sınırlar dahilinde yerleşim yerindeki veya işlemin yapıldığı yerdeki Tüketici Hakem Heyetlerine ve Tüketici Mahkemelerine başvurma hakkın saklıdır."
         },
         {
-          "title": "17. İletişim",
+          "title": "25. İletişim",
           "body": "Selin UZUNOĞLU\nadmin@girlsland.com.tr"
         }
       ]
