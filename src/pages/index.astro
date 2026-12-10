@@ -12,9 +12,9 @@ const interests = [
 
 // İkinci kayan şerit: adalarda olan buluşmalar (ters yönde, renkli)
 const plans = [
-  ['🥂', 'Pazar kahvaltısı', '#ec3b83'], ['🎤', 'Karaoke gecesi', '#8e6cf0'], ['🧺', 'Parkta piknik', '#1fa37a'],
+  ['🥐', 'Pazar kahvaltısı', '#ec3b83'], ['🎤', 'Karaoke gecesi', '#8e6cf0'], ['🧺', 'Parkta piknik', '#1fa37a'],
   ['📖', 'Kitap kulübü', '#ff7a2e'], ['🏐', 'Plaj voleybolu', '#1f7fe0'], ['🎨', 'Seramik atölyesi', '#c2185b'],
-  ['🚲', 'Sahilde bisiklet', '#159a72'], ['🍷', 'Şarap tadımı', '#9b2c5e'], ['🧘‍♀️', 'Gün doğumu yogası', '#8e6cf0'],
+  ['🚲', 'Sahilde bisiklet', '#159a72'], ['📸', 'Fotoğraf yürüyüşü', '#9b2c5e'], ['🧘‍♀️', 'Gün doğumu yogası', '#8e6cf0'],
   ['🎬', 'Açık hava sineması', '#ff7a2e'], ['💅', 'Manikür günü', '#ec3b83'], ['☕', 'Kahve & sohbet', '#a0522d'],
 ];
 
@@ -32,7 +32,7 @@ const features = [
     tone: 'pink',
   },
   {
-    icon: '🥂',
+    icon: '🎉',
     title: 'Etkinlikler',
     text: 'Pazar kahvaltısı, sahil yürüyüşü, kitap kulübü… Etkinlik aç ya da katıl, ekrandan çık, gerçek hayatta buluş.',
     tone: 'sun',
@@ -59,7 +59,7 @@ const features = [
 
 const feedKinds = [
   {
-    name: 'Etkinlik', icon: '🥂', color: '#e8317a', avatar: 'linear-gradient(135deg,#ff9ac2,#e8317a)',
+    name: 'Etkinlik', icon: '🎉', color: '#e8317a', avatar: 'linear-gradient(135deg,#ff9ac2,#e8317a)',
     short: 'Buluşma düzenle, katıl',
     title: 'Etkinlik ayarla',
     points: [
@@ -256,7 +256,7 @@ const faqs = [
                 <div class="row in"><span class="mav" style="background:#b9a3e8">D</span><div class="msg"><i>Defne</i>Sabahattin Ali'ye ne dersiniz? 💗</div></div>
                 <div class="row out"><div class="msg">Bayılırım! Pazar Moda'da buluşalım mı? ☕</div></div>
                 <div class="evt">
-                  <span class="evt-ico">🥂</span>
+                  <span class="evt-ico">🥐</span>
                   <div><b>Kitap kulübü kahvaltısı</b><small>Pazar 10:00 · Moda · 5/8</small></div>
                   <span class="evt-go">Katıl</span>
                 </div>
@@ -295,7 +295,7 @@ const faqs = [
             <div class="pnotifs" data-stack>
               <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Profil doğrulandı</b><time>şimdi</time></p><small>Hoş geldin! Adalar seni bekliyor 🏝️</small></div><span class="nt-thumb ok">✓</span></div>
               <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Elif</b><time>şimdi</time></p><small>Arkadaşlık isteğini kabul etti 💞</small></div><span class="nt-thumb av">E</span></div>
-              <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Pazar kahvaltısı</b><time>şimdi</time></p><small>+3 kişi katıldı, son 2 yer! 🥂</small></div><span class="nt-thumb ev">🥂</span></div>
+              <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Pazar kahvaltısı</b><time>şimdi</time></p><small>+3 kişi katıldı, son 2 yer! 🎉</small></div><span class="nt-thumb ev">🎉</span></div>
             </div>
           </Phone>
         </div>
@@ -384,7 +384,7 @@ const faqs = [
         </article>
 
         <article class="card tone-sun" data-reveal data-delay="2" data-glow>
-          <span class="ico">🥂</span>
+          <span class="ico">🎉</span>
           <h3>{features[2].title}</h3>
           <p>{features[2].text}</p>
           <div class="event-card" aria-hidden="true">
@@ -410,7 +410,7 @@ const faqs = [
   <!-- ═════════════ AKIŞ: ETKİNLİK · SORU · İLAN · ÖNERİ ═════════════ -->
   <section class="section feed" id="akis">
     <div class="feed-bg" aria-hidden="true">
-      <span>🥂</span><span>❓</span><span>🏷️</span><span>💡</span><span>📅</span><span>☕</span><span>🎨</span><span>🌿</span>
+      <span>🎉</span><span>❓</span><span>🏷️</span><span>💡</span><span>📅</span><span>☕</span><span>🎨</span><span>🌿</span>
     </div>
     <div class="container feed-grid">
       <div class="feed-copy" data-reveal>
@@ -533,7 +533,7 @@ const faqs = [
               </div>
               <div class="pnotifs">
                 <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Kitap Adası</b><time>şimdi</time></p><small>Elif: Bu ayın kitabı ne olsun? 📚</small></div><span class="nt-thumb ev">📚</span></div>
-                <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Ana Ada</b><time>şimdi</time></p><small>Pazar kahvaltısına 3 kişi katıldı 🥂</small></div><span class="nt-thumb ev">🥂</span></div>
+                <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Ana Ada</b><time>şimdi</time></p><small>Pazar kahvaltısına 3 kişi katıldı 🥐</small></div><span class="nt-thumb ev">🎉</span></div>
                 <div class="pn"><img src="/img/icon-512.png" alt="" width="40" height="40" /><div><p><b>Kahve Adası</b><time>şimdi</time></p><small>12 yeni mesaj ☕</small></div><span class="nt-thumb ev">☕</span></div>
               </div>
             </Phone>
