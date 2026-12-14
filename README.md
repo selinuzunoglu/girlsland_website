@@ -15,7 +15,7 @@ npm run build    # dist/ klasörüne üretir
 ## Sık yapılacaklar
 
 - **Mağaza bağlantıları:** `src/config.ts` içinde `appStore` / `googlePlay` alanlarını doldur; "Çok yakında" rozetleri kendiliğinden kalkar.
-- **Yorumlar:** `src/pages/index.astro` içindeki `reviews` listesi şimdilik örnek. Yayından önce gerçek kullanıcı yorumlarıyla (izin alarak) değiştir.
+- **Yorumlar:** Ana sayfadaki yorum bölümü kaldırıldı (örnek yorumlar gerçekmiş gibi görünmesin). Gerçek kullanıcı yorumları (izinle) toplandığında yeniden eklenebilir.
 - **Yasal metinler:** Uygulama reposundaki `lib/core/legal_texts.dart` tek kaynaktır. Değişince uygulama reposunda
   `dart run tool/export_legal_site.dart ../../Girlsland_WebSite` çalıştır, bu repoyu commit/push et.
 
