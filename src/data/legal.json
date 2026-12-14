@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "9 Aralık 2026",
+  "lastUpdated": "14 Aralık 2026",
   "contactEmail": "admin@girlsland.com.tr",
   "documents": [
     {
@@ -8,7 +8,7 @@
       "sections": [
         {
           "title": "1. Veri sorumlusu",
-          "body": "Girlsland mobil uygulaması (\"Girlsland\", \"Platform\", \"biz\") kapsamında kişisel verilerin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") uyarınca veri sorumlusu sıfatıyla Selin UZUNOĞLU tarafından işlenir.\nE-posta: admin@girlsland.com.tr\n\nBu metin, KVKK m.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ kapsamındaki aydınlatma metnidir."
+          "body": "Girlsland mobil uygulaması (\"Girlsland\", \"Platform\", \"biz\") kapsamında kişisel verilerin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") uyarınca veri sorumlusu sıfatıyla Girlsland (işleten: Selin Uzunoğlu) tarafından işlenir.\nE-posta: admin@girlsland.com.tr\n\nBu metin, KVKK m.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ kapsamındaki aydınlatma metnidir."
         },
         {
           "title": "2. Hangi kişisel verilerini işliyoruz?",
@@ -32,7 +32,7 @@
         },
         {
           "title": "7. Ne kadar süre saklıyoruz?",
-          "body": "• Hesap, profil ve doğrulama bilgileri: hesabın açık olduğu sürece.\n• Hesap silme talebinde: hesabın hemen diğer üyelerden gizlenir; 30 gün içinde tekrar giriş yaparsan talep iptal olur. 30 gün dolunca hesabın, fotoğrafların, doğrulama selfie'n, mesaj medyan ve hesabına bağlı içeriklerin otomatik olarak kalıcı biçimde silinir.\n• Sohbet mesajları: her sohbette en yeni 300 mesaj saklanır; daha eskiler yeni mesaj geldikçe kalıcı olarak silinir.\n• Hikayeler: seçtiğin süre dolunca yayından kalkar ve dosyalarıyla birlikte otomatik silinir.\n• Hata kayıtları: en fazla 90 gün.\n• Yasal bir uyuşmazlık, soruşturma veya yetkili mercilerin talebi varsa ilgili veriler bu süreç ve kanuni zamanaşımı süreleri boyunca saklanabilir.\nSüresi dolan veriler silinir, yok edilir veya anonim hale getirilir."
+          "body": "Verilerini yalnızca gerektiği kadar saklarız. Aşağıdaki süreler dolunca veriler her gece otomatik olarak kalıcı biçimde silinir:\n• Hesap ve profil bilgileri, profil fotoğrafların ve gönderilerin: hesabın açık olduğu sürece (gönderini istediğin an silebilirsin). Değiştirdiğin veya sildiğin fotoğraflar ile sildiğin gönderilerin fotoğrafları en geç 2 gün içinde sunucudan da silinir.\n• Doğrulama selfie'si: başvurun onaylandıktan 30 gün sonra silinir. Başvurun reddedilirse yeni başvuru yapana veya hesabını silene kadar saklanır; yerine yenisi gelen eski selfie'ler 30 gün içinde silinir.\n• Sohbet mesajları: her sohbette en fazla en yeni 1.000 mesaj saklanır; 2 aydan eski mesajlar silinir.\n• Sohbette gönderilen fotoğraflar: 14 gün sonra silinir; mesajın yerinde \"Fotoğrafın süresi doldu\" yazar.\n• İtiraflar: paylaşıldıktan 90 gün sonra yorum ve beğenileriyle birlikte silinir.\n• Uygulama içi bildirimler: 30 gün. Anlık bildirim (push) gönderim kayıtları: 7 gün.\n• Hikayeler: seçtiğin süre dolunca yayından kalkar ve dosyalarıyla birlikte otomatik silinir.\n• Hata kayıtları: en fazla 90 gün.\n• Hesap silme talebinde: hesabın hemen diğer üyelerden gizlenir; 30 gün içinde tekrar giriş yaparsan talep iptal olur. 30 gün dolunca hesabın, fotoğrafların, doğrulama selfie'n, mesaj medyan ve hesabına bağlı içeriklerin otomatik olarak kalıcı biçimde silinir.\n• Yasal bir uyuşmazlık, soruşturma veya yetkili mercilerin talebi varsa ilgili veriler bu süreç ve kanuni zamanaşımı süreleri boyunca saklanabilir.\nSüresi dolan veriler silinir, yok edilir veya anonim hale getirilir."
         },
         {
           "title": "8. KVKK m.11 kapsamındaki hakların",
@@ -66,7 +66,7 @@
       "sections": [
         {
           "title": "1. Taraflar ve kabul",
-          "body": "Bu Kullanım Koşulları (\"Sözleşme\"), Girlsland mobil uygulamasının (\"Platform\") sahibi ve işleteni Selin UZUNOĞLU (\"Girlsland\") ile Platform'a üye olan kullanıcı (\"Üye\", \"sen\") arasındadır. Hesap oluştururken bu Sözleşme'yi, Gizlilik Politikası'nı ve Topluluk Kuralları'nı; ilgili özellikleri kullanırken Etkinlik Düzenleyici Taahhütnamesi'ni ve Etkinlik Katılımcı Bilgilendirmesi'ni elektronik ortamda okuyup kabul edersin. Bunlar bu Sözleşme'nin ayrılmaz parçasıdır. Kabullerin tarih ve sürüm bilgisiyle kayıt altına alınır. iOS'ta Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (EULA) de geçerlidir."
+          "body": "Bu Kullanım Koşulları (\"Sözleşme\"), Girlsland mobil uygulamasının (\"Platform\") sahibi Girlsland (işleten: Selin Uzunoğlu) ile Platform'a üye olan kullanıcı (\"Üye\", \"sen\") arasındadır. Hesap oluştururken bu Sözleşme'yi, Gizlilik Politikası'nı ve Topluluk Kuralları'nı; ilgili özellikleri kullanırken Etkinlik Düzenleyici Taahhütnamesi'ni ve Etkinlik Katılımcı Bilgilendirmesi'ni elektronik ortamda okuyup kabul edersin. Bunlar bu Sözleşme'nin ayrılmaz parçasıdır. Kabullerin tarih ve sürüm bilgisiyle kayıt altına alınır. iOS'ta Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi (EULA) de geçerlidir."
         },
         {
           "title": "2. Platform'un niteliği — Girlsland bir aracıdır",
@@ -162,7 +162,7 @@
         },
         {
           "title": "25. İletişim",
-          "body": "Selin UZUNOĞLU\nadmin@girlsland.com.tr"
+          "body": "Girlsland (işleten: Selin Uzunoğlu)\nadmin@girlsland.com.tr"
         }
       ]
     },
@@ -304,7 +304,7 @@
         },
         {
           "title": "Gizlilik",
-          "body": "Kişisel verilerinin nasıl işlendiğini gizlilik politikamızda bulabilirsin: https://yxqcyfvtjudzuehkgpch.supabase.co/storage/v1/object/public/legal/privacy.html"
+          "body": "Kişisel verilerinin nasıl işlendiğini gizlilik politikamızda bulabilirsin: https://girlsland.app/gizlilik/"
         }
       ]
     }
