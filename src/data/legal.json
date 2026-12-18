@@ -193,6 +193,36 @@
       ]
     },
     {
+      "slug": "cocuk-guvenligi",
+      "title": "Çocuk Güvenliği Standartları",
+      "sections": [
+        {
+          "title": "1. Sıfır tolerans",
+          "body": "Girlsland, çocukların cinsel istismarı ve çocuk istismarına (CSAE) ve çocukların cinsel istismarı nitelikli materyallere (CSAM) karşı sıfır tolerans politikası uygular. Bu tür içeriklerin paylaşılması, istenmesi, tanıtılması veya çocuklara yönelik her türlü cinsel ya da istismar amaçlı iletişim kesinlikle yasaktır.\n\nGirlsland zero-tolerance policy: child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM) are strictly prohibited on the platform."
+        },
+        {
+          "title": "2. Yalnızca 18 yaş ve üzeri",
+          "body": "Girlsland yalnızca 18 yaşını doldurmuş kadınlara açıktır. Kayıt sırasında doğum tarihi alınır ve 18 yaşından küçükler kayıt olamaz. Her başvuru, selfie doğrulaması ile moderasyon ekibimiz tarafından tek tek elle incelenir; reşit olmadığından şüphelenilen başvurular onaylanmaz. Sonradan 18 yaşından küçük olduğu anlaşılan hesaplar derhal kapatılır."
+        },
+        {
+          "title": "3. Uygulama içi bildirim",
+          "body": "Kullanıcılar her profili, gönderiyi, yorumu ve mesajı uygulama içinden tek dokunuşla şikayet edebilir ve engelleyebilir. Çocuk güvenliğiyle ilgili şikayetler öncelikli olarak incelenir. Ayrıca admin@girlsland.com.tr adresine doğrudan bildirim yapılabilir."
+        },
+        {
+          "title": "4. Tespit ve müdahale",
+          "body": "CSAE veya CSAM içerdiği tespit edilen ya da bildirilen içerik derhal kaldırılır, ilgili hesap kalıcı olarak kapatılır ve gerekli kayıtlar yasal süreç için korunur. Paylaşılan içerikler yasaklı kelime filtresinden geçer ve moderasyon ekibimiz tarafından denetlenir."
+        },
+        {
+          "title": "5. Yetkililere bildirim",
+          "body": "Girlsland, çocuk güvenliğine ilişkin yürürlükteki tüm yasalara uyar. Tespit edilen CSAM ve çocuk istismarı vakaları, Türkiye'de Emniyet Genel Müdürlüğü ve Cumhuriyet Başsavcılıkları başta olmak üzere ilgili ulusal ve bölgesel yetkililere ve gerektiğinde NCMEC gibi uluslararası kuruluşlara bildirilir. Yetkililerden gelen taleplerle iş birliği yapılır."
+        },
+        {
+          "title": "6. İletişim",
+          "body": "Çocuk güvenliği uygulamalarımız ve bu politika hakkındaki sorular için sorumlu kişi: Selin Uzunoğlu\nE-posta: admin@girlsland.com.tr"
+        }
+      ]
+    },
+    {
       "slug": "etkinlik-duzenleyici",
       "title": "Etkinlik Düzenleyici Taahhütnamesi",
       "sections": [
